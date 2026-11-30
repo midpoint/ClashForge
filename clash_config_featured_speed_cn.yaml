@@ -32,31 +32,21 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- type: anytls
-  name: 🇹🇼_TW_台湾_IPV4
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  port: 443
-  password: 0324fbc29561
-  tls: true
-  servername: px.ads.linkedin.com
-  sni: px.ads.linkedin.com
-  skip-cert-verify: true
-  client-fingerprint: chrome
-- type: ss
-  name: 🇮🇹_意大利 (3)
-  server: 202.50.253.36
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: true
 - name: D🔴🇺🇸hos[🎭🎞️🐙]_dokng.com_4e17894f
   password: gs4BXwT6SW
   port: 10988
   server: 154.26.192.123
   type: http
   username: fQ67Dpe5dU
+- name: 🇹🇭TH_17|580KB/s|K001-260618 [c6bc9706b37b]
+  password: wj2sNvDu
+  port: 62000
+  server: 45.201.39.74
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  udp: true
+  username: y2stTQnf
 - name: 美国 035
   type: vmess
   network: http
@@ -75,15 +65,6 @@ proxies:
     method: GET
     path:
     - /x
-- name: 🇳🇱NL_167|6.9MB/s|R002-260618 [96d6b9e8daa3]
-  port: 443
-  server: 51.158.243.91
-  skip-cert-verify: true
-  sni: 51.158.243.91
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
 proxy-groups:
 - name: 节点选择
   type: select
@@ -96,11 +77,9 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇹🇼_TW_台湾_IPV4
-  - 🇮🇹_意大利 (3)
   - D🔴🇺🇸hos[🎭🎞️🐙]_dokng.com_4e17894f
+  - 🇹🇭TH_17|580KB/s|K001-260618 [c6bc9706b37b]
   - 美国 035
-  - 🇳🇱NL_167|6.9MB/s|R002-260618 [96d6b9e8daa3]
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -108,21 +87,17 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇹🇼_TW_台湾_IPV4
-  - 🇮🇹_意大利 (3)
   - D🔴🇺🇸hos[🎭🎞️🐙]_dokng.com_4e17894f
+  - 🇹🇭TH_17|580KB/s|K001-260618 [c6bc9706b37b]
   - 美国 035
-  - 🇳🇱NL_167|6.9MB/s|R002-260618 [96d6b9e8daa3]
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🇹🇼_TW_台湾_IPV4
-  - 🇮🇹_意大利 (3)
   - D🔴🇺🇸hos[🎭🎞️🐙]_dokng.com_4e17894f
+  - 🇹🇭TH_17|580KB/s|K001-260618 [c6bc9706b37b]
   - 美国 035
-  - 🇳🇱NL_167|6.9MB/s|R002-260618 [96d6b9e8daa3]
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

@@ -32,24 +32,32 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🇺🇸US_487|346KB/s|R002-260618 [ea1befc94c60]
+- name: 台湾3
+  server: tw4-cdn-route.couldflare-cdn.com
   port: 443
-  server: 137.175.22.84
-  skip-cert-verify: true
-  sub_tag: R002-260618
+  type: http
   tls: true
-  type: http
-  udp: true
-- name: D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  password: gs4BXwT6SW
-  port: 10988
-  server: 154.26.192.123
-  type: http
-  username: fQ67Dpe5dU
-- name: 🇫🇷FR_5|2.8MB/s|K001-260618 [9609525282db]
-  password: None
+  skip-cert-verify: false
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  password: exaxgqkKkd0TAMrCxeonWg==
+- name: 🔥Join+Telegram:@Farah_VPN🟣-DfRx
+  type: vmess
+  server: 39.108.113.127
+  port: 10086
+  uuid: a625d148-e988-4008-b957-e9051a6371d2
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: false
+  sni: ''
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
+- name: 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
+  password: ''
   port: 443
-  server: 82.66.235.221
+  server: 14.225.71.128
   skip-cert-verify: true
   sub_tag: K001-260618
   tls: true
@@ -66,34 +74,75 @@ proxies:
   type: http
   udp: true
   username: ''
-- name: 🇻🇳VN_4|317KB/s|R002-260618 [1ed94f8d82c9]
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.190
-  sub_tag: R002-260618
-  type: socks5
-  udp: true
-  username: qT46DZLv
-- name: 🇩🇪DE_34|4.4MB/s|R002-260618 [5af8b43bb3c2]
-  password: 'null'
+- type: ss
+  name: 德国 (52)
+  server: 47.254.149.88
   port: 443
-  server: 159.69.94.125
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-YFZr
+  type: vmess
+  server: 120.48.133.162
+  port: 10086
+  uuid: c89f8a9e-a2c4-480e-b9af-debc1998b725
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: false
+  sni: ''
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
+- name: 🇺🇸US_364|170KB/s|R002-260618 [b4135a5f200b]
+  port: 443
+  server: 137.175.22.98
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: 🇳🇱NL_147|99KB/s|R002-260618 [11147645fc19]
-  password: 'null'
+- name: 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
   port: 443
-  server: 103.97.88.154
+  server: 202.85.53.25
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  username: 'null'
+- name: D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  password: gs4BXwT6SW
+  port: 10988
+  server: 154.26.192.123
+  type: http
+  username: fQ67Dpe5dU
+- name: 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
+  port: 443
+  server: 137.175.22.89
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_648|212KB/s|R002-260618 [886f746fa672]
+  port: 443
+  server: 137.175.22.96
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_625|73KB/s|R002-260618 [b8a3c5c15c6f]
+  port: 443
+  server: 137.175.22.41
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
 proxy-groups:
 - name: 节点选择
   type: select
@@ -106,13 +155,18 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇺🇸US_487|346KB/s|R002-260618 [ea1befc94c60]
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🇫🇷FR_5|2.8MB/s|K001-260618 [9609525282db]
+  - 台湾3
+  - 🔥Join+Telegram:@Farah_VPN🟣-DfRx
+  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
   - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
-  - 🇻🇳VN_4|317KB/s|R002-260618 [1ed94f8d82c9]
-  - 🇩🇪DE_34|4.4MB/s|R002-260618 [5af8b43bb3c2]
-  - 🇳🇱NL_147|99KB/s|R002-260618 [11147645fc19]
+  - 德国 (52)
+  - 🔥Join+Telegram:@Farah_VPN🟣-YFZr
+  - 🇺🇸US_364|170KB/s|R002-260618 [b4135a5f200b]
+  - 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
+  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
+  - 🇺🇸US_648|212KB/s|R002-260618 [886f746fa672]
+  - 🇺🇸US_625|73KB/s|R002-260618 [b8a3c5c15c6f]
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -120,25 +174,35 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇺🇸US_487|346KB/s|R002-260618 [ea1befc94c60]
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🇫🇷FR_5|2.8MB/s|K001-260618 [9609525282db]
+  - 台湾3
+  - 🔥Join+Telegram:@Farah_VPN🟣-DfRx
+  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
   - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
-  - 🇻🇳VN_4|317KB/s|R002-260618 [1ed94f8d82c9]
-  - 🇩🇪DE_34|4.4MB/s|R002-260618 [5af8b43bb3c2]
-  - 🇳🇱NL_147|99KB/s|R002-260618 [11147645fc19]
+  - 德国 (52)
+  - 🔥Join+Telegram:@Farah_VPN🟣-YFZr
+  - 🇺🇸US_364|170KB/s|R002-260618 [b4135a5f200b]
+  - 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
+  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
+  - 🇺🇸US_648|212KB/s|R002-260618 [886f746fa672]
+  - 🇺🇸US_625|73KB/s|R002-260618 [b8a3c5c15c6f]
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🇺🇸US_487|346KB/s|R002-260618 [ea1befc94c60]
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🇫🇷FR_5|2.8MB/s|K001-260618 [9609525282db]
+  - 台湾3
+  - 🔥Join+Telegram:@Farah_VPN🟣-DfRx
+  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
   - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
-  - 🇻🇳VN_4|317KB/s|R002-260618 [1ed94f8d82c9]
-  - 🇩🇪DE_34|4.4MB/s|R002-260618 [5af8b43bb3c2]
-  - 🇳🇱NL_147|99KB/s|R002-260618 [11147645fc19]
+  - 德国 (52)
+  - 🔥Join+Telegram:@Farah_VPN🟣-YFZr
+  - 🇺🇸US_364|170KB/s|R002-260618 [b4135a5f200b]
+  - 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
+  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
+  - 🇺🇸US_648|212KB/s|R002-260618 [886f746fa672]
+  - 🇺🇸US_625|73KB/s|R002-260618 [b8a3c5c15c6f]
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

@@ -32,14 +32,6 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 台湾3
-  server: tw4-cdn-route.couldflare-cdn.com
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: false
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
 - name: 🔥Join+Telegram:@Farah_VPN🟣-DfRx
   type: vmess
   server: 39.108.113.127
@@ -54,16 +46,41 @@ proxies:
     path: ''
     headers:
       Host: ''
-- name: 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
-  password: ''
-  port: 443
-  server: 14.225.71.128
+- name: 🇹🇭TH_10|440KB/s|R002-260618 [ad775af2aefa]
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.140
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: ks878449260d
+- name: 🇹🇭TH_18|576KB/s|S001-260618 [d591c4191f8f]
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.206
   skip-cert-verify: true
-  sub_tag: K001-260618
+  sub_tag: S001-260618
+  type: socks5
+  udp: true
+  username: ks878449260d
+- type: ss
+  name: 意大利 (6)
+  server: 202.50.253.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇺🇸US_528|5.4MB/s [602eec94e97e]
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: ''
+  username: 'null'
 - name: 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
   password: ''
   port: 8443
@@ -83,28 +100,15 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-YFZr
-  type: vmess
-  server: 120.48.133.162
-  port: 10086
-  uuid: c89f8a9e-a2c4-480e-b9af-debc1998b725
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: false
-  sni: ''
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- name: 🇺🇸US_364|170KB/s|R002-260618 [b4135a5f200b]
-  port: 443
-  server: 137.175.22.98
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
+- type: ss
+  name: 意大利 (3)
+  server: 202.50.253.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
   udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
   port: 443
   server: 202.85.53.25
@@ -119,30 +123,39 @@ proxies:
   server: 154.26.192.123
   type: http
   username: fQ67Dpe5dU
-- name: 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
+- name: 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
+  password: ''
   port: 443
-  server: 137.175.22.89
+  server: 14.225.71.128
   skip-cert-verify: true
-  sub_tag: R002-260618
+  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
-- name: 🇺🇸US_648|212KB/s|R002-260618 [886f746fa672]
-  port: 443
-  server: 137.175.22.96
+  username: ''
+- name: 🇫🇷FR_28|4.7MB/s|P002-260618 [8820c091f4cd]
+  password: None
+  port: 6103
+  server: 87.98.174.157
   skip-cert-verify: true
-  sub_tag: R002-260618
+  sub_tag: P002-260618
   tls: true
   type: http
   udp: true
-- name: 🇺🇸US_625|73KB/s|R002-260618 [b8a3c5c15c6f]
-  port: 443
-  server: 137.175.22.41
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-YFZr
+  type: vmess
+  server: 120.48.133.162
+  port: 10086
+  uuid: c89f8a9e-a2c4-480e-b9af-debc1998b725
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: false
+  sni: ''
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
 proxy-groups:
 - name: 节点选择
   type: select
@@ -155,18 +168,19 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 台湾3
   - 🔥Join+Telegram:@Farah_VPN🟣-DfRx
-  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
+  - 🇹🇭TH_10|440KB/s|R002-260618 [ad775af2aefa]
+  - 🇹🇭TH_18|576KB/s|S001-260618 [d591c4191f8f]
+  - 意大利 (6)
+  - 🇺🇸US_528|5.4MB/s [602eec94e97e]
   - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
   - 德国 (52)
-  - 🔥Join+Telegram:@Farah_VPN🟣-YFZr
-  - 🇺🇸US_364|170KB/s|R002-260618 [b4135a5f200b]
+  - 意大利 (3)
   - 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
-  - 🇺🇸US_648|212KB/s|R002-260618 [886f746fa672]
-  - 🇺🇸US_625|73KB/s|R002-260618 [b8a3c5c15c6f]
+  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
+  - 🇫🇷FR_28|4.7MB/s|P002-260618 [8820c091f4cd]
+  - 🔥Join+Telegram:@Farah_VPN🟣-YFZr
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -174,35 +188,37 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 台湾3
   - 🔥Join+Telegram:@Farah_VPN🟣-DfRx
-  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
+  - 🇹🇭TH_10|440KB/s|R002-260618 [ad775af2aefa]
+  - 🇹🇭TH_18|576KB/s|S001-260618 [d591c4191f8f]
+  - 意大利 (6)
+  - 🇺🇸US_528|5.4MB/s [602eec94e97e]
   - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
   - 德国 (52)
-  - 🔥Join+Telegram:@Farah_VPN🟣-YFZr
-  - 🇺🇸US_364|170KB/s|R002-260618 [b4135a5f200b]
+  - 意大利 (3)
   - 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
-  - 🇺🇸US_648|212KB/s|R002-260618 [886f746fa672]
-  - 🇺🇸US_625|73KB/s|R002-260618 [b8a3c5c15c6f]
+  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
+  - 🇫🇷FR_28|4.7MB/s|P002-260618 [8820c091f4cd]
+  - 🔥Join+Telegram:@Farah_VPN🟣-YFZr
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 台湾3
   - 🔥Join+Telegram:@Farah_VPN🟣-DfRx
-  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
+  - 🇹🇭TH_10|440KB/s|R002-260618 [ad775af2aefa]
+  - 🇹🇭TH_18|576KB/s|S001-260618 [d591c4191f8f]
+  - 意大利 (6)
+  - 🇺🇸US_528|5.4MB/s [602eec94e97e]
   - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
   - 德国 (52)
-  - 🔥Join+Telegram:@Farah_VPN🟣-YFZr
-  - 🇺🇸US_364|170KB/s|R002-260618 [b4135a5f200b]
+  - 意大利 (3)
   - 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
-  - 🇺🇸US_648|212KB/s|R002-260618 [886f746fa672]
-  - 🇺🇸US_625|73KB/s|R002-260618 [b8a3c5c15c6f]
+  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
+  - 🇫🇷FR_28|4.7MB/s|P002-260618 [8820c091f4cd]
+  - 🔥Join+Telegram:@Farah_VPN🟣-YFZr
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

@@ -55,19 +55,26 @@ proxies:
   skip-cert-verify: true
   udp: true
   delay: 2867
-- name: 🇰🇷KR_1|4.3MB/s
-  port: 1080
-  server: 59.11.209.162
-  skip-cert-verify: true
-  type: socks5
-- name: 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
+- client-fingerprint: chrome
+  name: 🇺🇸US_401|863KB/s|M003-260806 [6568f73d0636]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 202.85.53.25
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
+  server: 167.88.61.198
+  skip-cert-verify: false
+  sni: cdn.browseseniorrolesandenhanceyourcareertoday.com
+  sub_tag: M003-260806
+  type: trojan
   udp: true
+- type: ss
+  name: 🇮🇹_意大利 (9)
+  server: 202.50.253.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - client-fingerprint: chrome
   name: 🇺🇸US_402|529KB/s|M003-260806 [3e2ce75413d7]
   network: tcp
@@ -89,8 +96,17 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: 🇮🇹_意大利 (10)
-  server: 202.50.253.45
+  name: 🇮🇹_意大利 (5)
+  server: 202.50.253.90
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇮🇹_意大利 (8)
+  server: 202.50.253.99
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -100,6 +116,44 @@ proxies:
 - type: ss
   name: 🇮🇹_意大利 (2)
   server: 202.50.253.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇮🇹_意大利 (10)
+  server: 202.50.253.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇮🇹_意大利 (7)
+  server: 202.50.253.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- client-fingerprint: chrome
+  name: 🇺🇸US_269|925KB/s|M003-260806 [012980e5465f]
+  network: tcp
+  password: 242a3d8eee5e4ed1a6bfa4141d549a25
+  port: 443
+  server: 216.106.186.66
+  skip-cert-verify: true
+  sni: www.findlocaljobnetworkandbuildcommunityconnections.com
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+- type: ss
+  name: 🇮🇹_意大利 (3)
+  server: 202.50.253.54
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -126,99 +180,6 @@ proxies:
   sub_tag: A004-260618
   type: trojan
   udp: true
-- type: ss
-  name: 🇮🇹_意大利 (3)
-  server: 202.50.253.54
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹_意大利 (8)
-  server: 202.50.253.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹_意大利 (9)
-  server: 202.50.253.18
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹_意大利 (5)
-  server: 202.50.253.90
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
-  password: gs4BXwT6SW
-  port: 10988
-  server: 154.26.192.123
-  type: http
-  username: fQ67Dpe5dU
-- type: ss
-  name: 🇮🇹_意大利 (7)
-  server: 202.50.253.72
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- client-fingerprint: chrome
-  name: 🇺🇸US_269|925KB/s|M003-260806 [012980e5465f]
-  network: tcp
-  password: 242a3d8eee5e4ed1a6bfa4141d549a25
-  port: 443
-  server: 216.106.186.66
-  skip-cert-verify: true
-  sni: www.findlocaljobnetworkandbuildcommunityconnections.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_440|916KB/s|C002-260622 [713009936dcb]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.106.186.32
-  skip-cert-verify: false
-  sni: blog.findlocaljobnetworkandbuildcommunityconnections.com
-  sub_tag: C002-260622
-  type: trojan
-  udp: true
-- type: ss
-  name: 🇮🇹_意大利 (4)
-  server: 202.50.253.81
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- client-fingerprint: chrome
-  name: 🇺🇸US_499|760KB/s|M003-260806 [b3f37d3669ea]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.106.186.66
-  skip-cert-verify: false
-  sni: www.findlocaljobnetworkandbuildcommunityconnections.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
 - client-fingerprint: chrome
   name: 🇺🇸US_234|990KB/s|A004-260618 [7292f50acabf]
   network: tcp
@@ -228,6 +189,23 @@ proxies:
   skip-cert-verify: false
   sni: resources.findlocaljobnetworkandbuildcommunityconnections.com
   sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
+  password: gs4BXwT6SW
+  port: 10988
+  server: 154.26.192.123
+  type: http
+  username: fQ67Dpe5dU
+- client-fingerprint: chrome
+  name: 🇺🇸US_440|916KB/s|C002-260622 [713009936dcb]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.106.186.32
+  skip-cert-verify: false
+  sni: blog.findlocaljobnetworkandbuildcommunityconnections.com
+  sub_tag: C002-260622
   type: trojan
   udp: true
 - client-fingerprint: chrome
@@ -253,34 +231,24 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_38|969KB/s|C002-260622 [30bddce0717c]
+  name: 🇺🇸US_307|953KB/s|C002-260622 [71a7675f62d9]
   network: tcp
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 216.106.186.46
+  server: 216.106.186.82
   skip-cert-verify: false
-  sni: cdn.findlocaljobnetworkandbuildcommunityconnections.com
+  sni: courses.findlocaljobnetworkandbuildcommunityconnections.com
   sub_tag: C002-260622
   type: trojan
   udp: true
-- name: 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
-  password: ''
-  port: 8443
-  server: 14.225.71.128
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
 - client-fingerprint: chrome
-  name: 🇺🇸US_354|798KB/s|M003-260806 [33d1af5ac7d0]
+  name: 🇺🇸US_499|760KB/s|M003-260806 [b3f37d3669ea]
   network: tcp
-  password: dba20dcb635e430fa4d3bfc303a149d2
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 216.106.186.32
+  server: 216.106.186.66
   skip-cert-verify: false
-  sni: blog.findlocaljobnetworkandbuildcommunityconnections.com
+  sni: www.findlocaljobnetworkandbuildcommunityconnections.com
   sub_tag: M003-260806
   type: trojan
   udp: true
@@ -294,89 +262,6 @@ proxies:
   type: http
   udp: true
   username: ''
-- name: 🇺🇸 US_136
-  type: trojan
-  server: 158.247.253.243
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  sni: ''
-  skip-cert-verify: false
-- type: ss
-  name: 🇩🇪_德国 (63)
-  server: 47.254.149.216
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇩🇪 德国 | DEU 2
-  server: 8.211.50.195
-  port: 443
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_307|953KB/s|C002-260622 [71a7675f62d9]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.106.186.82
-  skip-cert-verify: false
-  sni: courses.findlocaljobnetworkandbuildcommunityconnections.com
-  sub_tag: C002-260622
-  type: trojan
-  udp: true
-- name: 🇺🇸US_199|336KB/s|R002-260618 [5f9e954fe312]
-  port: 443
-  server: 137.175.22.56
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_566|618KB/s|R002-260618 [a66b532006dd]
-  port: 443
-  server: 167.88.60.242
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_462|1.6MB/s|M003-260806 [056953129a7a]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 66.163.122.7
-  skip-cert-verify: true
-  sni: www.searchnationwidecareerchangehelperandguidancetoday.com%23%F0%9F%92%AB65%40oneclickvpnkeys
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_386|1.2MB/s|A004-260618 [1d65a257cac2]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.156.212
-  skip-cert-verify: false
-  sni: courses.healthcarejobshubenhancemedicalprofessionalskillstoday.com
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_454|616KB/s|M003-260806 [2adc3fb15d35]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 66.163.122.30
-  skip-cert-verify: false
-  sni: resources.searchnationwidecareerchangehelperandguidancetoday.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
 - client-fingerprint: chrome
   name: 🇺🇸US_533|1.5MB/s|B007-260618 [60bd16358adf]
   network: tcp
@@ -388,77 +273,33 @@ proxies:
   sub_tag: B007-260618
   type: trojan
   udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_417|1.1MB/s|S004-260618 [0e7a3a7788b3]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+- name: 🇺🇸US_566|618KB/s|R002-260618 [a66b532006dd]
   port: 443
-  server: 216.152.156.65
-  skip-cert-verify: true
-  sni: 216.152.156.65
-  sub_tag: S004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_243|1.1MB/s|A001-260618 [30b1234d2d7d]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.155.23
-  skip-cert-verify: true
-  sni: courses.nextjobopportunityandclaimyouridealrole.com
-  sub_tag: A001-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_257|807KB/s|A004-260618 [11a8d85297d1]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.156.49
-  skip-cert-verify: true
-  sni: api.unlockyourfuturefindyourperfectcareer.com
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_304|638KB/s|A004-260618 [aa51953e786a]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 66.163.122.113
-  skip-cert-verify: false
-  sni: api.searchnationwidecareerchangehelperandguidancetoday.com
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_356|969KB/s|B007-260618 [95119de896a7]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 170.101.101.131
-  skip-cert-verify: false
-  sni: blog.explorecreativejobsandenhanceyourcareerportfolio.com
-  sub_tag: B007-260618
-  type: trojan
-  udp: true
-- name: 🇺🇸US_500|186KB/s|R002-260618 [f680b3bec0ff]
-  port: 443
-  server: 137.175.22.29
+  server: 167.88.60.242
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_488|942KB/s|A004-260618 [3d3e162aa83d]
+  name: 🇺🇸US_258|1017KB/s|B007-260618 [61e75f19337b]
   network: tcp
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 216.152.156.81
-  skip-cert-verify: true
-  sni: 216.152.156.81
+  server: 216.152.155.54
+  skip-cert-verify: false
+  sni: learn.nextjobopportunityandclaimyouridealrole.com
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_382|690KB/s|A004-260618 [361f306ced78]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 66.163.122.25
+  skip-cert-verify: false
+  sni: cdn.searchnationwidecareerchangehelperandguidancetoday.com
   sub_tag: A004-260618
   type: trojan
   udp: true
@@ -485,25 +326,35 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_275|443KB/s|A004-260618 [d3878507a96d]
+  name: 🇺🇸US_350|771KB/s|C002-260622 [0db7a794c99c]
   network: tcp
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 170.101.101.67
-  skip-cert-verify: false
-  sni: courses.explorecreativejobsandenhanceyourcareerportfolio.com
-  sub_tag: A004-260618
+  server: 216.152.155.176
+  skip-cert-verify: true
+  sni: 216.152.155.176
+  sub_tag: C002-260622
   type: trojan
   udp: true
+- name: 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
+  password: ''
+  port: 8443
+  server: 14.225.71.128
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - client-fingerprint: chrome
-  name: 🇨🇦CA_20|754KB/s|A004-260618 [1fa2a5d27065]
+  name: 🇺🇸US_243|1.1MB/s|A001-260618 [30b1234d2d7d]
   network: tcp
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 216.152.147.93
-  skip-cert-verify: false
-  sni: connectingpeoplewithgreatjobs.com
-  sub_tag: A004-260618
+  server: 216.152.155.23
+  skip-cert-verify: true
+  sni: courses.nextjobopportunityandclaimyouridealrole.com
+  sub_tag: A001-260618
   type: trojan
   udp: true
 - client-fingerprint: chrome
@@ -514,6 +365,56 @@ proxies:
   server: 169.197.140.214
   skip-cert-verify: false
   sni: courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇨🇦CA_50|609KB/s|A004-260618 [7ed538a793a9]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.85
+  skip-cert-verify: false
+  sni: cdn.connectingpeoplewithgreatjobs.com
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_377|1.3MB/s|M003-260806 [a15793b9358d]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 170.101.101.53
+  skip-cert-verify: false
+  sni: www.explorecreativejobsandenhanceyourcareerportfolio.com
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+- name: 🇺🇸US_456|801KB/s [fe68ba92b4d7]
+  password: 'null'
+  port: 443
+  server: 129.153.93.183
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇺🇸US_653|814KB/s|R002-260618 [f3757137fc03]
+  port: 443
+  server: 129.153.93.183
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_257|807KB/s|A004-260618 [11a8d85297d1]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.156.49
+  skip-cert-verify: true
+  sni: api.unlockyourfuturefindyourperfectcareer.com
   sub_tag: A004-260618
   type: trojan
   udp: true
@@ -529,47 +430,14 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇨🇦CA_49|1.2MB/s|M003-260806 [425316ce993f]
+  name: 🇳🇱NL_228|217KB/s|B007-260618 [0b4c7854f0fd]
   network: tcp
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 216.152.147.79
+  server: 66.163.127.155
   skip-cert-verify: false
-  sni: blog.connectingpeoplewithgreatjobs.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_330|1.1MB/s|B007-260618 [2287db602270]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 170.101.101.237
-  skip-cert-verify: false
-  sni: cdn.explorecreativejobsandenhanceyourcareerportfolio.com
+  sni: indyourperfectremotetechjobfromthecomfortofhome.com
   sub_tag: B007-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_278|1.2MB/s|A004-260618 [5dc9935ee20b]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 170.101.101.112
-  skip-cert-verify: false
-  sni: resources.explorecreativejobsandenhanceyourcareerportfolio.com
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_610|894KB/s|A004-260618 [6006ff406417]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 169.197.140.245
-  skip-cert-verify: false
-  sni: www.discoverfreshgraduatejobsstartyourprofessionaljourney.com
-  sub_tag: A004-260618
   type: trojan
   udp: true
 - name: 🇺🇸US_309|804KB/s|P002-260618 [8662975011c7]
@@ -582,55 +450,36 @@ proxies:
   type: http
   udp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_622|1.2MB/s|M003-260806 [e32908a38db0]
+  name: 🇨🇦CA_14|1.3MB/s|A004-260618 [804a530a3da0]
   network: tcp
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 169.197.140.208
+  server: 216.152.147.89
   skip-cert-verify: false
-  sni: blog.discoverfreshgraduatejobsstartyourprofessionaljourney.com
-  sub_tag: M003-260806
+  sni: www.connectingpeoplewithgreatjobs.com
+  sub_tag: A004-260618
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇺🇸US_350|771KB/s|C002-260622 [0db7a794c99c]
+  name: 🇩🇪DE_38|3.6MB/s|B007-260618 [1ddda9c6f5ef]
   network: tcp
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 216.152.155.176
+  server: 193.108.119.78
   skip-cert-verify: true
-  sni: 216.152.155.176
-  sub_tag: C002-260622
+  sni: 193.108.119.78
+  sub_tag: B007-260618
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇨🇦CA_22|1.1MB/s|T001-260618 [1e6684f11171]
+  name: 🇨🇦CA_20|754KB/s|A004-260618 [1fa2a5d27065]
   network: tcp
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 216.152.147.74
+  server: 216.152.147.93
   skip-cert-verify: false
-  sni: api.connectingpeoplewithgreatjobs.com
-  sub_tag: T001-260618
-  type: trojan
-  udp: true
-- name: 🇺🇸US_560|209KB/s|R002-260618 [1fc116c439cd]
-  port: 443
-  server: 137.175.22.116
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
-  name: 🇨🇦CA_23|881KB/s|T001-260618 [1c88d96597c0]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.147.152
-  skip-cert-verify: false
-  sni: learn.connectingpeoplewithgreatjobs.com
-  sub_tag: T001-260618
+  sni: connectingpeoplewithgreatjobs.com
+  sub_tag: A004-260618
   type: trojan
   udp: true
 - client-fingerprint: chrome
@@ -645,63 +494,14 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇨🇦CA_18|1.4MB/s|M003-260806 [6fddb8d5015a]
+  name: 🇳🇱NL_238|134KB/s|C002-260622 [00b16ee507c6]
   network: tcp
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 216.152.147.201
+  server: 66.163.127.215
   skip-cert-verify: false
-  sni: resources.connectingpeoplewithgreatjobs.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇳🇱NL_235|168KB/s|M003-260806 [3c5ae2a3e529]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 66.163.127.154
-  skip-cert-verify: false
-  sni: www.indyourperfectremotetechjobfromthecomfortofhome.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_377|1.3MB/s|M003-260806 [a15793b9358d]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 170.101.101.53
-  skip-cert-verify: false
-  sni: www.explorecreativejobsandenhanceyourcareerportfolio.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-- name: 🇺🇸US_653|814KB/s|R002-260618 [f3757137fc03]
-  port: 443
-  server: 129.153.93.183
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸US_541|163KB/s|R002-260618 [39215ca34ddc]
-  port: 443
-  server: 137.175.22.72
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_242|1.3MB/s|A004-260618 [ddaf7c31ea13]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.155.158
-  skip-cert-verify: false
-  sni: resources.nextjobopportunityandclaimyouridealrole.com
-  sub_tag: A004-260618
+  sni: courses.indyourperfectremotetechjobfromthecomfortofhome.com
+  sub_tag: C002-260622
   type: trojan
   udp: true
 - client-fingerprint: chrome
@@ -715,35 +515,13 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇩🇪DE_30|3.4MB/s|A004-260618 [4017f3ee016d]
+  name: 🇺🇸US_242|1.3MB/s|A004-260618 [ddaf7c31ea13]
   network: tcp
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 193.108.119.96
+  server: 216.152.155.158
   skip-cert-verify: false
-  sni: learn.iloverussia2026.com
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_258|1017KB/s|B007-260618 [61e75f19337b]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.155.54
-  skip-cert-verify: false
-  sni: learn.nextjobopportunityandclaimyouridealrole.com
-  sub_tag: B007-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇨🇦CA_14|1.3MB/s|A004-260618 [804a530a3da0]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.147.89
-  skip-cert-verify: false
-  sni: www.connectingpeoplewithgreatjobs.com
+  sni: resources.nextjobopportunityandclaimyouridealrole.com
   sub_tag: A004-260618
   type: trojan
   udp: true
@@ -755,6 +533,46 @@ proxies:
   server: 66.163.127.9
   skip-cert-verify: false
   sni: resources.indyourperfectremotetechjobfromthecomfortofhome.com
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+- name: 🇩🇪DE_14|6.3MB/s|R002-260618 [eae87f7b4752]
+  port: 9002
+  server: 158.173.154.3
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_677|590KB/s|K001-260618 [165363b643b8]
+  password: ''
+  port: 9443
+  server: 76.164.193.18
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- client-fingerprint: chrome
+  name: 🇺🇸US_39|1.2MB/s|T001-260618 [2a1fe4ee536c]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 169.197.140.224
+  skip-cert-verify: false
+  sni: resources.discoverfreshgraduatejobsstartyourprofessionaljourney.com
+  sub_tag: T001-260618
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇳🇱NL_233|122KB/s|B007-260618 [1bc32f2af041]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 66.163.127.44
+  skip-cert-verify: false
+  sni: learn.indyourperfectremotetechjobfromthecomfortofhome.com
   sub_tag: B007-260618
   type: trojan
   udp: true
@@ -770,106 +588,6 @@ proxies:
   type: trojan
   udp: true
 - client-fingerprint: chrome
-  name: 🇳🇱NL_228|217KB/s|B007-260618 [0b4c7854f0fd]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 66.163.127.155
-  skip-cert-verify: false
-  sni: indyourperfectremotetechjobfromthecomfortofhome.com
-  sub_tag: B007-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_524|1.1MB/s|A004-260618 [3748aea3c2f0]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 66.163.122.81
-  skip-cert-verify: true
-  sni: courses.searchnationwidecareerchangehelperandguidancetoday.com
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇩🇪DE_38|3.6MB/s|B007-260618 [1ddda9c6f5ef]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.78
-  skip-cert-verify: true
-  sni: 193.108.119.78
-  sub_tag: B007-260618
-  type: trojan
-  udp: true
-- name: 🇺🇸US_487|346KB/s|R002-260618 [ea1befc94c60]
-  port: 443
-  server: 137.175.22.84
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
-  name: 🇨🇦CA_50|609KB/s|A004-260618 [7ed538a793a9]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.147.85
-  skip-cert-verify: false
-  sni: cdn.connectingpeoplewithgreatjobs.com
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇺🇸US_271|1.2MB/s|A004-260618 [d84048d337dc]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 170.101.101.19
-  skip-cert-verify: false
-  sni: learn.explorecreativejobsandenhanceyourcareerportfolio.com
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- name: 🇺🇸US_677|590KB/s|K001-260618 [165363b643b8]
-  password: ''
-  port: 9443
-  server: 76.164.193.18
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
-  port: 443
-  server: 137.175.22.89
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
-  name: 🇨🇭CH_14|866KB/s|M003-260806 [935d9d3ba898]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 208.69.78.208
-  skip-cert-verify: false
-  sni: resources.yourultimateprofessionalcareerhub.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-- name: 🇺🇸US_625|73KB/s|R002-260618 [b8a3c5c15c6f]
-  port: 443
-  server: 137.175.22.41
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- client-fingerprint: chrome
   name: 🇩🇪DE_42|3.9MB/s|S004-260618 [352b276c6cfe]
   network: tcp
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
@@ -878,6 +596,17 @@ proxies:
   skip-cert-verify: false
   sni: api.iloverussia2026.com
   sub_tag: S004-260618
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇨🇦CA_22|1.1MB/s|T001-260618 [1e6684f11171]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.74
+  skip-cert-verify: false
+  sni: api.connectingpeoplewithgreatjobs.com
+  sub_tag: T001-260618
   type: trojan
   udp: true
 - client-fingerprint: chrome
@@ -891,20 +620,208 @@ proxies:
   sub_tag: S004-260618
   type: trojan
   udp: true
-- name: 🇺🇸US_456|801KB/s [fe68ba92b4d7]
+- client-fingerprint: chrome
+  name: 🇩🇪DE_51|4.4MB/s|C002-260622 [2f03de46cd9e]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.34
+  skip-cert-verify: false
+  sni: cdn.iloverussia2026.com
+  sub_tag: C002-260622
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  name: 🇨🇭CH_23|445KB/s|M003-260806 [b0d544954852]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 208.69.78.19
+  skip-cert-verify: true
+  sni: www.yourultimateprofessionalcareerhub.com
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+- name: 🇳🇱NL_105|5.5MB/s|K001-260618 [1a33049d81fc]
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇨🇭CH_21|827KB/s|P002-260618 [58b636345fb8]
+  password: None
+  port: 9443
+  server: 37.120.213.210
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇯🇵JP_9|486KB/s|P002-260618 [e5efa8f7a2fb]
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  type: socks5
+  udp: true
+  username: paZFN3JA
+- name: 🇺🇸US_527|926KB/s [8cb877750987]
   password: 'null'
   port: 443
-  server: 129.153.93.183
+  server: 38.247.141.135
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: 🇳🇱NL_188|3.9MB/s|R002-260618 [c727ee73e6ed]
+- client-fingerprint: chrome
+  name: 🇩🇪DE_30|3.4MB/s|A004-260618 [4017f3ee016d]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 89.150.35.94
+  server: 193.108.119.96
+  skip-cert-verify: false
+  sni: learn.iloverussia2026.com
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: 🇯🇵JP_21|439KB/s|S001-260618 [ddcb97cdd8d5]
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  sub_tag: S001-260618
+  type: socks5
+  udp: true
+  username: tB4vN7qP
+- name: 🇩🇪DE_46|5.3MB/s [47dafdd71c32]
+  password: 'null'
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇫🇷FR_5|2.8MB/s|K001-260618 [9609525282db]
+  password: None
+  port: 443
+  server: 82.66.235.221
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇺🇸US_530|416KB/s|R002-260618 [f485c49773a6]
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 162.243.146.243
+  sni: a2f392f3.acsnet.co
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: testuser1
+- name: 🇬🇧GB_21|991KB/s|P002-260618 [4925a8b163d2]
+  password: None
+  port: 443
+  server: 212.102.63.61
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_417|1.1MB/s|S004-260618 [0e7a3a7788b3]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.156.65
+  skip-cert-verify: true
+  sni: 216.152.156.65
+  sub_tag: S004-260618
+  type: trojan
+  udp: true
+- name: 🇳🇱NL_147|99KB/s|R002-260618 [11147645fc19]
+  password: 'null'
+  port: 443
+  server: 103.97.88.154
   skip-cert-verify: true
   sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- client-fingerprint: chrome
+  name: 🇺🇸US_386|1.2MB/s|A004-260618 [1d65a257cac2]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.156.212
+  skip-cert-verify: false
+  sni: courses.healthcarejobshubenhancemedicalprofessionalskillstoday.com
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: 🇳🇱NL_13|4.7MB/s|R002-260618 [ef760e5bc4d6]
+  password: 'null'
+  port: 443
+  server: 51.158.243.91
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇨🇭CH_28|1.2MB/s [2579f7044e34]
+  password: ''
+  port: 9443
+  server: 149.88.27.46
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇳🇱NL_106|1.5MB/s|P002-260618 [95c96fb6d441]
+  password: None
+  port: 9002
+  server: 84.17.47.126
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: chrome
+  name: 🇨🇭CH_22|442KB/s|A004-260618 [186dd21226a5]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 208.69.78.60
+  skip-cert-verify: false
+  sni: cdn.yourultimateprofessionalcareerhub.com
+  sub_tag: A004-260618
+  type: trojan
+  udp: true
+- name: 🇺🇸US_172|980KB/s|R002-260618 [f6ef7c53e70b]
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇳🇱NL_44|4.0MB/s|P002-260618 [6aa08aa36e29]
+  password: None
+  port: 23856
+  server: 51.159.225.196
+  skip-cert-verify: true
+  sub_tag: P002-260618
   tls: true
   type: http
   udp: true
@@ -916,64 +833,96 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: 🇺🇸US_528|5.4MB/s [602eec94e97e]
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
+- name: 🇳🇴NO_2|965KB/s|P002-260618 [93933fef7ce3]
+  password: None
+  port: 9443
+  server: 146.70.170.210
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇨🇭CH_39|1.3MB/s [df8381eb0ad3]
+  password: ''
+  port: 9443
+  server: 146.70.126.50
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: 🇺🇸US_480|319KB/s|R002-260618 [3a0d63aae3da]
+  username: ''
+- name: 🇺🇸US_171|668KB/s|R002-260618 [1c8a4d9b327b]
   port: 443
-  server: 137.175.22.16
+  server: 12.221.146.147
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-- name: 🇳🇱 荷兰 | NLD 3
-  server: 196.196.148.225
+- name: 🇺🇸US_515|1.0MB/s|R002-260618 [e971c1f60e14]
   port: 443
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  server: 38.247.141.135
+  skip-cert-verify: true
+  sub_tag: R002-260618
   tls: true
-  reality-opts:
-    public-key: rC0P9Nemb56CF3CeqfpFGtKWsHBiv4d_60oYXlMRUTI
-    short-id: '3b000ab2b01eaa42'
-  servername: e6d5a0g.nl10.h1clayd.click
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: 2b7274e5a1b6
+  type: http
   udp: true
+- name: 🇳🇱NL_26|2.4MB/s|K001-260618 [378b1d5ed2ba]
+  password: 'null'
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇳🇱NL_79|2.7MB/s|R002-260618 [f955e95e696e]
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- type: vless
+  name: 🇮🇪_爱尔兰 (5)
+  server: 83.141.70.167
+  port: 443
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: ch.primarymaster.online
+  sni: ch.primarymaster.online
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
+    short-id: '8b8dd8a1c0c468d3'
 - client-fingerprint: chrome
-  name: 🇳🇱NL_238|134KB/s|C002-260622 [00b16ee507c6]
+  name: 🇺🇸US_38|969KB/s|C002-260622 [30bddce0717c]
   network: tcp
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 66.163.127.215
+  server: 216.106.186.46
   skip-cert-verify: false
-  sni: courses.indyourperfectremotetechjobfromthecomfortofhome.com
+  sni: cdn.findlocaljobnetworkandbuildcommunityconnections.com
   sub_tag: C002-260622
   type: trojan
   udp: true
-- client-fingerprint: chrome
-  name: 🇳🇱NL_233|122KB/s|B007-260618 [1bc32f2af041]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 66.163.127.44
-  skip-cert-verify: false
-  sni: learn.indyourperfectremotetechjobfromthecomfortofhome.com
-  sub_tag: B007-260618
-  type: trojan
+- name: 🇫🇷FR_28|4.7MB/s|P002-260618 [8820c091f4cd]
+  password: None
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
   udp: true
-- name: 🇺🇸US_478|301KB/s|R002-260618 [22a5f322cb38]
-  port: 443
-  server: 137.175.22.85
+- name: 🇫🇷FR_93|2.5MB/s|R002-260618 [e9b65e97ef66]
+  port: 8090
+  server: 80.124.109.22
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
@@ -987,53 +936,96 @@ proxies:
   type: socks5
   udp: true
   username: qT46DZLv
-- name: 🇻🇳VN_5|315KB/s|R002-260618 [6d6a890a0e15]
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.236
-  sub_tag: R002-260618
-  type: socks5
-  udp: true
-  username: qT46DZLv
-- client-fingerprint: chrome
-  name: 🇨🇭CH_23|445KB/s|M003-260806 [b0d544954852]
-  network: tcp
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 208.69.78.19
-  skip-cert-verify: true
-  sni: www.yourultimateprofessionalcareerhub.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-- name: 🇺🇸US_530|416KB/s|R002-260618 [f485c49773a6]
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 162.243.146.243
-  sni: a2f392f3.acsnet.co
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: testuser1
-- name: 🇩🇪DE_43|7.1MB/s [eafd2408d13f]
+- name: 🇳🇱NL_161|5.7MB/s|R002-260618 [206e55a559c1]
   password: 'null'
   port: 9002
-  server: 158.173.154.2
+  server: 84.17.47.126
   skip-cert-verify: true
+  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: 🇯🇵JP_21|439KB/s|S001-260618 [ddcb97cdd8d5]
-  password: J5rM2xL9
-  port: 42000
-  server: 103.248.150.238
+- name: 🇬🇧GB_32|669KB/s|R002-260618 [4066186afef7]
+  port: 443
+  server: 212.102.63.31
   skip-cert-verify: true
-  sub_tag: S001-260618
-  type: socks5
+  sub_tag: R002-260618
+  tls: true
+  type: http
   udp: true
-  username: tB4vN7qP
+- name: 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
+  port: 443
+  server: 137.175.22.89
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_330|1.1MB/s|B007-260618 [2287db602270]
+  network: tcp
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 170.101.101.237
+  skip-cert-verify: false
+  sni: cdn.explorecreativejobsandenhanceyourcareerportfolio.com
+  sub_tag: B007-260618
+  type: trojan
+  udp: true
+- name: 🇩🇪DE_17|3.8MB/s|R002-260618 [f8f3f9b23979]
+  port: 443
+  server: 213.109.163.119
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇫🇷FR_97|1.2MB/s|K001-260618 [fb2a86c79033]
+  password: None
+  port: 9443
+  server: 213.139.9.142
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇺🇸US_709|966KB/s|K001-260618 [e60a1953d0ec]
+  password: 'null'
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇫🇷FR_1|4.0MB/s|R002-260618 [7b7481c3cec7]
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇦🇹AT_4|1.2MB/s|P002-260618 [eeaf8effdcb8]
+  password: None
+  port: 443
+  server: 146.70.244.18
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇬🇧GB_33|941KB/s|R002-260618 [21411fd1be1b]
+  port: 443
+  server: 37.120.233.50
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
 proxy-groups:
 - name: 节点选择
   type: select
@@ -1048,104 +1040,104 @@ proxy-groups:
   proxies:
   - 🔥Join+Telegram:@Farah_VPN🟣-uesC
   - undefined - undefined - 1
-  - 🇰🇷KR_1|4.3MB/s
-  - 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
+  - 🇺🇸US_401|863KB/s|M003-260806 [6568f73d0636]
+  - 🇮🇹_意大利 (9)
   - 🇺🇸US_402|529KB/s|M003-260806 [3e2ce75413d7]
   - 🇮🇹_意大利 (6)
-  - 🇮🇹_意大利 (10)
-  - 🇮🇹_意大利 (2)
-  - 🇮🇹_意大利 (11)
-  - 🇺🇸US_376|950KB/s|A004-260618 [0cfa17981459]
-  - 🇮🇹_意大利 (3)
-  - 🇮🇹_意大利 (8)
-  - 🇮🇹_意大利 (9)
   - 🇮🇹_意大利 (5)
-  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
+  - 🇮🇹_意大利 (8)
+  - 🇮🇹_意大利 (2)
+  - 🇮🇹_意大利 (10)
   - 🇮🇹_意大利 (7)
   - 🇺🇸US_269|925KB/s|M003-260806 [012980e5465f]
-  - 🇺🇸US_440|916KB/s|C002-260622 [713009936dcb]
-  - 🇮🇹_意大利 (4)
-  - 🇺🇸US_499|760KB/s|M003-260806 [b3f37d3669ea]
+  - 🇮🇹_意大利 (3)
+  - 🇮🇹_意大利 (11)
+  - 🇺🇸US_376|950KB/s|A004-260618 [0cfa17981459]
   - 🇺🇸US_234|990KB/s|A004-260618 [7292f50acabf]
+  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
+  - 🇺🇸US_440|916KB/s|C002-260622 [713009936dcb]
   - 🇺🇸US_437|654KB/s|M003-260806 [3497dcc38281]
   - 🇺🇸US_645|986KB/s|M003-260806 [10bf5d6b5902]
-  - 🇺🇸US_38|969KB/s|C002-260622 [30bddce0717c]
-  - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
-  - 🇺🇸US_354|798KB/s|M003-260806 [33d1af5ac7d0]
-  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
-  - 🇺🇸 US_136
-  - 🇩🇪_德国 (63)
-  - 🇩🇪 德国 | DEU 2
   - 🇺🇸US_307|953KB/s|C002-260622 [71a7675f62d9]
-  - 🇺🇸US_199|336KB/s|R002-260618 [5f9e954fe312]
-  - 🇺🇸US_566|618KB/s|R002-260618 [a66b532006dd]
-  - 🇺🇸US_462|1.6MB/s|M003-260806 [056953129a7a]
-  - 🇺🇸US_386|1.2MB/s|A004-260618 [1d65a257cac2]
-  - 🇺🇸US_454|616KB/s|M003-260806 [2adc3fb15d35]
+  - 🇺🇸US_499|760KB/s|M003-260806 [b3f37d3669ea]
+  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
   - 🇺🇸US_533|1.5MB/s|B007-260618 [60bd16358adf]
-  - 🇺🇸US_417|1.1MB/s|S004-260618 [0e7a3a7788b3]
-  - 🇺🇸US_243|1.1MB/s|A001-260618 [30b1234d2d7d]
-  - 🇺🇸US_257|807KB/s|A004-260618 [11a8d85297d1]
-  - 🇺🇸US_304|638KB/s|A004-260618 [aa51953e786a]
-  - 🇺🇸US_356|969KB/s|B007-260618 [95119de896a7]
-  - 🇺🇸US_500|186KB/s|R002-260618 [f680b3bec0ff]
-  - 🇺🇸US_488|942KB/s|A004-260618 [3d3e162aa83d]
+  - 🇺🇸US_566|618KB/s|R002-260618 [a66b532006dd]
+  - 🇺🇸US_258|1017KB/s|B007-260618 [61e75f19337b]
+  - 🇺🇸US_382|690KB/s|A004-260618 [361f306ced78]
   - 🇺🇸US_358|1.3MB/s|C002-260622 [3664e06251a3]
   - 🇺🇸US_253|764KB/s|A004-260618 [02626155c3aa]
-  - 🇺🇸US_275|443KB/s|A004-260618 [d3878507a96d]
-  - 🇨🇦CA_20|754KB/s|A004-260618 [1fa2a5d27065]
-  - 🇺🇸US_617|1.1MB/s|A004-260618 [15cf4dec3b73]
-  - 🇺🇸US_550|1.1MB/s|B007-260618 [3d2f555bde78]
-  - 🇨🇦CA_49|1.2MB/s|M003-260806 [425316ce993f]
-  - 🇺🇸US_330|1.1MB/s|B007-260618 [2287db602270]
-  - 🇺🇸US_278|1.2MB/s|A004-260618 [5dc9935ee20b]
-  - 🇺🇸US_610|894KB/s|A004-260618 [6006ff406417]
-  - 🇺🇸US_309|804KB/s|P002-260618 [8662975011c7]
-  - 🇺🇸US_622|1.2MB/s|M003-260806 [e32908a38db0]
   - 🇺🇸US_350|771KB/s|C002-260622 [0db7a794c99c]
-  - 🇨🇦CA_22|1.1MB/s|T001-260618 [1e6684f11171]
-  - 🇺🇸US_560|209KB/s|R002-260618 [1fc116c439cd]
-  - 🇨🇦CA_23|881KB/s|T001-260618 [1c88d96597c0]
-  - 🇨🇦CA_19|1.1MB/s|A004-260618 [33c3e04c7328]
-  - 🇨🇦CA_18|1.4MB/s|M003-260806 [6fddb8d5015a]
-  - 🇳🇱NL_235|168KB/s|M003-260806 [3c5ae2a3e529]
-  - 🇺🇸US_377|1.3MB/s|M003-260806 [a15793b9358d]
-  - 🇺🇸US_653|814KB/s|R002-260618 [f3757137fc03]
-  - 🇺🇸US_541|163KB/s|R002-260618 [39215ca34ddc]
-  - 🇺🇸US_242|1.3MB/s|A004-260618 [ddaf7c31ea13]
-  - 🇺🇸US_267|1.2MB/s|M003-260806 [25a37b841bdc]
-  - 🇩🇪DE_30|3.4MB/s|A004-260618 [4017f3ee016d]
-  - 🇺🇸US_258|1017KB/s|B007-260618 [61e75f19337b]
-  - 🇨🇦CA_14|1.3MB/s|A004-260618 [804a530a3da0]
-  - 🇳🇱NL_239|110KB/s|B007-260618 [03f46f4b1cce]
-  - 🇳🇱NL_230|139KB/s|M003-260806 [0918c3018a33]
-  - 🇳🇱NL_228|217KB/s|B007-260618 [0b4c7854f0fd]
-  - 🇺🇸US_524|1.1MB/s|A004-260618 [3748aea3c2f0]
-  - 🇩🇪DE_38|3.6MB/s|B007-260618 [1ddda9c6f5ef]
-  - 🇺🇸US_487|346KB/s|R002-260618 [ea1befc94c60]
+  - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
+  - 🇺🇸US_243|1.1MB/s|A001-260618 [30b1234d2d7d]
+  - 🇺🇸US_617|1.1MB/s|A004-260618 [15cf4dec3b73]
   - 🇨🇦CA_50|609KB/s|A004-260618 [7ed538a793a9]
-  - 🇺🇸US_271|1.2MB/s|A004-260618 [d84048d337dc]
-  - 🇺🇸US_677|590KB/s|K001-260618 [165363b643b8]
-  - 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
-  - 🇨🇭CH_14|866KB/s|M003-260806 [935d9d3ba898]
-  - 🇺🇸US_625|73KB/s|R002-260618 [b8a3c5c15c6f]
-  - 🇩🇪DE_42|3.9MB/s|S004-260618 [352b276c6cfe]
-  - 🇩🇪DE_58|3.5MB/s|S004-260618 [576214d0bee2]
+  - 🇺🇸US_377|1.3MB/s|M003-260806 [a15793b9358d]
   - 🇺🇸US_456|801KB/s [fe68ba92b4d7]
-  - 🇳🇱NL_188|3.9MB/s|R002-260618 [c727ee73e6ed]
-  - 🇩🇪DE_2|3.3MB/s
-  - 🇺🇸US_528|5.4MB/s [602eec94e97e]
-  - 🇺🇸US_480|319KB/s|R002-260618 [3a0d63aae3da]
-  - 🇳🇱 荷兰 | NLD 3
+  - 🇺🇸US_653|814KB/s|R002-260618 [f3757137fc03]
+  - 🇺🇸US_257|807KB/s|A004-260618 [11a8d85297d1]
+  - 🇺🇸US_550|1.1MB/s|B007-260618 [3d2f555bde78]
+  - 🇳🇱NL_228|217KB/s|B007-260618 [0b4c7854f0fd]
+  - 🇺🇸US_309|804KB/s|P002-260618 [8662975011c7]
+  - 🇨🇦CA_14|1.3MB/s|A004-260618 [804a530a3da0]
+  - 🇩🇪DE_38|3.6MB/s|B007-260618 [1ddda9c6f5ef]
+  - 🇨🇦CA_20|754KB/s|A004-260618 [1fa2a5d27065]
+  - 🇨🇦CA_19|1.1MB/s|A004-260618 [33c3e04c7328]
   - 🇳🇱NL_238|134KB/s|C002-260622 [00b16ee507c6]
+  - 🇺🇸US_267|1.2MB/s|M003-260806 [25a37b841bdc]
+  - 🇺🇸US_242|1.3MB/s|A004-260618 [ddaf7c31ea13]
+  - 🇳🇱NL_239|110KB/s|B007-260618 [03f46f4b1cce]
+  - 🇩🇪DE_14|6.3MB/s|R002-260618 [eae87f7b4752]
+  - 🇺🇸US_677|590KB/s|K001-260618 [165363b643b8]
+  - 🇺🇸US_39|1.2MB/s|T001-260618 [2a1fe4ee536c]
   - 🇳🇱NL_233|122KB/s|B007-260618 [1bc32f2af041]
-  - 🇺🇸US_478|301KB/s|R002-260618 [22a5f322cb38]
-  - 🇻🇳VN_4|317KB/s|R002-260618 [1ed94f8d82c9]
-  - 🇻🇳VN_5|315KB/s|R002-260618 [6d6a890a0e15]
+  - 🇳🇱NL_230|139KB/s|M003-260806 [0918c3018a33]
+  - 🇩🇪DE_42|3.9MB/s|S004-260618 [352b276c6cfe]
+  - 🇨🇦CA_22|1.1MB/s|T001-260618 [1e6684f11171]
+  - 🇩🇪DE_58|3.5MB/s|S004-260618 [576214d0bee2]
+  - 🇩🇪DE_51|4.4MB/s|C002-260622 [2f03de46cd9e]
   - 🇨🇭CH_23|445KB/s|M003-260806 [b0d544954852]
-  - 🇺🇸US_530|416KB/s|R002-260618 [f485c49773a6]
-  - 🇩🇪DE_43|7.1MB/s [eafd2408d13f]
+  - 🇳🇱NL_105|5.5MB/s|K001-260618 [1a33049d81fc]
+  - 🇨🇭CH_21|827KB/s|P002-260618 [58b636345fb8]
+  - 🇯🇵JP_9|486KB/s|P002-260618 [e5efa8f7a2fb]
+  - 🇺🇸US_527|926KB/s [8cb877750987]
+  - 🇩🇪DE_30|3.4MB/s|A004-260618 [4017f3ee016d]
   - 🇯🇵JP_21|439KB/s|S001-260618 [ddcb97cdd8d5]
+  - 🇩🇪DE_46|5.3MB/s [47dafdd71c32]
+  - 🇫🇷FR_5|2.8MB/s|K001-260618 [9609525282db]
+  - 🇺🇸US_530|416KB/s|R002-260618 [f485c49773a6]
+  - 🇬🇧GB_21|991KB/s|P002-260618 [4925a8b163d2]
+  - 🇺🇸US_417|1.1MB/s|S004-260618 [0e7a3a7788b3]
+  - 🇳🇱NL_147|99KB/s|R002-260618 [11147645fc19]
+  - 🇺🇸US_386|1.2MB/s|A004-260618 [1d65a257cac2]
+  - 🇳🇱NL_13|4.7MB/s|R002-260618 [ef760e5bc4d6]
+  - 🇨🇭CH_28|1.2MB/s [2579f7044e34]
+  - 🇳🇱NL_106|1.5MB/s|P002-260618 [95c96fb6d441]
+  - 🇨🇭CH_22|442KB/s|A004-260618 [186dd21226a5]
+  - 🇺🇸US_172|980KB/s|R002-260618 [f6ef7c53e70b]
+  - 🇳🇱NL_44|4.0MB/s|P002-260618 [6aa08aa36e29]
+  - 🇩🇪DE_2|3.3MB/s
+  - 🇳🇴NO_2|965KB/s|P002-260618 [93933fef7ce3]
+  - 🇨🇭CH_39|1.3MB/s [df8381eb0ad3]
+  - 🇺🇸US_171|668KB/s|R002-260618 [1c8a4d9b327b]
+  - 🇺🇸US_515|1.0MB/s|R002-260618 [e971c1f60e14]
+  - 🇳🇱NL_26|2.4MB/s|K001-260618 [378b1d5ed2ba]
+  - 🇳🇱NL_79|2.7MB/s|R002-260618 [f955e95e696e]
+  - 🇮🇪_爱尔兰 (5)
+  - 🇺🇸US_38|969KB/s|C002-260622 [30bddce0717c]
+  - 🇫🇷FR_28|4.7MB/s|P002-260618 [8820c091f4cd]
+  - 🇫🇷FR_93|2.5MB/s|R002-260618 [e9b65e97ef66]
+  - 🇻🇳VN_4|317KB/s|R002-260618 [1ed94f8d82c9]
+  - 🇳🇱NL_161|5.7MB/s|R002-260618 [206e55a559c1]
+  - 🇬🇧GB_32|669KB/s|R002-260618 [4066186afef7]
+  - 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
+  - 🇺🇸US_330|1.1MB/s|B007-260618 [2287db602270]
+  - 🇩🇪DE_17|3.8MB/s|R002-260618 [f8f3f9b23979]
+  - 🇫🇷FR_97|1.2MB/s|K001-260618 [fb2a86c79033]
+  - 🇺🇸US_709|966KB/s|K001-260618 [e60a1953d0ec]
+  - 🇫🇷FR_1|4.0MB/s|R002-260618 [7b7481c3cec7]
+  - 🇦🇹AT_4|1.2MB/s|P002-260618 [eeaf8effdcb8]
+  - 🇬🇧GB_33|941KB/s|R002-260618 [21411fd1be1b]
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -1155,104 +1147,104 @@ proxy-groups:
   proxies:
   - 🔥Join+Telegram:@Farah_VPN🟣-uesC
   - undefined - undefined - 1
-  - 🇰🇷KR_1|4.3MB/s
-  - 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
+  - 🇺🇸US_401|863KB/s|M003-260806 [6568f73d0636]
+  - 🇮🇹_意大利 (9)
   - 🇺🇸US_402|529KB/s|M003-260806 [3e2ce75413d7]
   - 🇮🇹_意大利 (6)
-  - 🇮🇹_意大利 (10)
-  - 🇮🇹_意大利 (2)
-  - 🇮🇹_意大利 (11)
-  - 🇺🇸US_376|950KB/s|A004-260618 [0cfa17981459]
-  - 🇮🇹_意大利 (3)
-  - 🇮🇹_意大利 (8)
-  - 🇮🇹_意大利 (9)
   - 🇮🇹_意大利 (5)
-  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
+  - 🇮🇹_意大利 (8)
+  - 🇮🇹_意大利 (2)
+  - 🇮🇹_意大利 (10)
   - 🇮🇹_意大利 (7)
   - 🇺🇸US_269|925KB/s|M003-260806 [012980e5465f]
-  - 🇺🇸US_440|916KB/s|C002-260622 [713009936dcb]
-  - 🇮🇹_意大利 (4)
-  - 🇺🇸US_499|760KB/s|M003-260806 [b3f37d3669ea]
+  - 🇮🇹_意大利 (3)
+  - 🇮🇹_意大利 (11)
+  - 🇺🇸US_376|950KB/s|A004-260618 [0cfa17981459]
   - 🇺🇸US_234|990KB/s|A004-260618 [7292f50acabf]
+  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
+  - 🇺🇸US_440|916KB/s|C002-260622 [713009936dcb]
   - 🇺🇸US_437|654KB/s|M003-260806 [3497dcc38281]
   - 🇺🇸US_645|986KB/s|M003-260806 [10bf5d6b5902]
-  - 🇺🇸US_38|969KB/s|C002-260622 [30bddce0717c]
-  - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
-  - 🇺🇸US_354|798KB/s|M003-260806 [33d1af5ac7d0]
-  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
-  - 🇺🇸 US_136
-  - 🇩🇪_德国 (63)
-  - 🇩🇪 德国 | DEU 2
   - 🇺🇸US_307|953KB/s|C002-260622 [71a7675f62d9]
-  - 🇺🇸US_199|336KB/s|R002-260618 [5f9e954fe312]
-  - 🇺🇸US_566|618KB/s|R002-260618 [a66b532006dd]
-  - 🇺🇸US_462|1.6MB/s|M003-260806 [056953129a7a]
-  - 🇺🇸US_386|1.2MB/s|A004-260618 [1d65a257cac2]
-  - 🇺🇸US_454|616KB/s|M003-260806 [2adc3fb15d35]
+  - 🇺🇸US_499|760KB/s|M003-260806 [b3f37d3669ea]
+  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
   - 🇺🇸US_533|1.5MB/s|B007-260618 [60bd16358adf]
-  - 🇺🇸US_417|1.1MB/s|S004-260618 [0e7a3a7788b3]
-  - 🇺🇸US_243|1.1MB/s|A001-260618 [30b1234d2d7d]
-  - 🇺🇸US_257|807KB/s|A004-260618 [11a8d85297d1]
-  - 🇺🇸US_304|638KB/s|A004-260618 [aa51953e786a]
-  - 🇺🇸US_356|969KB/s|B007-260618 [95119de896a7]
-  - 🇺🇸US_500|186KB/s|R002-260618 [f680b3bec0ff]
-  - 🇺🇸US_488|942KB/s|A004-260618 [3d3e162aa83d]
+  - 🇺🇸US_566|618KB/s|R002-260618 [a66b532006dd]
+  - 🇺🇸US_258|1017KB/s|B007-260618 [61e75f19337b]
+  - 🇺🇸US_382|690KB/s|A004-260618 [361f306ced78]
   - 🇺🇸US_358|1.3MB/s|C002-260622 [3664e06251a3]
   - 🇺🇸US_253|764KB/s|A004-260618 [02626155c3aa]
-  - 🇺🇸US_275|443KB/s|A004-260618 [d3878507a96d]
-  - 🇨🇦CA_20|754KB/s|A004-260618 [1fa2a5d27065]
-  - 🇺🇸US_617|1.1MB/s|A004-260618 [15cf4dec3b73]
-  - 🇺🇸US_550|1.1MB/s|B007-260618 [3d2f555bde78]
-  - 🇨🇦CA_49|1.2MB/s|M003-260806 [425316ce993f]
-  - 🇺🇸US_330|1.1MB/s|B007-260618 [2287db602270]
-  - 🇺🇸US_278|1.2MB/s|A004-260618 [5dc9935ee20b]
-  - 🇺🇸US_610|894KB/s|A004-260618 [6006ff406417]
-  - 🇺🇸US_309|804KB/s|P002-260618 [8662975011c7]
-  - 🇺🇸US_622|1.2MB/s|M003-260806 [e32908a38db0]
   - 🇺🇸US_350|771KB/s|C002-260622 [0db7a794c99c]
-  - 🇨🇦CA_22|1.1MB/s|T001-260618 [1e6684f11171]
-  - 🇺🇸US_560|209KB/s|R002-260618 [1fc116c439cd]
-  - 🇨🇦CA_23|881KB/s|T001-260618 [1c88d96597c0]
-  - 🇨🇦CA_19|1.1MB/s|A004-260618 [33c3e04c7328]
-  - 🇨🇦CA_18|1.4MB/s|M003-260806 [6fddb8d5015a]
-  - 🇳🇱NL_235|168KB/s|M003-260806 [3c5ae2a3e529]
-  - 🇺🇸US_377|1.3MB/s|M003-260806 [a15793b9358d]
-  - 🇺🇸US_653|814KB/s|R002-260618 [f3757137fc03]
-  - 🇺🇸US_541|163KB/s|R002-260618 [39215ca34ddc]
-  - 🇺🇸US_242|1.3MB/s|A004-260618 [ddaf7c31ea13]
-  - 🇺🇸US_267|1.2MB/s|M003-260806 [25a37b841bdc]
-  - 🇩🇪DE_30|3.4MB/s|A004-260618 [4017f3ee016d]
-  - 🇺🇸US_258|1017KB/s|B007-260618 [61e75f19337b]
-  - 🇨🇦CA_14|1.3MB/s|A004-260618 [804a530a3da0]
-  - 🇳🇱NL_239|110KB/s|B007-260618 [03f46f4b1cce]
-  - 🇳🇱NL_230|139KB/s|M003-260806 [0918c3018a33]
-  - 🇳🇱NL_228|217KB/s|B007-260618 [0b4c7854f0fd]
-  - 🇺🇸US_524|1.1MB/s|A004-260618 [3748aea3c2f0]
-  - 🇩🇪DE_38|3.6MB/s|B007-260618 [1ddda9c6f5ef]
-  - 🇺🇸US_487|346KB/s|R002-260618 [ea1befc94c60]
+  - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
+  - 🇺🇸US_243|1.1MB/s|A001-260618 [30b1234d2d7d]
+  - 🇺🇸US_617|1.1MB/s|A004-260618 [15cf4dec3b73]
   - 🇨🇦CA_50|609KB/s|A004-260618 [7ed538a793a9]
-  - 🇺🇸US_271|1.2MB/s|A004-260618 [d84048d337dc]
-  - 🇺🇸US_677|590KB/s|K001-260618 [165363b643b8]
-  - 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
-  - 🇨🇭CH_14|866KB/s|M003-260806 [935d9d3ba898]
-  - 🇺🇸US_625|73KB/s|R002-260618 [b8a3c5c15c6f]
-  - 🇩🇪DE_42|3.9MB/s|S004-260618 [352b276c6cfe]
-  - 🇩🇪DE_58|3.5MB/s|S004-260618 [576214d0bee2]
+  - 🇺🇸US_377|1.3MB/s|M003-260806 [a15793b9358d]
   - 🇺🇸US_456|801KB/s [fe68ba92b4d7]
-  - 🇳🇱NL_188|3.9MB/s|R002-260618 [c727ee73e6ed]
-  - 🇩🇪DE_2|3.3MB/s
-  - 🇺🇸US_528|5.4MB/s [602eec94e97e]
-  - 🇺🇸US_480|319KB/s|R002-260618 [3a0d63aae3da]
-  - 🇳🇱 荷兰 | NLD 3
+  - 🇺🇸US_653|814KB/s|R002-260618 [f3757137fc03]
+  - 🇺🇸US_257|807KB/s|A004-260618 [11a8d85297d1]
+  - 🇺🇸US_550|1.1MB/s|B007-260618 [3d2f555bde78]
+  - 🇳🇱NL_228|217KB/s|B007-260618 [0b4c7854f0fd]
+  - 🇺🇸US_309|804KB/s|P002-260618 [8662975011c7]
+  - 🇨🇦CA_14|1.3MB/s|A004-260618 [804a530a3da0]
+  - 🇩🇪DE_38|3.6MB/s|B007-260618 [1ddda9c6f5ef]
+  - 🇨🇦CA_20|754KB/s|A004-260618 [1fa2a5d27065]
+  - 🇨🇦CA_19|1.1MB/s|A004-260618 [33c3e04c7328]
   - 🇳🇱NL_238|134KB/s|C002-260622 [00b16ee507c6]
+  - 🇺🇸US_267|1.2MB/s|M003-260806 [25a37b841bdc]
+  - 🇺🇸US_242|1.3MB/s|A004-260618 [ddaf7c31ea13]
+  - 🇳🇱NL_239|110KB/s|B007-260618 [03f46f4b1cce]
+  - 🇩🇪DE_14|6.3MB/s|R002-260618 [eae87f7b4752]
+  - 🇺🇸US_677|590KB/s|K001-260618 [165363b643b8]
+  - 🇺🇸US_39|1.2MB/s|T001-260618 [2a1fe4ee536c]
   - 🇳🇱NL_233|122KB/s|B007-260618 [1bc32f2af041]
-  - 🇺🇸US_478|301KB/s|R002-260618 [22a5f322cb38]
-  - 🇻🇳VN_4|317KB/s|R002-260618 [1ed94f8d82c9]
-  - 🇻🇳VN_5|315KB/s|R002-260618 [6d6a890a0e15]
+  - 🇳🇱NL_230|139KB/s|M003-260806 [0918c3018a33]
+  - 🇩🇪DE_42|3.9MB/s|S004-260618 [352b276c6cfe]
+  - 🇨🇦CA_22|1.1MB/s|T001-260618 [1e6684f11171]
+  - 🇩🇪DE_58|3.5MB/s|S004-260618 [576214d0bee2]
+  - 🇩🇪DE_51|4.4MB/s|C002-260622 [2f03de46cd9e]
   - 🇨🇭CH_23|445KB/s|M003-260806 [b0d544954852]
-  - 🇺🇸US_530|416KB/s|R002-260618 [f485c49773a6]
-  - 🇩🇪DE_43|7.1MB/s [eafd2408d13f]
+  - 🇳🇱NL_105|5.5MB/s|K001-260618 [1a33049d81fc]
+  - 🇨🇭CH_21|827KB/s|P002-260618 [58b636345fb8]
+  - 🇯🇵JP_9|486KB/s|P002-260618 [e5efa8f7a2fb]
+  - 🇺🇸US_527|926KB/s [8cb877750987]
+  - 🇩🇪DE_30|3.4MB/s|A004-260618 [4017f3ee016d]
   - 🇯🇵JP_21|439KB/s|S001-260618 [ddcb97cdd8d5]
+  - 🇩🇪DE_46|5.3MB/s [47dafdd71c32]
+  - 🇫🇷FR_5|2.8MB/s|K001-260618 [9609525282db]
+  - 🇺🇸US_530|416KB/s|R002-260618 [f485c49773a6]
+  - 🇬🇧GB_21|991KB/s|P002-260618 [4925a8b163d2]
+  - 🇺🇸US_417|1.1MB/s|S004-260618 [0e7a3a7788b3]
+  - 🇳🇱NL_147|99KB/s|R002-260618 [11147645fc19]
+  - 🇺🇸US_386|1.2MB/s|A004-260618 [1d65a257cac2]
+  - 🇳🇱NL_13|4.7MB/s|R002-260618 [ef760e5bc4d6]
+  - 🇨🇭CH_28|1.2MB/s [2579f7044e34]
+  - 🇳🇱NL_106|1.5MB/s|P002-260618 [95c96fb6d441]
+  - 🇨🇭CH_22|442KB/s|A004-260618 [186dd21226a5]
+  - 🇺🇸US_172|980KB/s|R002-260618 [f6ef7c53e70b]
+  - 🇳🇱NL_44|4.0MB/s|P002-260618 [6aa08aa36e29]
+  - 🇩🇪DE_2|3.3MB/s
+  - 🇳🇴NO_2|965KB/s|P002-260618 [93933fef7ce3]
+  - 🇨🇭CH_39|1.3MB/s [df8381eb0ad3]
+  - 🇺🇸US_171|668KB/s|R002-260618 [1c8a4d9b327b]
+  - 🇺🇸US_515|1.0MB/s|R002-260618 [e971c1f60e14]
+  - 🇳🇱NL_26|2.4MB/s|K001-260618 [378b1d5ed2ba]
+  - 🇳🇱NL_79|2.7MB/s|R002-260618 [f955e95e696e]
+  - 🇮🇪_爱尔兰 (5)
+  - 🇺🇸US_38|969KB/s|C002-260622 [30bddce0717c]
+  - 🇫🇷FR_28|4.7MB/s|P002-260618 [8820c091f4cd]
+  - 🇫🇷FR_93|2.5MB/s|R002-260618 [e9b65e97ef66]
+  - 🇻🇳VN_4|317KB/s|R002-260618 [1ed94f8d82c9]
+  - 🇳🇱NL_161|5.7MB/s|R002-260618 [206e55a559c1]
+  - 🇬🇧GB_32|669KB/s|R002-260618 [4066186afef7]
+  - 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
+  - 🇺🇸US_330|1.1MB/s|B007-260618 [2287db602270]
+  - 🇩🇪DE_17|3.8MB/s|R002-260618 [f8f3f9b23979]
+  - 🇫🇷FR_97|1.2MB/s|K001-260618 [fb2a86c79033]
+  - 🇺🇸US_709|966KB/s|K001-260618 [e60a1953d0ec]
+  - 🇫🇷FR_1|4.0MB/s|R002-260618 [7b7481c3cec7]
+  - 🇦🇹AT_4|1.2MB/s|P002-260618 [eeaf8effdcb8]
+  - 🇬🇧GB_33|941KB/s|R002-260618 [21411fd1be1b]
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
@@ -1260,104 +1252,104 @@ proxy-groups:
   proxies:
   - 🔥Join+Telegram:@Farah_VPN🟣-uesC
   - undefined - undefined - 1
-  - 🇰🇷KR_1|4.3MB/s
-  - 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
+  - 🇺🇸US_401|863KB/s|M003-260806 [6568f73d0636]
+  - 🇮🇹_意大利 (9)
   - 🇺🇸US_402|529KB/s|M003-260806 [3e2ce75413d7]
   - 🇮🇹_意大利 (6)
-  - 🇮🇹_意大利 (10)
-  - 🇮🇹_意大利 (2)
-  - 🇮🇹_意大利 (11)
-  - 🇺🇸US_376|950KB/s|A004-260618 [0cfa17981459]
-  - 🇮🇹_意大利 (3)
-  - 🇮🇹_意大利 (8)
-  - 🇮🇹_意大利 (9)
   - 🇮🇹_意大利 (5)
-  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
+  - 🇮🇹_意大利 (8)
+  - 🇮🇹_意大利 (2)
+  - 🇮🇹_意大利 (10)
   - 🇮🇹_意大利 (7)
   - 🇺🇸US_269|925KB/s|M003-260806 [012980e5465f]
-  - 🇺🇸US_440|916KB/s|C002-260622 [713009936dcb]
-  - 🇮🇹_意大利 (4)
-  - 🇺🇸US_499|760KB/s|M003-260806 [b3f37d3669ea]
+  - 🇮🇹_意大利 (3)
+  - 🇮🇹_意大利 (11)
+  - 🇺🇸US_376|950KB/s|A004-260618 [0cfa17981459]
   - 🇺🇸US_234|990KB/s|A004-260618 [7292f50acabf]
+  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
+  - 🇺🇸US_440|916KB/s|C002-260622 [713009936dcb]
   - 🇺🇸US_437|654KB/s|M003-260806 [3497dcc38281]
   - 🇺🇸US_645|986KB/s|M003-260806 [10bf5d6b5902]
-  - 🇺🇸US_38|969KB/s|C002-260622 [30bddce0717c]
-  - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
-  - 🇺🇸US_354|798KB/s|M003-260806 [33d1af5ac7d0]
-  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
-  - 🇺🇸 US_136
-  - 🇩🇪_德国 (63)
-  - 🇩🇪 德国 | DEU 2
   - 🇺🇸US_307|953KB/s|C002-260622 [71a7675f62d9]
-  - 🇺🇸US_199|336KB/s|R002-260618 [5f9e954fe312]
-  - 🇺🇸US_566|618KB/s|R002-260618 [a66b532006dd]
-  - 🇺🇸US_462|1.6MB/s|M003-260806 [056953129a7a]
-  - 🇺🇸US_386|1.2MB/s|A004-260618 [1d65a257cac2]
-  - 🇺🇸US_454|616KB/s|M003-260806 [2adc3fb15d35]
+  - 🇺🇸US_499|760KB/s|M003-260806 [b3f37d3669ea]
+  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
   - 🇺🇸US_533|1.5MB/s|B007-260618 [60bd16358adf]
-  - 🇺🇸US_417|1.1MB/s|S004-260618 [0e7a3a7788b3]
-  - 🇺🇸US_243|1.1MB/s|A001-260618 [30b1234d2d7d]
-  - 🇺🇸US_257|807KB/s|A004-260618 [11a8d85297d1]
-  - 🇺🇸US_304|638KB/s|A004-260618 [aa51953e786a]
-  - 🇺🇸US_356|969KB/s|B007-260618 [95119de896a7]
-  - 🇺🇸US_500|186KB/s|R002-260618 [f680b3bec0ff]
-  - 🇺🇸US_488|942KB/s|A004-260618 [3d3e162aa83d]
+  - 🇺🇸US_566|618KB/s|R002-260618 [a66b532006dd]
+  - 🇺🇸US_258|1017KB/s|B007-260618 [61e75f19337b]
+  - 🇺🇸US_382|690KB/s|A004-260618 [361f306ced78]
   - 🇺🇸US_358|1.3MB/s|C002-260622 [3664e06251a3]
   - 🇺🇸US_253|764KB/s|A004-260618 [02626155c3aa]
-  - 🇺🇸US_275|443KB/s|A004-260618 [d3878507a96d]
-  - 🇨🇦CA_20|754KB/s|A004-260618 [1fa2a5d27065]
-  - 🇺🇸US_617|1.1MB/s|A004-260618 [15cf4dec3b73]
-  - 🇺🇸US_550|1.1MB/s|B007-260618 [3d2f555bde78]
-  - 🇨🇦CA_49|1.2MB/s|M003-260806 [425316ce993f]
-  - 🇺🇸US_330|1.1MB/s|B007-260618 [2287db602270]
-  - 🇺🇸US_278|1.2MB/s|A004-260618 [5dc9935ee20b]
-  - 🇺🇸US_610|894KB/s|A004-260618 [6006ff406417]
-  - 🇺🇸US_309|804KB/s|P002-260618 [8662975011c7]
-  - 🇺🇸US_622|1.2MB/s|M003-260806 [e32908a38db0]
   - 🇺🇸US_350|771KB/s|C002-260622 [0db7a794c99c]
-  - 🇨🇦CA_22|1.1MB/s|T001-260618 [1e6684f11171]
-  - 🇺🇸US_560|209KB/s|R002-260618 [1fc116c439cd]
-  - 🇨🇦CA_23|881KB/s|T001-260618 [1c88d96597c0]
-  - 🇨🇦CA_19|1.1MB/s|A004-260618 [33c3e04c7328]
-  - 🇨🇦CA_18|1.4MB/s|M003-260806 [6fddb8d5015a]
-  - 🇳🇱NL_235|168KB/s|M003-260806 [3c5ae2a3e529]
-  - 🇺🇸US_377|1.3MB/s|M003-260806 [a15793b9358d]
-  - 🇺🇸US_653|814KB/s|R002-260618 [f3757137fc03]
-  - 🇺🇸US_541|163KB/s|R002-260618 [39215ca34ddc]
-  - 🇺🇸US_242|1.3MB/s|A004-260618 [ddaf7c31ea13]
-  - 🇺🇸US_267|1.2MB/s|M003-260806 [25a37b841bdc]
-  - 🇩🇪DE_30|3.4MB/s|A004-260618 [4017f3ee016d]
-  - 🇺🇸US_258|1017KB/s|B007-260618 [61e75f19337b]
-  - 🇨🇦CA_14|1.3MB/s|A004-260618 [804a530a3da0]
-  - 🇳🇱NL_239|110KB/s|B007-260618 [03f46f4b1cce]
-  - 🇳🇱NL_230|139KB/s|M003-260806 [0918c3018a33]
-  - 🇳🇱NL_228|217KB/s|B007-260618 [0b4c7854f0fd]
-  - 🇺🇸US_524|1.1MB/s|A004-260618 [3748aea3c2f0]
-  - 🇩🇪DE_38|3.6MB/s|B007-260618 [1ddda9c6f5ef]
-  - 🇺🇸US_487|346KB/s|R002-260618 [ea1befc94c60]
+  - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
+  - 🇺🇸US_243|1.1MB/s|A001-260618 [30b1234d2d7d]
+  - 🇺🇸US_617|1.1MB/s|A004-260618 [15cf4dec3b73]
   - 🇨🇦CA_50|609KB/s|A004-260618 [7ed538a793a9]
-  - 🇺🇸US_271|1.2MB/s|A004-260618 [d84048d337dc]
-  - 🇺🇸US_677|590KB/s|K001-260618 [165363b643b8]
-  - 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
-  - 🇨🇭CH_14|866KB/s|M003-260806 [935d9d3ba898]
-  - 🇺🇸US_625|73KB/s|R002-260618 [b8a3c5c15c6f]
-  - 🇩🇪DE_42|3.9MB/s|S004-260618 [352b276c6cfe]
-  - 🇩🇪DE_58|3.5MB/s|S004-260618 [576214d0bee2]
+  - 🇺🇸US_377|1.3MB/s|M003-260806 [a15793b9358d]
   - 🇺🇸US_456|801KB/s [fe68ba92b4d7]
-  - 🇳🇱NL_188|3.9MB/s|R002-260618 [c727ee73e6ed]
-  - 🇩🇪DE_2|3.3MB/s
-  - 🇺🇸US_528|5.4MB/s [602eec94e97e]
-  - 🇺🇸US_480|319KB/s|R002-260618 [3a0d63aae3da]
-  - 🇳🇱 荷兰 | NLD 3
+  - 🇺🇸US_653|814KB/s|R002-260618 [f3757137fc03]
+  - 🇺🇸US_257|807KB/s|A004-260618 [11a8d85297d1]
+  - 🇺🇸US_550|1.1MB/s|B007-260618 [3d2f555bde78]
+  - 🇳🇱NL_228|217KB/s|B007-260618 [0b4c7854f0fd]
+  - 🇺🇸US_309|804KB/s|P002-260618 [8662975011c7]
+  - 🇨🇦CA_14|1.3MB/s|A004-260618 [804a530a3da0]
+  - 🇩🇪DE_38|3.6MB/s|B007-260618 [1ddda9c6f5ef]
+  - 🇨🇦CA_20|754KB/s|A004-260618 [1fa2a5d27065]
+  - 🇨🇦CA_19|1.1MB/s|A004-260618 [33c3e04c7328]
   - 🇳🇱NL_238|134KB/s|C002-260622 [00b16ee507c6]
+  - 🇺🇸US_267|1.2MB/s|M003-260806 [25a37b841bdc]
+  - 🇺🇸US_242|1.3MB/s|A004-260618 [ddaf7c31ea13]
+  - 🇳🇱NL_239|110KB/s|B007-260618 [03f46f4b1cce]
+  - 🇩🇪DE_14|6.3MB/s|R002-260618 [eae87f7b4752]
+  - 🇺🇸US_677|590KB/s|K001-260618 [165363b643b8]
+  - 🇺🇸US_39|1.2MB/s|T001-260618 [2a1fe4ee536c]
   - 🇳🇱NL_233|122KB/s|B007-260618 [1bc32f2af041]
-  - 🇺🇸US_478|301KB/s|R002-260618 [22a5f322cb38]
-  - 🇻🇳VN_4|317KB/s|R002-260618 [1ed94f8d82c9]
-  - 🇻🇳VN_5|315KB/s|R002-260618 [6d6a890a0e15]
+  - 🇳🇱NL_230|139KB/s|M003-260806 [0918c3018a33]
+  - 🇩🇪DE_42|3.9MB/s|S004-260618 [352b276c6cfe]
+  - 🇨🇦CA_22|1.1MB/s|T001-260618 [1e6684f11171]
+  - 🇩🇪DE_58|3.5MB/s|S004-260618 [576214d0bee2]
+  - 🇩🇪DE_51|4.4MB/s|C002-260622 [2f03de46cd9e]
   - 🇨🇭CH_23|445KB/s|M003-260806 [b0d544954852]
-  - 🇺🇸US_530|416KB/s|R002-260618 [f485c49773a6]
-  - 🇩🇪DE_43|7.1MB/s [eafd2408d13f]
+  - 🇳🇱NL_105|5.5MB/s|K001-260618 [1a33049d81fc]
+  - 🇨🇭CH_21|827KB/s|P002-260618 [58b636345fb8]
+  - 🇯🇵JP_9|486KB/s|P002-260618 [e5efa8f7a2fb]
+  - 🇺🇸US_527|926KB/s [8cb877750987]
+  - 🇩🇪DE_30|3.4MB/s|A004-260618 [4017f3ee016d]
   - 🇯🇵JP_21|439KB/s|S001-260618 [ddcb97cdd8d5]
+  - 🇩🇪DE_46|5.3MB/s [47dafdd71c32]
+  - 🇫🇷FR_5|2.8MB/s|K001-260618 [9609525282db]
+  - 🇺🇸US_530|416KB/s|R002-260618 [f485c49773a6]
+  - 🇬🇧GB_21|991KB/s|P002-260618 [4925a8b163d2]
+  - 🇺🇸US_417|1.1MB/s|S004-260618 [0e7a3a7788b3]
+  - 🇳🇱NL_147|99KB/s|R002-260618 [11147645fc19]
+  - 🇺🇸US_386|1.2MB/s|A004-260618 [1d65a257cac2]
+  - 🇳🇱NL_13|4.7MB/s|R002-260618 [ef760e5bc4d6]
+  - 🇨🇭CH_28|1.2MB/s [2579f7044e34]
+  - 🇳🇱NL_106|1.5MB/s|P002-260618 [95c96fb6d441]
+  - 🇨🇭CH_22|442KB/s|A004-260618 [186dd21226a5]
+  - 🇺🇸US_172|980KB/s|R002-260618 [f6ef7c53e70b]
+  - 🇳🇱NL_44|4.0MB/s|P002-260618 [6aa08aa36e29]
+  - 🇩🇪DE_2|3.3MB/s
+  - 🇳🇴NO_2|965KB/s|P002-260618 [93933fef7ce3]
+  - 🇨🇭CH_39|1.3MB/s [df8381eb0ad3]
+  - 🇺🇸US_171|668KB/s|R002-260618 [1c8a4d9b327b]
+  - 🇺🇸US_515|1.0MB/s|R002-260618 [e971c1f60e14]
+  - 🇳🇱NL_26|2.4MB/s|K001-260618 [378b1d5ed2ba]
+  - 🇳🇱NL_79|2.7MB/s|R002-260618 [f955e95e696e]
+  - 🇮🇪_爱尔兰 (5)
+  - 🇺🇸US_38|969KB/s|C002-260622 [30bddce0717c]
+  - 🇫🇷FR_28|4.7MB/s|P002-260618 [8820c091f4cd]
+  - 🇫🇷FR_93|2.5MB/s|R002-260618 [e9b65e97ef66]
+  - 🇻🇳VN_4|317KB/s|R002-260618 [1ed94f8d82c9]
+  - 🇳🇱NL_161|5.7MB/s|R002-260618 [206e55a559c1]
+  - 🇬🇧GB_32|669KB/s|R002-260618 [4066186afef7]
+  - 🇺🇸US_299|347KB/s|R002-260618 [b92c1a4a1fb1]
+  - 🇺🇸US_330|1.1MB/s|B007-260618 [2287db602270]
+  - 🇩🇪DE_17|3.8MB/s|R002-260618 [f8f3f9b23979]
+  - 🇫🇷FR_97|1.2MB/s|K001-260618 [fb2a86c79033]
+  - 🇺🇸US_709|966KB/s|K001-260618 [e60a1953d0ec]
+  - 🇫🇷FR_1|4.0MB/s|R002-260618 [7b7481c3cec7]
+  - 🇦🇹AT_4|1.2MB/s|P002-260618 [eeaf8effdcb8]
+  - 🇬🇧GB_33|941KB/s|R002-260618 [21411fd1be1b]
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

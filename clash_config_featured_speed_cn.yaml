@@ -32,32 +32,67 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
+- name: 🔥Join+Telegram:@Farah_VPN🟣-ENEt
+  type: vmess
+  server: 39.108.113.127
+  port: 10086
+  uuid: 256eef44-c312-41fd-b9b4-48c329744fee
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: false
+  sni: ''
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
+- name: 🔥Join+Telegram:@Farah_VPN🟣-SgWi
+  type: vmess
+  server: 39.108.113.127
+  port: 10086
+  uuid: a625d148-e988-4008-b957-e9051a6371d2
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: false
+  sni: ''
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
+- type: ss
+  name: 🇮🇹_意大利 (3)
+  server: 202.50.253.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 美国 022
+  type: vmess
+  network: http
+  server: 172.245.106.236
+  port: 52080
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  skip-cert-verify: true
+  tls: false
+  udp: true
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
 - name: D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
   password: gs4BXwT6SW
   port: 10988
   server: 154.26.192.123
   type: http
   username: fQ67Dpe5dU
-- name: 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
-  password: ''
-  port: 8443
-  server: 14.225.71.128
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
-  password: ''
-  port: 443
-  server: 14.225.71.128
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
 proxy-groups:
 - name: 节点选择
   type: select
@@ -70,9 +105,11 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
+  - 🔥Join+Telegram:@Farah_VPN🟣-ENEt
+  - 🔥Join+Telegram:@Farah_VPN🟣-SgWi
+  - 🇮🇹_意大利 (3)
+  - 美国 022
   - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
-  - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
-  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -80,17 +117,21 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
+  - 🔥Join+Telegram:@Farah_VPN🟣-ENEt
+  - 🔥Join+Telegram:@Farah_VPN🟣-SgWi
+  - 🇮🇹_意大利 (3)
+  - 美国 022
   - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
-  - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
-  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
+  - 🔥Join+Telegram:@Farah_VPN🟣-ENEt
+  - 🔥Join+Telegram:@Farah_VPN🟣-SgWi
+  - 🇮🇹_意大利 (3)
+  - 美国 022
   - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
-  - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
-  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

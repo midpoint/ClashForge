@@ -49,24 +49,74 @@ proxies:
   type: socks5
   udp: true
   username: ks878449260d
-- name: 🇹🇭TH_17|580KB/s|K001-260618 [c6bc9706b37b]
-  password: wj2sNvDu
+- type: ss
+  name: 🇮🇹_意大利 (4)
+  server: 202.50.253.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇹🇭TH_12|549KB/s|R002-260618 [4d7f4c48ed29]
+  password: YlRoWvE0dL_cUqS94wPeKnA4
   port: 62000
-  server: 45.201.39.74
-  skip-cert-verify: true
-  sub_tag: K001-260618
+  server: 87.84.49.245
+  sub_tag: R002-260618
   type: socks5
   udp: true
-  username: y2stTQnf
-- name: 🇳🇱NL_44|4.0MB/s|P002-260618 [6aa08aa36e29]
-  password: None
-  port: 23856
-  server: 51.159.225.196
+  username: ks878449260d
+- name: 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
+  port: 443
+  server: 202.85.53.25
   skip-cert-verify: true
-  sub_tag: P002-260618
+  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
+- type: ss
+  name: 🇮🇹_意大利
+  server: 202.50.253.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇰🇷KR_39|176KB/s|R002-260618 [52c8cd54edd3]
+  port: 1090
+  server: 121.169.46.116
+  sub_tag: R002-260618
+  tls: false
+  type: socks5
+  udp: true
+  username: Og%3D%3D
+- name: 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
+  password: ''
+  port: 443
+  server: 14.225.71.128
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇰🇷KR_43|393KB/s|R002-260618 [01246ba37aaa]
+  password: VDJjbE0wUWxNMFE2Og
+  port: 1090
+  server: 121.169.46.116
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: VDJjbE0wUWxNMFE2Og
+- name: 🇺🇸 美国 | USA 9
+  server: 104.223.109.230
+  port: 35001
+  type: anytls
+  password: 0632de92-5f0c-495f-abd1-5b8f24805b4e
+  udp: true
+  sni: bing.com
+  skip-cert-verify: true
 proxy-groups:
 - name: 节点选择
   type: select
@@ -81,8 +131,14 @@ proxy-groups:
   proxies:
   - 🇹🇭TH_10|440KB/s|R002-260618 [ad775af2aefa]
   - 🇹🇭TH_18|576KB/s|S001-260618 [d591c4191f8f]
-  - 🇹🇭TH_17|580KB/s|K001-260618 [c6bc9706b37b]
-  - 🇳🇱NL_44|4.0MB/s|P002-260618 [6aa08aa36e29]
+  - 🇮🇹_意大利 (4)
+  - 🇹🇭TH_12|549KB/s|R002-260618 [4d7f4c48ed29]
+  - 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
+  - 🇮🇹_意大利
+  - 🇰🇷KR_39|176KB/s|R002-260618 [52c8cd54edd3]
+  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
+  - 🇰🇷KR_43|393KB/s|R002-260618 [01246ba37aaa]
+  - 🇺🇸 美国 | USA 9
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -92,8 +148,14 @@ proxy-groups:
   proxies:
   - 🇹🇭TH_10|440KB/s|R002-260618 [ad775af2aefa]
   - 🇹🇭TH_18|576KB/s|S001-260618 [d591c4191f8f]
-  - 🇹🇭TH_17|580KB/s|K001-260618 [c6bc9706b37b]
-  - 🇳🇱NL_44|4.0MB/s|P002-260618 [6aa08aa36e29]
+  - 🇮🇹_意大利 (4)
+  - 🇹🇭TH_12|549KB/s|R002-260618 [4d7f4c48ed29]
+  - 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
+  - 🇮🇹_意大利
+  - 🇰🇷KR_39|176KB/s|R002-260618 [52c8cd54edd3]
+  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
+  - 🇰🇷KR_43|393KB/s|R002-260618 [01246ba37aaa]
+  - 🇺🇸 美国 | USA 9
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
@@ -101,8 +163,14 @@ proxy-groups:
   proxies:
   - 🇹🇭TH_10|440KB/s|R002-260618 [ad775af2aefa]
   - 🇹🇭TH_18|576KB/s|S001-260618 [d591c4191f8f]
-  - 🇹🇭TH_17|580KB/s|K001-260618 [c6bc9706b37b]
-  - 🇳🇱NL_44|4.0MB/s|P002-260618 [6aa08aa36e29]
+  - 🇮🇹_意大利 (4)
+  - 🇹🇭TH_12|549KB/s|R002-260618 [4d7f4c48ed29]
+  - 🇭🇰HK_28|155KB/s|R002-260618 [a1babb84b3e0]
+  - 🇮🇹_意大利
+  - 🇰🇷KR_39|176KB/s|R002-260618 [52c8cd54edd3]
+  - 🇻🇳VN_6|552KB/s|K001-260618 [9e2ce5d41a59]
+  - 🇰🇷KR_43|393KB/s|R002-260618 [01246ba37aaa]
+  - 🇺🇸 美国 | USA 9
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

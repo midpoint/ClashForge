@@ -32,21 +32,15 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🔥Join+Telegram:@Farah_VPN🟣-ENEt
-  type: vmess
-  server: 39.108.113.127
-  port: 10086
-  uuid: 256eef44-c312-41fd-b9b4-48c329744fee
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: false
-  sni: ''
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- name: 🔥Join+Telegram:@Farah_VPN🟣-SgWi
+- name: 🇹🇭TH_10|440KB/s|R002-260618 [ad775af2aefa]
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.140
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: ks878449260d
+- name: 🔥Join+Telegram:@Farah_VPN🟣-hgL0
   type: vmess
   server: 39.108.113.127
   port: 10086
@@ -60,15 +54,64 @@ proxies:
     path: ''
     headers:
       Host: ''
+- name: 🔥Join+Telegram:@Farah_VPN🟣-veT5
+  type: vmess
+  server: 39.108.113.127
+  port: 10086
+  uuid: 256eef44-c312-41fd-b9b4-48c329744fee
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: false
+  sni: ''
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
 - type: ss
-  name: 🇮🇹_意大利 (3)
-  server: 202.50.253.72
+  name: 🇮🇹_意大利 (7)
+  server: 202.50.253.36
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
+- name: 🇹🇭TH_17|580KB/s|K001-260618 [c6bc9706b37b]
+  password: wj2sNvDu
+  port: 62000
+  server: 45.201.39.74
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  udp: true
+  username: y2stTQnf
+- name: 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
+  password: ''
+  port: 8443
+  server: 14.225.71.128
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇰🇷KR_42|289KB/s|R002-260618 [3805dcb92455]
+  password: Og%3D%3D
+  port: 1090
+  server: 121.169.46.116
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: Og%3D%3D
+- name: 🇰🇷KR_39|176KB/s|R002-260618 [52c8cd54edd3]
+  port: 1090
+  server: 121.169.46.116
+  sub_tag: R002-260618
+  tls: false
+  type: socks5
+  udp: true
+  username: Og%3D%3D
 - name: 美国 022
   type: vmess
   network: http
@@ -87,12 +130,6 @@ proxies:
     method: GET
     path:
     - /x
-- name: D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
-  password: gs4BXwT6SW
-  port: 10988
-  server: 154.26.192.123
-  type: http
-  username: fQ67Dpe5dU
 proxy-groups:
 - name: 节点选择
   type: select
@@ -105,11 +142,15 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-ENEt
-  - 🔥Join+Telegram:@Farah_VPN🟣-SgWi
-  - 🇮🇹_意大利 (3)
+  - 🇹🇭TH_10|440KB/s|R002-260618 [ad775af2aefa]
+  - 🔥Join+Telegram:@Farah_VPN🟣-hgL0
+  - 🔥Join+Telegram:@Farah_VPN🟣-veT5
+  - 🇮🇹_意大利 (7)
+  - 🇹🇭TH_17|580KB/s|K001-260618 [c6bc9706b37b]
+  - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
+  - 🇰🇷KR_42|289KB/s|R002-260618 [3805dcb92455]
+  - 🇰🇷KR_39|176KB/s|R002-260618 [52c8cd54edd3]
   - 美国 022
-  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -117,21 +158,29 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-ENEt
-  - 🔥Join+Telegram:@Farah_VPN🟣-SgWi
-  - 🇮🇹_意大利 (3)
+  - 🇹🇭TH_10|440KB/s|R002-260618 [ad775af2aefa]
+  - 🔥Join+Telegram:@Farah_VPN🟣-hgL0
+  - 🔥Join+Telegram:@Farah_VPN🟣-veT5
+  - 🇮🇹_意大利 (7)
+  - 🇹🇭TH_17|580KB/s|K001-260618 [c6bc9706b37b]
+  - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
+  - 🇰🇷KR_42|289KB/s|R002-260618 [3805dcb92455]
+  - 🇰🇷KR_39|176KB/s|R002-260618 [52c8cd54edd3]
   - 美国 022
-  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-ENEt
-  - 🔥Join+Telegram:@Farah_VPN🟣-SgWi
-  - 🇮🇹_意大利 (3)
+  - 🇹🇭TH_10|440KB/s|R002-260618 [ad775af2aefa]
+  - 🔥Join+Telegram:@Farah_VPN🟣-hgL0
+  - 🔥Join+Telegram:@Farah_VPN🟣-veT5
+  - 🇮🇹_意大利 (7)
+  - 🇹🇭TH_17|580KB/s|K001-260618 [c6bc9706b37b]
+  - 🇻🇳VN_3|547KB/s|K001-260618 [5583ed6b6cdf]
+  - 🇰🇷KR_42|289KB/s|R002-260618 [3805dcb92455]
+  - 🇰🇷KR_39|176KB/s|R002-260618 [52c8cd54edd3]
   - 美国 022
-  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

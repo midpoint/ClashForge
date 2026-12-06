@@ -32,34 +32,29 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🔥Join+Telegram:@Farah_VPN🟣-mL1p
-  type: vmess
-  server: 39.108.113.127
-  port: 10086
-  uuid: a625d148-e988-4008-b957-e9051a6371d2
-  alterId: 0
-  cipher: auto
-  network: ws
+- name: D🔴🇹🇭hos_dokng.com_021435aa
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.245
+  type: socks5
+  username: ks878449260d
+- type: ss
+  name: 🇮🇹_意大利 (8)
+  server: 202.50.253.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
   tls: false
-  sni: ''
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- name: 🔥Join+Telegram:@Farah_VPN🟣-INzB
-  type: vmess
-  server: 39.108.113.127
-  port: 10086
-  uuid: 256eef44-c312-41fd-b9b4-48c329744fee
-  alterId: 0
-  cipher: auto
-  network: ws
+  skip-cert-verify: false
+- name: '🇭🇰 香港 | HKG #2-cj7b'
+  password: ePPsH1bMFD
+  port: 50541
+  server: 23.141.172.229
+  skip-cert-verify: true
+  sni: is1-ssl.mzstatic.com
   tls: false
-  sni: ''
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
+  type: hysteria2
 - name: 🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]
   password: wj2sNvDu
   port: 62000
@@ -69,24 +64,6 @@ proxies:
   type: socks5
   udp: true
   username: y2stTQnf
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #3-jp6D'
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 proxy-groups:
 - name: 节点选择
   type: select
@@ -99,10 +76,10 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-mL1p
-  - 🔥Join+Telegram:@Farah_VPN🟣-INzB
+  - D🔴🇹🇭hos_dokng.com_021435aa
+  - 🇮🇹_意大利 (8)
+  - '🇭🇰 香港 | HKG #2-cj7b'
   - 🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]
-  - '🇺🇸 美国 | USA #3-jp6D'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -110,19 +87,19 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-mL1p
-  - 🔥Join+Telegram:@Farah_VPN🟣-INzB
+  - D🔴🇹🇭hos_dokng.com_021435aa
+  - 🇮🇹_意大利 (8)
+  - '🇭🇰 香港 | HKG #2-cj7b'
   - 🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]
-  - '🇺🇸 美国 | USA #3-jp6D'
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-mL1p
-  - 🔥Join+Telegram:@Farah_VPN🟣-INzB
+  - D🔴🇹🇭hos_dokng.com_021435aa
+  - 🇮🇹_意大利 (8)
+  - '🇭🇰 香港 | HKG #2-cj7b'
   - 🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]
-  - '🇺🇸 美国 | USA #3-jp6D'
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

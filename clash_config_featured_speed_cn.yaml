@@ -32,30 +32,32 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: D🔴🇹🇭hos_dokng.com_021435aa
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: 62000
-  server: 87.84.49.245
-  type: socks5
-  username: ks878449260d
-- type: ss
-  name: 🇩🇪_德国 (11)
-  server: 47.254.149.216
-  port: 443
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-W57z
+  type: vmess
+  server: 39.108.113.127
+  port: 10086
+  uuid: 256eef44-c312-41fd-b9b4-48c329744fee
+  alterId: 0
+  cipher: auto
+  network: ws
   tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇩🇪_德国 (27)
-  server: 89.127.4.161
-  port: 443
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
+  sni: ''
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
+- down: ''
+  fingerprint: ''
+  name: 🇭🇰HK_1|1.1MB/s
+  obfs: ''
+  obfs-password: ''
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 50099
+  server: 45.196.221.231
+  skip-cert-verify: true
+  sni: iosapps.itunes.apple.com
+  type: hysteria2
+  up: ''
 - name: 🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]
   password: wj2sNvDu
   port: 62000
@@ -65,19 +67,32 @@ proxies:
   type: socks5
   udp: true
   username: y2stTQnf
+- name: 🇹🇭TH-87.84.49.206-0564
+  server: 87.84.49.206
+  port: 62000
+  type: socks5
+  username: ks878449260d
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  skip-cert-verify: false
+- name: D🔴🇹🇭hos_dokng.com_021435aa
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.245
+  type: socks5
+  username: ks878449260d
 - name: D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
   password: gs4BXwT6SW
   port: 10988
   server: 154.26.192.123
   type: http
   username: fQ67Dpe5dU
-- name: 🔥Join+Telegram:@Farah_VPN🟣-5vTc
-  type: ss
-  server: 107.151.141.97
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-  udp: true
+- name: 🇭🇰HK-47.242.19.215-0565
+  server: 47.242.19.215
+  port: 8899
+  type: socks5
+  username: admin
+  password: admin
+  skip-cert-verify: false
 proxy-groups:
 - name: 节点选择
   type: select
@@ -90,12 +105,13 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇹🇭hos_dokng.com_021435aa
-  - 🇩🇪_德国 (11)
-  - 🇩🇪_德国 (27)
+  - 🔥Join+Telegram:@Farah_VPN🟣-W57z
+  - 🇭🇰HK_1|1.1MB/s
   - 🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]
+  - 🇹🇭TH-87.84.49.206-0564
+  - D🔴🇹🇭hos_dokng.com_021435aa
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🔥Join+Telegram:@Farah_VPN🟣-5vTc
+  - 🇭🇰HK-47.242.19.215-0565
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -103,23 +119,25 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇹🇭hos_dokng.com_021435aa
-  - 🇩🇪_德国 (11)
-  - 🇩🇪_德国 (27)
+  - 🔥Join+Telegram:@Farah_VPN🟣-W57z
+  - 🇭🇰HK_1|1.1MB/s
   - 🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]
+  - 🇹🇭TH-87.84.49.206-0564
+  - D🔴🇹🇭hos_dokng.com_021435aa
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🔥Join+Telegram:@Farah_VPN🟣-5vTc
+  - 🇭🇰HK-47.242.19.215-0565
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - D🔴🇹🇭hos_dokng.com_021435aa
-  - 🇩🇪_德国 (11)
-  - 🇩🇪_德国 (27)
+  - 🔥Join+Telegram:@Farah_VPN🟣-W57z
+  - 🇭🇰HK_1|1.1MB/s
   - 🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]
+  - 🇹🇭TH-87.84.49.206-0564
+  - D🔴🇹🇭hos_dokng.com_021435aa
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🔥Join+Telegram:@Farah_VPN🟣-5vTc
+  - 🇭🇰HK-47.242.19.215-0565
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

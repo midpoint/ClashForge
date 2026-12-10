@@ -32,36 +32,73 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- alterId: 0
-  cipher: auto
-  name: D🔴🇨🇳hos[🐙]_dokng.com_3ebe7ac7
-  network: ws
-  port: 10086
-  server: 39.108.113.127
-  type: vmess
-  uuid: 7875fe17-1cd0-400c-a693-feb163f3b24a
-  ws-opts:
-    path: /
-- name: 🔥Join+Telegram:@Farah_VPN🟣-8UnA
-  type: ss
-  server: 54.247.235.173
+- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
+  x-toolall-mihomo: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: C🟠🇸🇪hos[🤖💬🔮🎵]_dokng.com_5b8f23b9
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+    short-id: 'a712c20c9ae9fc24'
+  server: 212.2.36.103
+  servername: e9cc2et.se-p1.hopnode.icu
+  tls: true
+  type: vless
+  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  x-toolall-mihomo: true
+- name: 🇺🇸 美国 | USA 13
+  server: 172.245.106.236
+  port: 52080
+  type: vmess
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+  udp: true
+- name: 🇯🇵JP-103.248.150.238-0559
+  server: 103.248.150.238
+  port: 42000
+  type: socks5
+  username: tB4vN7qP
+  password: J5rM2xL9
+  skip-cert-verify: false
+- name: D🔴🇻🇳hos[🎵]_dokng.com_11eacb89
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.190
+  type: socks5
+  username: qT46DZLv
+- name: A🟢🇲🇽res_dokng.com_da4db47b
+  port: 999
+  server: 187.245.214.245
+  type: http
 - name: D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
   password: gs4BXwT6SW
   port: 10988
   server: 154.26.192.123
   type: http
   username: fQ67Dpe5dU
-- name: 🇸🇬 SG_129
-  type: ss
-  server: 8.216.8.135
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
+- name: A🟢🇲🇽res[🐙]_dokng.com_d8626227
+  port: 999
+  server: 82.153.3.107
+  type: http
 proxy-groups:
 - name: 节点选择
   type: select
@@ -74,10 +111,14 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇨🇳hos[🐙]_dokng.com_3ebe7ac7
-  - 🔥Join+Telegram:@Farah_VPN🟣-8UnA
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
+  - C🟠🇸🇪hos[🤖💬🔮🎵]_dokng.com_5b8f23b9
+  - 🇺🇸 美国 | USA 13
+  - 🇯🇵JP-103.248.150.238-0559
+  - D🔴🇻🇳hos[🎵]_dokng.com_11eacb89
+  - A🟢🇲🇽res_dokng.com_da4db47b
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🇸🇬 SG_129
+  - A🟢🇲🇽res[🐙]_dokng.com_d8626227
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -85,19 +126,27 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇨🇳hos[🐙]_dokng.com_3ebe7ac7
-  - 🔥Join+Telegram:@Farah_VPN🟣-8UnA
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
+  - C🟠🇸🇪hos[🤖💬🔮🎵]_dokng.com_5b8f23b9
+  - 🇺🇸 美国 | USA 13
+  - 🇯🇵JP-103.248.150.238-0559
+  - D🔴🇻🇳hos[🎵]_dokng.com_11eacb89
+  - A🟢🇲🇽res_dokng.com_da4db47b
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🇸🇬 SG_129
+  - A🟢🇲🇽res[🐙]_dokng.com_d8626227
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - D🔴🇨🇳hos[🐙]_dokng.com_3ebe7ac7
-  - 🔥Join+Telegram:@Farah_VPN🟣-8UnA
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
+  - C🟠🇸🇪hos[🤖💬🔮🎵]_dokng.com_5b8f23b9
+  - 🇺🇸 美国 | USA 13
+  - 🇯🇵JP-103.248.150.238-0559
+  - D🔴🇻🇳hos[🎵]_dokng.com_11eacb89
+  - A🟢🇲🇽res_dokng.com_da4db47b
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🇸🇬 SG_129
+  - A🟢🇲🇽res[🐙]_dokng.com_d8626227
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

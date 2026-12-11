@@ -32,74 +32,59 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_461db3e8
-  password: None
-  port: 9002
-  server: 84.17.47.149
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- type: ss
-  name: 🇮🇹_意大利 (7)
-  server: 202.50.253.45
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: D🔴🇻🇳hos_dokng.com_11eacb89
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.190
-  type: socks5
-  username: qT46DZLv
-- name: D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  password: gs4BXwT6SW
-  port: 10988
-  server: 154.26.192.123
-  type: http
-  username: fQ67Dpe5dU
-- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
-  password: 'null'
-  port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_95fade85
-  port: 443
-  server: 51.15.185.53
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇳🇱NL_10|209KB/s|R002-260618 [206e55a559c1]
-  password: 'null'
-  port: 9002
-  server: 84.17.47.126
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 - name: C🟠🇭🇰hos_dokng.com_db86d2a2
   password: '8888'
   port: 6666
   server: 8.210.212.0
   type: socks5
   username: '8888'
+- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_f08c300c
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f03b1640
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: A🟢🇩🇪res[🤖💬🔮🧩]_dokng.com_acc5b970
+  network: grpc
+  port: 443
+  server: 179.254.166.3
+  servername: graphregion.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+  x-toolall-mihomo: true
+- name: D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  password: gs4BXwT6SW
+  port: 10988
+  server: 154.26.192.123
+  type: http
+  username: fQ67Dpe5dU
+- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: D🔴🇻🇳hos_dokng.com_11eacb89
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.190
+  type: socks5
+  username: qT46DZLv
 proxy-groups:
 - name: 节点选择
   type: select
@@ -112,15 +97,13 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_461db3e8
-  - 🇮🇹_意大利 (7)
-  - D🔴🇻🇳hos_dokng.com_11eacb89
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
-  - D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_95fade85
-  - 🇳🇱NL_10|209KB/s|R002-260618 [206e55a559c1]
   - C🟠🇭🇰hos_dokng.com_db86d2a2
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_f08c300c
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f03b1640
+  - A🟢🇩🇪res[🤖💬🔮🧩]_dokng.com_acc5b970
+  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636
+  - D🔴🇻🇳hos_dokng.com_11eacb89
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -128,29 +111,25 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_461db3e8
-  - 🇮🇹_意大利 (7)
-  - D🔴🇻🇳hos_dokng.com_11eacb89
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
-  - D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_95fade85
-  - 🇳🇱NL_10|209KB/s|R002-260618 [206e55a559c1]
   - C🟠🇭🇰hos_dokng.com_db86d2a2
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_f08c300c
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f03b1640
+  - A🟢🇩🇪res[🤖💬🔮🧩]_dokng.com_acc5b970
+  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636
+  - D🔴🇻🇳hos_dokng.com_11eacb89
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_461db3e8
-  - 🇮🇹_意大利 (7)
-  - D🔴🇻🇳hos_dokng.com_11eacb89
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
-  - D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_95fade85
-  - 🇳🇱NL_10|209KB/s|R002-260618 [206e55a559c1]
   - C🟠🇭🇰hos_dokng.com_db86d2a2
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_f08c300c
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f03b1640
+  - A🟢🇩🇪res[🤖💬🔮🧩]_dokng.com_acc5b970
+  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636
+  - D🔴🇻🇳hos_dokng.com_11eacb89
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

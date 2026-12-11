@@ -32,45 +32,41 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: FR_speednode_0007
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- type: ss
-  name: 🇮🇹_意大利 (6)
-  server: 202.50.253.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - type: ss
   name: 🇮🇹_意大利 (2)
-  server: 202.50.253.90
+  server: 202.50.253.18
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
+- name: C🟠🇭🇰hos_dokng.com_db86d2a2
+  password: '8888'
+  port: 6666
+  server: 8.210.212.0
+  type: socks5
+  username: '8888'
+- name: D🔴🇻🇳hos_dokng.com_11eacb89
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.190
+  type: socks5
+  username: qT46DZLv
 - name: D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
   password: gs4BXwT6SW
   port: 10988
   server: 154.26.192.123
   type: http
   username: fQ67Dpe5dU
+- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
+  password: 'null'
+  port: 9002
+  server: 84.17.47.146
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 proxy-groups:
 - name: 节点选择
   type: select
@@ -83,11 +79,11 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
-  - FR_speednode_0007
-  - 🇮🇹_意大利 (6)
   - 🇮🇹_意大利 (2)
+  - C🟠🇭🇰hos_dokng.com_db86d2a2
+  - D🔴🇻🇳hos_dokng.com_11eacb89
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -95,21 +91,21 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
-  - FR_speednode_0007
-  - 🇮🇹_意大利 (6)
   - 🇮🇹_意大利 (2)
+  - C🟠🇭🇰hos_dokng.com_db86d2a2
+  - D🔴🇻🇳hos_dokng.com_11eacb89
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
-  - FR_speednode_0007
-  - 🇮🇹_意大利 (6)
   - 🇮🇹_意大利 (2)
+  - C🟠🇭🇰hos_dokng.com_db86d2a2
+  - D🔴🇻🇳hos_dokng.com_11eacb89
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

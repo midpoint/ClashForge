@@ -32,58 +32,42 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_b1297c74
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sni: 172.64.68.89
-  tls: true
-  type: http
-  username: 'null'
+- name: D🔴🇹🇭hos_dokng.com_8be67b1a
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.140
+  type: socks5
+  username: ks878449260d
 - name: D🔴🇹🇭hos_dokng.com_4ac1e526
   password: YlRoWvE0dL_cUqS94wPeKnA4
   port: 62000
   server: 87.84.49.206
   type: socks5
   username: ks878449260d
-- name: D🔴🇹🇭hos_dokng.com_021435aa
-  password: YlRoWvE0dL_cUqS94wPeKnA4
-  port: 62000
-  server: 87.84.49.245
-  type: socks5
-  username: ks878449260d
-- name: 🇺🇸US_15|84KB/s|R002-260618 [ea1befc94c60]
+- alpn:
+  - h3
+  congestion-controller: bbr
+  disable-sni: false
+  name: 🇺🇸 美国 | USA 4
+  password: alvin9999.com
+  port: 33556
+  reduce-rtt: false
+  request-timeout: 0
+  server: 198.247.70.193
+  skip-cert-verify: true
+  sni: quick2.634570.xyz
+  type: tuic
+  udp-relay-mode: native
+  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_c2e77b5c
   port: 443
-  server: 137.175.22.84
+  server: 51.158.243.91
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_628285b8
-  password: ''
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
   x-toolall-mihomo: true
-- name: D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
-  password: gs4BXwT6SW
-  port: 10988
-  server: 154.26.192.123
-  type: http
-  username: fQ67Dpe5dU
-- name: D🔴🇻🇳hos[🤖]_dokng.com_11eacb89
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.190
-  type: socks5
-  username: qT46DZLv
 - name: 🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]
   password: wj2sNvDu
   port: 62000
@@ -93,62 +77,26 @@ proxies:
   type: socks5
   udp: true
   username: y2stTQnf
-- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_9efa9355
-  password: 'null'
-  port: 9002
-  server: 84.17.47.147
-  skip-cert-verify: true
+- type: vless
+  name: 🇳🇱_荷兰 (5)
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  flow: xtls-rprx-vision
+  udp: true
   tls: true
+  servername: api-v2.adhara.gripe
+  sni: api-v2.adhara.gripe
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: firefox
+- name: D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
+  password: gs4BXwT6SW
+  port: 10988
+  server: 154.26.192.123
   type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_17c92655
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  sni: 213.109.163.119
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_8ab3d64f
-  password: ''
-  port: 6103
-  server: 87.98.174.157
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: A+🟢🇺🇸mob_dokng.com_67802e55
-  password: tta09q3b
-  port: 62000
-  server: 23.230.200.136
-  type: socks5
-  username: uqywawrz
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_a66e0a28
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  x-toolall-mihomo: true
+  username: fQ67Dpe5dU
 proxy-groups:
 - name: 节点选择
   type: select
@@ -161,19 +109,13 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_b1297c74
+  - D🔴🇹🇭hos_dokng.com_8be67b1a
   - D🔴🇹🇭hos_dokng.com_4ac1e526
-  - D🔴🇹🇭hos_dokng.com_021435aa
-  - 🇺🇸US_15|84KB/s|R002-260618 [ea1befc94c60]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_628285b8
-  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
-  - D🔴🇻🇳hos[🤖]_dokng.com_11eacb89
+  - 🇺🇸 美国 | USA 4
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_c2e77b5c
   - 🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_9efa9355
-  - D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_17c92655
-  - D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_8ab3d64f
-  - A+🟢🇺🇸mob_dokng.com_67802e55
-  - C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_a66e0a28
+  - 🇳🇱_荷兰 (5)
+  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -181,37 +123,25 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_b1297c74
+  - D🔴🇹🇭hos_dokng.com_8be67b1a
   - D🔴🇹🇭hos_dokng.com_4ac1e526
-  - D🔴🇹🇭hos_dokng.com_021435aa
-  - 🇺🇸US_15|84KB/s|R002-260618 [ea1befc94c60]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_628285b8
-  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
-  - D🔴🇻🇳hos[🤖]_dokng.com_11eacb89
+  - 🇺🇸 美国 | USA 4
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_c2e77b5c
   - 🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_9efa9355
-  - D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_17c92655
-  - D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_8ab3d64f
-  - A+🟢🇺🇸mob_dokng.com_67802e55
-  - C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_a66e0a28
+  - 🇳🇱_荷兰 (5)
+  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_b1297c74
+  - D🔴🇹🇭hos_dokng.com_8be67b1a
   - D🔴🇹🇭hos_dokng.com_4ac1e526
-  - D🔴🇹🇭hos_dokng.com_021435aa
-  - 🇺🇸US_15|84KB/s|R002-260618 [ea1befc94c60]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_628285b8
-  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
-  - D🔴🇻🇳hos[🤖]_dokng.com_11eacb89
+  - 🇺🇸 美国 | USA 4
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_c2e77b5c
   - 🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_9efa9355
-  - D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_17c92655
-  - D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_8ab3d64f
-  - A+🟢🇺🇸mob_dokng.com_67802e55
-  - C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_a66e0a28
+  - 🇳🇱_荷兰 (5)
+  - D🔴🇺🇸hos[🎞️🐙]_dokng.com_4e17894f
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

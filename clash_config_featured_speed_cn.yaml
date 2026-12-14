@@ -32,20 +32,14 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🇳🇿NZ_78
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
-- name: 🇳🇿NZ_75
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  x-toolall-mihomo: true
 - alpn:
   - ''
   alterId: 0
@@ -67,27 +61,68 @@ proxies:
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
   x-toolall-mihomo: true
+- name: 🇳🇱NL_9|276KB/s|P002-260618 [e4e8d92b2a08]
+  password: 'null'
+  port: 443
+  server: 5.255.118.82
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: D🔴🇻🇳hos_dokng.com_11eacb89
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.190
+  type: socks5
+  username: qT46DZLv
+- name: A🟢🇻🇳res_dokng.com_527aaa07
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.84
+  type: socks5
+  username: qT46DZLv
 - name: D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
   password: gs4BXwT6SW
   port: 10988
   server: 154.26.192.123
   type: http
   username: fQ67Dpe5dU
-- name: 🇳🇿NZ_80
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
+- name: 🇳🇱NL_10|209KB/s|R002-260618 [206e55a559c1]
   password: 'null'
   port: 9002
-  server: 84.17.47.146
+  server: 84.17.47.126
   skip-cert-verify: true
+  sub_tag: R002-260618
   tls: true
   type: http
+  udp: true
   username: 'null'
+- name: D🔴🇻🇳hos_dokng.com_8b68a714
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.236
+  type: socks5
+  username: qT46DZLv
+- name: C🟠🇭🇰hos_dokng.com_77cc46e4
+  password: '6666'
+  port: 6666
+  server: 8.210.222.7
+  type: socks5
+  username: '6666'
+- name: D🔴🇯🇵hos_dokng.com_08b43c94
+  password: ZWCdC3C1
+  port: 42000
+  server: 103.248.150.166
+  type: socks5
+  username: x0dM1dTw
+- name: C🟠🇭🇰hos_dokng.com_5800c22b
+  password: '6666'
+  port: 6666
+  server: 8.210.157.145
+  type: socks5
+  username: '6666'
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_b9f4b576
   password: 'null'
   port: 19362
@@ -100,18 +135,6 @@ proxies:
   udp: true
   username: 'null'
   x-toolall-mihomo: true
-- name: C🟠🇭🇰hos_dokng.com_5800c22b
-  password: '6666'
-  port: 6666
-  server: 8.210.157.145
-  type: socks5
-  username: '6666'
-- name: C🟠🇭🇰hos_dokng.com_77cc46e4
-  password: '6666'
-  port: 6666
-  server: 8.210.222.7
-  type: socks5
-  username: '6666'
 proxy-groups:
 - name: 节点选择
   type: select
@@ -124,15 +147,18 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇳🇿NZ_78
-  - 🇳🇿NZ_75
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
   - C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_f4610a41
+  - 🇳🇱NL_9|276KB/s|P002-260618 [e4e8d92b2a08]
+  - D🔴🇻🇳hos_dokng.com_11eacb89
+  - A🟢🇻🇳res_dokng.com_527aaa07
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🇳🇿NZ_80
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_b9f4b576
-  - C🟠🇭🇰hos_dokng.com_5800c22b
+  - 🇳🇱NL_10|209KB/s|R002-260618 [206e55a559c1]
+  - D🔴🇻🇳hos_dokng.com_8b68a714
   - C🟠🇭🇰hos_dokng.com_77cc46e4
+  - D🔴🇯🇵hos_dokng.com_08b43c94
+  - C🟠🇭🇰hos_dokng.com_5800c22b
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_b9f4b576
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -140,29 +166,35 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇳🇿NZ_78
-  - 🇳🇿NZ_75
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
   - C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_f4610a41
+  - 🇳🇱NL_9|276KB/s|P002-260618 [e4e8d92b2a08]
+  - D🔴🇻🇳hos_dokng.com_11eacb89
+  - A🟢🇻🇳res_dokng.com_527aaa07
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🇳🇿NZ_80
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_b9f4b576
-  - C🟠🇭🇰hos_dokng.com_5800c22b
+  - 🇳🇱NL_10|209KB/s|R002-260618 [206e55a559c1]
+  - D🔴🇻🇳hos_dokng.com_8b68a714
   - C🟠🇭🇰hos_dokng.com_77cc46e4
+  - D🔴🇯🇵hos_dokng.com_08b43c94
+  - C🟠🇭🇰hos_dokng.com_5800c22b
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_b9f4b576
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🇳🇿NZ_78
-  - 🇳🇿NZ_75
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_a0228fd5
   - C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_f4610a41
+  - 🇳🇱NL_9|276KB/s|P002-260618 [e4e8d92b2a08]
+  - D🔴🇻🇳hos_dokng.com_11eacb89
+  - A🟢🇻🇳res_dokng.com_527aaa07
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 🇳🇿NZ_80
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_33ffe908
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_b9f4b576
-  - C🟠🇭🇰hos_dokng.com_5800c22b
+  - 🇳🇱NL_10|209KB/s|R002-260618 [206e55a559c1]
+  - D🔴🇻🇳hos_dokng.com_8b68a714
   - C🟠🇭🇰hos_dokng.com_77cc46e4
+  - D🔴🇯🇵hos_dokng.com_08b43c94
+  - C🟠🇭🇰hos_dokng.com_5800c22b
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_b9f4b576
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

@@ -46,24 +46,52 @@ proxies:
     path: ''
     headers:
       Host: ''
-- name: D🔴🇳🇱hos[🤖💬🔮🎮]_dokng.com_1b97c491
+- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_4c1a2b4e
   port: 443
-  server: 89.150.35.94
+  server: 38.28.185.166
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_873a796b
+  port: 443
+  server: 38.28.185.247
   skip-cert-verify: true
   tls: true
   type: http
-- name: 🔥Join+Telegram:@Farah_VPN🟣-99dY
+- name: D🔴🇺🇸hos[🤖💬🔮🎵]_dokng.com_d2e37315
+  port: 443
+  server: 38.28.185.224
+  skip-cert-verify: true
+  sni: 38.28.185.224
+  tls: true
+  type: http
+- name: D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_6624eea7
+  port: 443
+  server: 202.85.53.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  password: gs4BXwT6SW
+  port: 10988
+  server: 154.26.192.123
+  type: http
+  username: fQ67Dpe5dU
+- name: 🔥Join+Telegram:@Farah_VPN🟣-njyp
   type: vmess
   server: 120.48.133.162
   port: 10086
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
+  uuid: c2739007-0b45-4799-8c8f-63265965d926
   alterId: 0
   cipher: auto
   network: ws
   tls: false
   sni: ''
   ws-opts:
-    path: ''
+    path: /
     headers:
       Host: ''
 - name: 🔥Join+Telegram:@Farah_VPN🟣-NIyl
@@ -80,68 +108,20 @@ proxies:
     path: ''
     headers:
       Host: ''
-- name: 🔥Join+Telegram:@Farah_VPN🟣-njyp
+- name: 🔥Join+Telegram:@Farah_VPN🟣-99dY
   type: vmess
   server: 120.48.133.162
   port: 10086
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
+  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
   alterId: 0
   cipher: auto
   network: ws
   tls: false
   sni: ''
   ws-opts:
-    path: /
+    path: ''
     headers:
       Host: ''
-- name: D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_8d208906
-  password: None
-  port: 9002
-  server: 158.173.154.4
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: B🟡🇻🇳bus_dokng.com_b7fbd102
-  password: 480w0Yy4
-  port: 62000
-  server: 221.133.22.51
-  type: socks5
-  username: KUs4xRXd
-- name: A🟢🇻🇳res_dokng.com_527aaa07
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.84
-  type: socks5
-  username: qT46DZLv
-- name: C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_4cf3be9f
-  port: 443
-  server: 35.233.232.48
-  skip-cert-verify: true
-  sni: 35.233.232.48
-  tls: true
-  type: http
-- name: D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_c22c6176
-  password: 'null'
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
-  password: None
-  port: 9002
-  server: 84.17.47.123
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
 proxy-groups:
 - name: 节点选择
   type: select
@@ -155,16 +135,14 @@ proxy-groups:
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
   - 🔥Join+Telegram:@Farah_VPN🟣-ycCo
-  - D🔴🇳🇱hos[🤖💬🔮🎮]_dokng.com_1b97c491
-  - 🔥Join+Telegram:@Farah_VPN🟣-99dY
-  - 🔥Join+Telegram:@Farah_VPN🟣-NIyl
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_4c1a2b4e
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_873a796b
+  - D🔴🇺🇸hos[🤖💬🔮🎵]_dokng.com_d2e37315
+  - D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_6624eea7
+  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
   - 🔥Join+Telegram:@Farah_VPN🟣-njyp
-  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_8d208906
-  - B🟡🇻🇳bus_dokng.com_b7fbd102
-  - A🟢🇻🇳res_dokng.com_527aaa07
-  - C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_4cf3be9f
-  - D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_c22c6176
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
+  - 🔥Join+Telegram:@Farah_VPN🟣-NIyl
+  - 🔥Join+Telegram:@Farah_VPN🟣-99dY
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -173,32 +151,28 @@ proxy-groups:
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
   - 🔥Join+Telegram:@Farah_VPN🟣-ycCo
-  - D🔴🇳🇱hos[🤖💬🔮🎮]_dokng.com_1b97c491
-  - 🔥Join+Telegram:@Farah_VPN🟣-99dY
-  - 🔥Join+Telegram:@Farah_VPN🟣-NIyl
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_4c1a2b4e
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_873a796b
+  - D🔴🇺🇸hos[🤖💬🔮🎵]_dokng.com_d2e37315
+  - D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_6624eea7
+  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
   - 🔥Join+Telegram:@Farah_VPN🟣-njyp
-  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_8d208906
-  - B🟡🇻🇳bus_dokng.com_b7fbd102
-  - A🟢🇻🇳res_dokng.com_527aaa07
-  - C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_4cf3be9f
-  - D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_c22c6176
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
+  - 🔥Join+Telegram:@Farah_VPN🟣-NIyl
+  - 🔥Join+Telegram:@Farah_VPN🟣-99dY
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
   - 🔥Join+Telegram:@Farah_VPN🟣-ycCo
-  - D🔴🇳🇱hos[🤖💬🔮🎮]_dokng.com_1b97c491
-  - 🔥Join+Telegram:@Farah_VPN🟣-99dY
-  - 🔥Join+Telegram:@Farah_VPN🟣-NIyl
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_4c1a2b4e
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_873a796b
+  - D🔴🇺🇸hos[🤖💬🔮🎵]_dokng.com_d2e37315
+  - D🔴🇭🇰hos[🧩🎵🎮✈️]_dokng.com_6624eea7
+  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
   - 🔥Join+Telegram:@Farah_VPN🟣-njyp
-  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_8d208906
-  - B🟡🇻🇳bus_dokng.com_b7fbd102
-  - A🟢🇻🇳res_dokng.com_527aaa07
-  - C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_4cf3be9f
-  - D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_c22c6176
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
+  - 🔥Join+Telegram:@Farah_VPN🟣-NIyl
+  - 🔥Join+Telegram:@Farah_VPN🟣-99dY
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

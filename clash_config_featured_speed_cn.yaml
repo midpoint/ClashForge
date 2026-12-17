@@ -32,86 +32,71 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
+- name: D🔴🇯🇵hos_dokng.com_736d60c9
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  type: socks5
+  username: paZFN3JA
+- name: 🇩🇪 德国 | DEU 4
+  server: 64.204.147.241
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- cipher: aes-256-gcm
+  name: '🇪🇸 西班牙 | ESP #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.81
+  type: ss
+- name: D🔴🇰🇷hos[🤖💬🔮🎵]_dokng.com_d34bfb48
+  password: ''
+  port: 1090
+  server: 121.169.46.116
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  udp: true
+  username: T2clM0QlM0Q6
+  x-toolall-mihomo: true
+- name: A🟢🇻🇳res_dokng.com_1353f5a3
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.164
+  type: socks5
+  username: qT46DZLv
+- name: B🟡🇻🇳bus_dokng.com_b7fbd102
+  password: 480w0Yy4
+  port: 62000
+  server: 221.133.22.51
+  type: socks5
+  username: KUs4xRXd
 - name: C🟠🇭🇰hos_dokng.com_77cc46e4
   password: '6666'
   port: 6666
   server: 8.210.222.7
   type: socks5
   username: '6666'
-- name: 🔥Join+Telegram:@Farah_VPN🟣-rTiz
-  type: ss
-  server: 79.176.255.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-wMxe
-  type: ss
-  server: 62.169.132.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 | DEU 2
-  server: 151.242.31.171
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: D🔴🇰🇷hos_dokng.com_e6634bb5
-  port: 1080
-  server: 183.106.215.208
+- name: B🟡🇻🇳bus[💬]_dokng.com_c5a6feb6
+  password: 480w0Yy4
+  port: 62000
+  server: 221.133.22.195
   type: socks5
-- name: D🔴🇺🇸hos[🐙]_dokng.com_49757047
-  password: gs4BXwT6SW
-  port: 10988
-  server: 154.26.192.123
-  sub_tag: R002-260618
-  type: http
-  udp: true
-  username: fQ67Dpe5dU
-  x-toolall-mihomo: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-sHGS
-  type: ss
-  server: 43.160.158.197
-  port: 18888
-  cipher: chacha20-ietf-poly1305
-  password: 4b6bc6ca5a8dc860
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-a3mb
-  type: vmess
-  server: 120.48.133.162
-  port: 10086
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: false
-  sni: ''
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-- name: 🔥Join+Telegram:@Farah_VPN🟣-6fwe
-  type: vmess
-  server: 120.48.133.162
-  port: 10086
-  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: false
-  sni: ''
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- name: D🔴🇭🇰hos_dokng.com_47d8185d
-  password: '111'
-  port: 11211
-  server: 47.243.173.50
+  username: KUs4xRXd
+- name: A🟢🇻🇳res[🐙]_dokng.com_527aaa07
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.84
   type: socks5
-  username: '111'
+  username: qT46DZLv
 proxy-groups:
 - name: 节点选择
   type: select
@@ -124,16 +109,15 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
+  - D🔴🇯🇵hos_dokng.com_736d60c9
+  - 🇩🇪 德国 | DEU 4
+  - '🇪🇸 西班牙 | ESP #2'
+  - D🔴🇰🇷hos[🤖💬🔮🎵]_dokng.com_d34bfb48
+  - A🟢🇻🇳res_dokng.com_1353f5a3
+  - B🟡🇻🇳bus_dokng.com_b7fbd102
   - C🟠🇭🇰hos_dokng.com_77cc46e4
-  - 🔥Join+Telegram:@Farah_VPN🟣-rTiz
-  - 🔥Join+Telegram:@Farah_VPN🟣-wMxe
-  - 🇩🇪 德国 | DEU 2
-  - D🔴🇰🇷hos_dokng.com_e6634bb5
-  - D🔴🇺🇸hos[🐙]_dokng.com_49757047
-  - 🔥Join+Telegram:@Farah_VPN🟣-sHGS
-  - 🔥Join+Telegram:@Farah_VPN🟣-a3mb
-  - 🔥Join+Telegram:@Farah_VPN🟣-6fwe
-  - D🔴🇭🇰hos_dokng.com_47d8185d
+  - B🟡🇻🇳bus[💬]_dokng.com_c5a6feb6
+  - A🟢🇻🇳res[🐙]_dokng.com_527aaa07
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -141,31 +125,29 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
+  - D🔴🇯🇵hos_dokng.com_736d60c9
+  - 🇩🇪 德国 | DEU 4
+  - '🇪🇸 西班牙 | ESP #2'
+  - D🔴🇰🇷hos[🤖💬🔮🎵]_dokng.com_d34bfb48
+  - A🟢🇻🇳res_dokng.com_1353f5a3
+  - B🟡🇻🇳bus_dokng.com_b7fbd102
   - C🟠🇭🇰hos_dokng.com_77cc46e4
-  - 🔥Join+Telegram:@Farah_VPN🟣-rTiz
-  - 🔥Join+Telegram:@Farah_VPN🟣-wMxe
-  - 🇩🇪 德国 | DEU 2
-  - D🔴🇰🇷hos_dokng.com_e6634bb5
-  - D🔴🇺🇸hos[🐙]_dokng.com_49757047
-  - 🔥Join+Telegram:@Farah_VPN🟣-sHGS
-  - 🔥Join+Telegram:@Farah_VPN🟣-a3mb
-  - 🔥Join+Telegram:@Farah_VPN🟣-6fwe
-  - D🔴🇭🇰hos_dokng.com_47d8185d
+  - B🟡🇻🇳bus[💬]_dokng.com_c5a6feb6
+  - A🟢🇻🇳res[🐙]_dokng.com_527aaa07
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
+  - D🔴🇯🇵hos_dokng.com_736d60c9
+  - 🇩🇪 德国 | DEU 4
+  - '🇪🇸 西班牙 | ESP #2'
+  - D🔴🇰🇷hos[🤖💬🔮🎵]_dokng.com_d34bfb48
+  - A🟢🇻🇳res_dokng.com_1353f5a3
+  - B🟡🇻🇳bus_dokng.com_b7fbd102
   - C🟠🇭🇰hos_dokng.com_77cc46e4
-  - 🔥Join+Telegram:@Farah_VPN🟣-rTiz
-  - 🔥Join+Telegram:@Farah_VPN🟣-wMxe
-  - 🇩🇪 德国 | DEU 2
-  - D🔴🇰🇷hos_dokng.com_e6634bb5
-  - D🔴🇺🇸hos[🐙]_dokng.com_49757047
-  - 🔥Join+Telegram:@Farah_VPN🟣-sHGS
-  - 🔥Join+Telegram:@Farah_VPN🟣-a3mb
-  - 🔥Join+Telegram:@Farah_VPN🟣-6fwe
-  - D🔴🇭🇰hos_dokng.com_47d8185d
+  - B🟡🇻🇳bus[💬]_dokng.com_c5a6feb6
+  - A🟢🇻🇳res[🐙]_dokng.com_527aaa07
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

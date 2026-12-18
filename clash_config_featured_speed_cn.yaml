@@ -32,13 +32,17 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🔥Join+Telegram:@Farah_VPN🟣-qLyN
-  type: ss
-  server: 64.204.147.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alterId: 0
+  cipher: auto
+  delay: 198
+  name: D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
+  network: ws
+  port: 10086
+  server: 120.48.133.162
+  type: vmess
   udp: true
+  uuid: c2739007-0b45-4799-8c8f-63265965d926
+  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: D🔴🇨🇳hos_dokng.com_194ca714
@@ -49,12 +53,16 @@ proxies:
   uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
   ws-opts:
     path: /
-- name: D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  password: gs4BXwT6SW
-  port: 10988
-  server: 154.26.192.123
-  type: http
-  username: fQ67Dpe5dU
+- alterId: 0
+  cipher: auto
+  name: D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
+  network: ws
+  port: 10086
+  server: 120.48.133.162
+  type: vmess
+  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
+  ws-opts:
+    path: /
 proxy-groups:
 - name: 节点选择
   type: select
@@ -67,9 +75,9 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-qLyN
+  - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
   - D🔴🇨🇳hos_dokng.com_194ca714
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -77,17 +85,17 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-qLyN
+  - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
   - D🔴🇨🇳hos_dokng.com_194ca714
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-qLyN
+  - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
   - D🔴🇨🇳hos_dokng.com_194ca714
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

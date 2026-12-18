@@ -34,16 +34,6 @@ dns:
 proxies:
 - alterId: 0
   cipher: auto
-  name: D🔴🇨🇳hos_dokng.com_194ca714
-  network: ws
-  port: 10086
-  server: 120.48.133.162
-  type: vmess
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
   delay: 198
   name: D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
   network: ws
@@ -53,29 +43,6 @@ proxies:
   udp: true
   uuid: c2739007-0b45-4799-8c8f-63265965d926
   x-toolall-mihomo: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-aLne
-  type: ss
-  server: 82.153.62.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🇬🇧_英国 (23)
-  server: 82.153.62.27
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🔥Join+Telegram:@Farah_VPN🟣-xyFy
-  type: ss
-  server: 158.173.134.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - alterId: 0
   cipher: auto
   name: D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
@@ -86,33 +53,46 @@ proxies:
   uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
   ws-opts:
     path: /
+- alterId: 0
+  cipher: auto
+  name: D🔴🇨🇳hos_dokng.com_194ca714
+  network: ws
+  port: 10086
+  server: 120.48.133.162
+  type: vmess
+  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
+  ws-opts:
+    path: /
+- name: 🔥Join+Telegram:@Farah_VPN🟣-aLne
+  type: ss
+  server: 82.153.62.108
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: ss
-  name: 🇬🇧_英国 (9)
-  server: 82.153.62.18
+  name: 🇬🇧_英国 (33)
+  server: 82.153.62.9
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
-- type: ss
-  name: 🇬🇧_英国 (31)
-  server: 82.153.62.136
+- name: 🔥Join+Telegram:@Farah_VPN🟣-rHoQ
+  type: ss
+  server: 82.153.62.190
   port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇩🇪_德国 (4)
-  server: 158.173.140.9
+- name: 🔥Join+Telegram:@Farah_VPN🟣-xyFy
+  type: ss
+  server: 158.173.134.9
   port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: false
 - type: ss
   name: 🇺🇸_美国 (129)
   server: 76.9.109.81
@@ -122,23 +102,9 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🔥Join+Telegram:@Farah_VPN🟣-HQdW
-  type: ss
-  server: 82.153.62.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-Gonu
-  type: ss
-  server: 82.153.233.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - type: ss
-  name: 🇬🇧_英国 (13)
-  server: 82.153.62.81
+  name: 🇬🇧_英国
+  server: 82.153.62.63
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -146,8 +112,8 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: 🇬🇧_英国 (49)
-  server: 82.153.233.81
+  name: 🇬🇧_英国 (30)
+  server: 82.153.62.117
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -155,39 +121,20 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: 🇺🇸_美国 (89)
-  server: 76.9.109.18
+  name: 🇺🇸_美国 (90)
+  server: 76.9.109.63
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
-- type: ss
-  name: 🇺🇸_美国 (126)
-  server: 76.9.109.54
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇵🇱_波兰 (3)
-  server: 84.20.4.84
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🔥Join+Telegram:@Farah_VPN🟣-Gt2j
-  type: ss
-  server: 188.191.111.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+- name: D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_b346ecce
+  port: 443
+  server: 14.137.237.91
+  skip-cert-verify: true
+  tls: true
+  type: http
 - type: ss
   name: 🇺🇸_美国 (124)
   server: 76.9.109.72
@@ -206,23 +153,9 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🔥Join+Telegram:@Farah_VPN🟣-rHoQ
-  type: ss
-  server: 82.153.62.190
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-N3Ik
-  type: ss
-  server: 82.153.62.163
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - type: ss
-  name: 🇨🇦_加拿大 (40)
-  server: 178.93.212.225
+  name: 🇬🇧_英国 (31)
+  server: 82.153.62.136
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -230,8 +163,42 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: 🇬🇧_英国 (33)
-  server: 82.153.62.9
+  name: 🇺🇸_美国 (126)
+  server: 76.9.109.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🔥Join+Telegram:@Farah_VPN🟣-Gonu
+  type: ss
+  server: 82.153.233.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇺🇦_乌克兰 (8)
+  server: 188.191.111.49
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇺🇦_乌克兰 (9)
+  server: 188.191.111.9
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇬🇧_英国 (28)
+  server: 82.153.233.27
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -248,8 +215,8 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: 🇳🇴_挪威
-  server: 217.79.117.20
+  name: 🇬🇧_英国 (8)
+  server: 82.153.62.72
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -257,8 +224,8 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: 🇦🇪_阿拉伯联合酋长国 (5)
-  server: 151.247.88.27
+  name: 🇨🇦_加拿大 (40)
+  server: 178.93.212.225
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -266,41 +233,42 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: 🇨🇦_加拿大 (33)
-  server: 178.93.212.45
+  name: 🇩🇪_德国 (4)
+  server: 158.173.140.9
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
-- cipher: aes-256-gcm
-  name: 加拿大 - 多伦多 - 38
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: 🇬🇧_英国 (9)
+  server: 82.153.62.18
   port: 19999
-  server: 178.93.212.162
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🔥Join+Telegram:@Farah_VPN🟣-N3Ik
   type: ss
+  server: 82.153.62.163
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  delay: 2342
 - type: ss
-  name: 🇬🇧_英国
-  server: 82.153.62.63
+  name: 🇨🇦_加拿大 (4)
+  server: 178.93.212.99
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🔥Join+Telegram:@Farah_VPN🟣-pqZO
-  type: ss
-  server: 178.93.212.189
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - type: ss
-  name: 🇨🇦_加拿大 (18)
-  server: 178.93.212.81
+  name: 🇨🇦_加拿大 (39)
+  server: 178.93.212.207
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -314,18 +282,68 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-pqZO
+  type: ss
+  server: 178.93.212.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: ss
-  name: 🇺🇦_乌克兰 (8)
-  server: 188.191.111.49
+  name: 🇨🇦_加拿大 (33)
+  server: 178.93.212.45
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🔥Join+Telegram:@Farah_VPN🟣-EtyC
+- type: ss
+  name: 🇬🇧_英国 (23)
+  server: 82.153.62.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇨🇦_加拿大 (24)
+  server: 178.93.212.144
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇨🇦_加拿大 (2)
+  server: 178.93.212.216
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🔥Join+Telegram:@Farah_VPN🟣-HQdW
   type: ss
-  server: 64.204.147.225
+  server: 82.153.62.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇩🇪_德国 (10)
+  server: 151.242.31.144
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🔥Join+Telegram:@Farah_VPN🟣-n0TB
+  type: ss
+  server: 64.204.147.117
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -339,108 +357,32 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🔥Join+Telegram:@Farah_VPN🟣-1WNc
-  type: trojan
-  server: 167.88.61.20
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  sni: api.browseseniorrolesandenhanceyourcareertoday.com
-  skip-cert-verify: false
-- name: 🔥Join+Telegram:@Farah_VPN🟣-96xM
-  type: ss
-  server: 64.204.147.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - type: ss
-  name: 🇨🇦_加拿大 (3)
-  server: 178.93.212.90
+  name: 🇩🇪_德国 (16)
+  server: 64.204.147.81
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
-- type: ss
-  name: 🇨🇦_加拿大 (4)
-  server: 178.93.212.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇳🇿NZ_96
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-U6NL
-  type: ss
-  server: 151.242.31.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - cipher: aes-256-gcm
-  name: C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_185545a2
+  name: '🇩🇪 德国 | DEU #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.119
+  server: 151.242.31.36
   type: ss
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-Jyjq
+  type: ss
+  server: 82.153.62.154
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: ss
-  name: 🇨🇦_加拿大 (39)
-  server: 178.93.212.207
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇩🇪_德国 (10)
-  server: 151.242.31.144
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🔥Join+Telegram:@Farah_VPN🟣-dOIw
-  type: ss
-  server: 64.204.147.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-M7Ai
-  type: ss
-  server: 64.204.147.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇿NZ_101
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 加拿大 - 多伦多 - 37
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.36
-  type: ss
-  udp: true
-  delay: 533
-- type: ss
-  name: 🇺🇸_美国 (97)
-  server: 40.27.216.27
+  name: 🇬🇧_英国 (13)
+  server: 82.153.62.81
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -456,20 +398,80 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇳🇿NZ_102
+- type: ss
+  name: 🇨🇦_加拿大 (3)
+  server: 178.93.212.90
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇨🇦_加拿大
+  server: 178.93.212.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇩🇪_德国 (26)
+  server: 64.204.147.207
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🔥Join+Telegram:@Farah_VPN🟣-EtyC
   type: ss
-  server: 202.50.253.18
+  server: 64.204.147.225
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-aUP2
+- type: ss
+  name: 🇵🇱_波兰 (3)
+  server: 84.20.4.84
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🔥Join+Telegram:@Farah_VPN🟣-M7Ai
   type: ss
-  server: 202.50.253.54
-  port: 2999
+  server: 64.204.147.72
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- cipher: aes-256-gcm
+  name: '🇩🇪 德国 | DEU #8'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.153
+  type: ss
+- type: ss
+  name: 🇬🇧_英国 (49)
+  server: 82.153.233.81
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇨🇦_加拿大 (18)
+  server: 178.93.212.81
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - type: ss
   name: 🇺🇸_美国 (116)
   server: 40.27.216.54
@@ -479,6 +481,37 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
+- type: ss
+  name: 🇺🇦_乌克兰 (11)
+  server: 188.191.111.19
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🔥Join+Telegram:@Farah_VPN🟣-Gt2j
+  type: ss
+  server: 188.191.111.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_5b554332
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.45
+  type: ss
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇳🇿NZ_102
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇳🇿NZ_97
   type: ss
   server: 202.50.253.63
@@ -486,6 +519,80 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇳🇿NZ_101
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇿NZ_94
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-oJzM
+  type: ss
+  server: 158.173.6.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇿NZ_99
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇦🇪_阿拉伯联合酋长国 (7)
+  server: 151.247.88.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- cipher: aes-256-gcm
+  name: D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_a3115f96
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.27
+  type: ss
+- type: ss
+  name: 🇦🇪_阿拉伯联合酋长国 (5)
+  server: 151.247.88.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇺🇸_美国 (69)
+  server: 40.27.216.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🔥Join+Telegram:@Farah_VPN🟣-U6NL
+  type: ss
+  server: 151.242.31.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇮🇹 意大利 | ITA #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.128
+  type: ss
 - cipher: aes-256-gcm
   name: C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_1de7af04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -494,47 +601,16 @@ proxies:
   type: ss
   udp: true
   x-toolall-mihomo: true
-- name: 🇳🇿NZ_94
+- name: 🔥Join+Telegram:@Farah_VPN🟣-96xM
   type: ss
-  server: 202.50.253.54
+  server: 64.204.147.144
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - type: ss
-  name: 🇩🇪_德国 (30)
-  server: 64.204.147.252
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🔥Join+Telegram:@Farah_VPN🟣-oJzM
-  type: ss
-  server: 158.173.6.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: ss
-  name: 🇩🇪_德国 (25)
-  server: 64.204.147.108
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- cipher: aes-256-gcm
-  name: '🇩🇪 德国 | DEU #8'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.153
-  type: ss
-- type: ss
-  name: 🇩🇪_德国 (31)
-  server: 64.204.147.126
+  name: 🇺🇸_美国 (119)
+  server: 40.27.216.81
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -548,15 +624,35 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- cipher: aes-256-gcm
+  name: C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_185545a2
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.119
+  type: ss
 - name: D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
   password: gs4BXwT6SW
   port: 10988
   server: 154.26.192.123
   type: http
   username: fQ67Dpe5dU
+- name: 🔥Join+Telegram:@Farah_VPN🟣-RrjQ
+  type: ss
+  server: 40.27.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-dOIw
+  type: ss
+  server: 64.204.147.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: ss
-  name: 🇺🇸_美国 (69)
-  server: 40.27.216.72
+  name: 🇩🇪_德国 (31)
+  server: 64.204.147.126
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -564,8 +660,26 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: 🇺🇸_美国 (119)
-  server: 40.27.216.81
+  name: 🇩🇪_德国 (25)
+  server: 64.204.147.108
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇺🇸_美国 (97)
+  server: 40.27.216.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇺🇸_美国 (99)
+  server: 40.27.216.63
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -581,59 +695,56 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- type: vless
-  name: 🇬🇧_英国 (18)
-  server: 82.153.62.25
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  sni: cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
 - type: ss
-  name: 🇪🇸_西班牙 (8)
-  server: 93.177.115.36
+  name: 🇦🇪_阿拉伯联合酋长国
+  server: 151.247.88.45
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇳🇿NZ_98
+- name: 🔥Join+Telegram:@Farah_VPN🟣-1WNc
+  type: trojan
+  server: 167.88.61.20
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: api.browseseniorrolesandenhanceyourcareertoday.com
+  skip-cert-verify: false
+- name: 🔥Join+Telegram:@Farah_VPN🟣-MXSX
   type: ss
-  server: 202.50.253.81
+  server: 64.204.147.234
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- type: ss
-  name: 🇪🇸_西班牙 (6)
-  server: 93.177.115.90
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇪🇸_西班牙 (12)
-  server: 93.177.115.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🔥Join+Telegram:@Farah_VPN🟣-tdbS
+- name: 🇳🇿NZ_96
   type: ss
-  server: 93.177.115.72
+  server: 202.50.253.45
   port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇮🇹_意大利 (2)
+  server: 202.50.253.36
+  port: 2999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇳🇿NZ_95
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-aUP2
+  type: ss
+  server: 202.50.253.54
+  port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
@@ -646,40 +757,36 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- type: ss
-  name: 🇪🇸_西班牙 (5)
-  server: 93.177.115.27
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇪🇸_西班牙 (11)
-  server: 93.177.115.54
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- cipher: aes-256-gcm
-  name: '🇺🇸 美国 | USA #8'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 62.169.132.9
+- name: 🇳🇿NZ_100
   type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇨🇭 瑞士 | CHE 4
-  port: 11371
-  server: 82.153.233.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇿NZ_103
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-tdbS
+  type: ss
+  server: 93.177.115.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇪🇸_西班牙 (12)
+  server: 93.177.115.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - name: 🔥Join+Telegram:@Farah_VPN🟣-70fj
   type: ss
   server: 93.177.115.81
@@ -687,82 +794,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 5b79e8a94241
-  name: A🟢🇳🇱res[🤖💬🔮🧩]_dokng.com_472c05bf
-  network: grpc
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: '50a749f0eccb628c'
-  server: 109.66.98.46
-  servername: 15b171g.nl7.h1clayd.click
-  tls: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  x-toolall-mihomo: true
-- type: vless
-  name: 🇺🇸_美国 (157)
-  server: 173.232.182.79
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: cloudflare.com
-  sni: cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-- cipher: aes-256-gcm
-  name: C🟠🇪🇸hos[🤖💬🔮📺]_dokng.com_36095b36
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 93.177.115.9
-  type: ss
 - type: ss
-  name: 🇮🇹_意大利 (2)
-  server: 202.50.253.36
-  port: 2999
+  name: 🇺🇸_美国 (123)
+  server: 185.155.103.9
+  port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
-  skip-cert-verify: false
-- alterId: 0
-  cipher: auto
-  name: C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_fb1442e7
-  port: 11371
-  server: 173.232.182.168
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇳🇱 荷兰 | NLD 3
-  port: 11371
-  server: 217.217.212.42
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- type: vmess
-  name: 🇺🇸_美国 (182)
-  server: 76.9.109.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
   skip-cert-verify: false
 - name: 🔥Join+Telegram:@Farah_VPN🟣-7vVO
   type: ss
@@ -771,97 +810,15 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- type: vmess
-  name: 🇬🇧_英国 (24)
-  server: 82.153.62.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-- alterId: 0
-  cipher: auto
-  name: 🇨🇿 捷克 | CZE
-  port: 1270
-  server: 91.146.124.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇦🇹 奥地利 | AUT
-  port: 11371
-  server: 82.110.60.69
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇩🇪 德国 | DEU 4
-  server: 82.153.62.106
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- alterId: 0
-  cipher: auto
-  name: 🇪🇸 西班牙 | ESP
-  port: 11371
-  server: 151.247.78.51
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇧🇪 比利时 | BEL 2
-  port: 11371
-  server: 82.152.192.43
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- type: vmess
-  name: 🇬🇧_英国 (52)
-  server: 82.153.233.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-- alterId: 0
-  cipher: auto
-  name: 🇮🇹 意大利 | ITA 5
-  port: 1270
-  server: 185.164.175.62
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #8'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 62.169.132.9
+  type: ss
 - type: vless
-  name: 🇬🇧_英国 (2)
-  server: 82.153.62.52
+  name: 🇬🇧_英国 (16)
+  server: 82.153.62.170
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
@@ -874,47 +831,20 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: 'd4b7e8c1a9f2b3e5'
-- name: 🔥Join+Telegram:@Farah_VPN🟣-j8B2
-  type: trojan
-  server: 216.152.156.159
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  sni: resources.healthcarejobshubenhancemedicalprofessionalskillstoday.com
-  skip-cert-verify: false
-- alterId: 0
-  cipher: auto
-  name: 🇵🇱 波兰 | POL
-  port: 11371
-  server: 178.95.224.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_2433d9db
-  port: 1270
-  server: 178.93.212.71
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
+- name: 🔥Join+Telegram:@Farah_VPN🟣-CpQO
+  type: ss
+  server: 158.173.4.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_5c4c1a9c
-  port: 11371
-  server: 178.93.212.168
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
+- name: 🇳🇿NZ_98
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 proxy-groups:
 - name: 节点选择
   type: select
@@ -927,106 +857,106 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇨🇳hos_dokng.com_194ca714
   - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
-  - 🔥Join+Telegram:@Farah_VPN🟣-aLne
-  - 🇬🇧_英国 (23)
-  - 🔥Join+Telegram:@Farah_VPN🟣-xyFy
   - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
-  - 🇬🇧_英国 (9)
-  - 🇬🇧_英国 (31)
-  - 🇩🇪_德国 (4)
+  - D🔴🇨🇳hos_dokng.com_194ca714
+  - 🔥Join+Telegram:@Farah_VPN🟣-aLne
+  - 🇬🇧_英国 (33)
+  - 🔥Join+Telegram:@Farah_VPN🟣-rHoQ
+  - 🔥Join+Telegram:@Farah_VPN🟣-xyFy
   - 🇺🇸_美国 (129)
-  - 🔥Join+Telegram:@Farah_VPN🟣-HQdW
-  - 🔥Join+Telegram:@Farah_VPN🟣-Gonu
-  - 🇬🇧_英国 (13)
-  - 🇬🇧_英国 (49)
-  - 🇺🇸_美国 (89)
-  - 🇺🇸_美国 (126)
-  - 🇵🇱_波兰 (3)
-  - 🔥Join+Telegram:@Farah_VPN🟣-Gt2j
+  - 🇬🇧_英国
+  - 🇬🇧_英国 (30)
+  - 🇺🇸_美国 (90)
+  - D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_b346ecce
   - 🇺🇸_美国 (124)
   - 🇺🇸_美国 (88)
-  - 🔥Join+Telegram:@Farah_VPN🟣-rHoQ
-  - 🔥Join+Telegram:@Farah_VPN🟣-N3Ik
-  - 🇨🇦_加拿大 (40)
-  - 🇬🇧_英国 (33)
-  - 🇬🇧_英国 (11)
-  - 🇳🇴_挪威
-  - 🇦🇪_阿拉伯联合酋长国 (5)
-  - 🇨🇦_加拿大 (33)
-  - 加拿大 - 多伦多 - 38
-  - 🇬🇧_英国
-  - 🔥Join+Telegram:@Farah_VPN🟣-pqZO
-  - 🇨🇦_加拿大 (18)
-  - 🔥Join+Telegram:@Farah_VPN🟣-QnXW
+  - 🇬🇧_英国 (31)
+  - 🇺🇸_美国 (126)
+  - 🔥Join+Telegram:@Farah_VPN🟣-Gonu
   - 🇺🇦_乌克兰 (8)
-  - 🔥Join+Telegram:@Farah_VPN🟣-EtyC
-  - 🇨🇦_加拿大 (19)
-  - 🔥Join+Telegram:@Farah_VPN🟣-1WNc
-  - 🔥Join+Telegram:@Farah_VPN🟣-96xM
-  - 🇨🇦_加拿大 (3)
+  - 🇺🇦_乌克兰 (9)
+  - 🇬🇧_英国 (28)
+  - 🇬🇧_英国 (11)
+  - 🇬🇧_英国 (8)
+  - 🇨🇦_加拿大 (40)
+  - 🇩🇪_德国 (4)
+  - 🇬🇧_英国 (9)
+  - 🔥Join+Telegram:@Farah_VPN🟣-N3Ik
   - 🇨🇦_加拿大 (4)
-  - 🇳🇿NZ_96
-  - 🔥Join+Telegram:@Farah_VPN🟣-U6NL
-  - C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_185545a2
   - 🇨🇦_加拿大 (39)
+  - 🔥Join+Telegram:@Farah_VPN🟣-QnXW
+  - 🔥Join+Telegram:@Farah_VPN🟣-pqZO
+  - 🇨🇦_加拿大 (33)
+  - 🇬🇧_英国 (23)
+  - 🇨🇦_加拿大 (24)
+  - 🇨🇦_加拿大 (2)
+  - 🔥Join+Telegram:@Farah_VPN🟣-HQdW
   - 🇩🇪_德国 (10)
-  - 🔥Join+Telegram:@Farah_VPN🟣-dOIw
-  - 🔥Join+Telegram:@Farah_VPN🟣-M7Ai
-  - 🇳🇿NZ_101
-  - 加拿大 - 多伦多 - 37
-  - 🇺🇸_美国 (97)
+  - 🔥Join+Telegram:@Farah_VPN🟣-n0TB
+  - 🇨🇦_加拿大 (19)
+  - 🇩🇪_德国 (16)
+  - '🇩🇪 德国 | DEU #6'
+  - 🔥Join+Telegram:@Farah_VPN🟣-Jyjq
+  - 🇬🇧_英国 (13)
   - 🇩🇪_德国 (2)
-  - 🇳🇿NZ_102
-  - 🔥Join+Telegram:@Farah_VPN🟣-aUP2
-  - 🇺🇸_美国 (116)
-  - 🇳🇿NZ_97
-  - C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_1de7af04
-  - 🇳🇿NZ_94
-  - 🇩🇪_德国 (30)
-  - 🔥Join+Telegram:@Farah_VPN🟣-oJzM
-  - 🇩🇪_德国 (25)
+  - 🇨🇦_加拿大 (3)
+  - 🇨🇦_加拿大
+  - 🇩🇪_德国 (26)
+  - 🔥Join+Telegram:@Farah_VPN🟣-EtyC
+  - 🇵🇱_波兰 (3)
+  - 🔥Join+Telegram:@Farah_VPN🟣-M7Ai
   - '🇩🇪 德国 | DEU #8'
-  - 🇩🇪_德国 (31)
-  - 🔥Join+Telegram:@Farah_VPN🟣-Exbo
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - 🇬🇧_英国 (49)
+  - 🇨🇦_加拿大 (18)
+  - 🇺🇸_美国 (116)
+  - 🇺🇦_乌克兰 (11)
+  - 🔥Join+Telegram:@Farah_VPN🟣-Gt2j
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_5b554332
+  - 🇳🇿NZ_102
+  - 🇳🇿NZ_97
+  - 🇳🇿NZ_101
+  - 🇳🇿NZ_94
+  - 🔥Join+Telegram:@Farah_VPN🟣-oJzM
+  - 🇳🇿NZ_99
+  - 🇦🇪_阿拉伯联合酋长国 (7)
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_a3115f96
+  - 🇦🇪_阿拉伯联合酋长国 (5)
   - 🇺🇸_美国 (69)
+  - 🔥Join+Telegram:@Farah_VPN🟣-U6NL
+  - '🇮🇹 意大利 | ITA #3'
+  - C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_1de7af04
+  - 🔥Join+Telegram:@Farah_VPN🟣-96xM
   - 🇺🇸_美国 (119)
+  - 🔥Join+Telegram:@Farah_VPN🟣-Exbo
+  - C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_185545a2
+  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - 🔥Join+Telegram:@Farah_VPN🟣-RrjQ
+  - 🔥Join+Telegram:@Farah_VPN🟣-dOIw
+  - 🇩🇪_德国 (31)
+  - 🇩🇪_德国 (25)
+  - 🇺🇸_美国 (97)
+  - 🇺🇸_美国 (99)
   - 🇩🇪_德国 (27)
-  - 🇬🇧_英国 (18)
-  - 🇪🇸_西班牙 (8)
-  - 🇳🇿NZ_98
-  - 🇪🇸_西班牙 (6)
-  - 🇪🇸_西班牙 (12)
-  - 🔥Join+Telegram:@Farah_VPN🟣-tdbS
-  - 🇺🇸_美国 (148)
-  - 🇪🇸_西班牙 (5)
-  - 🇪🇸_西班牙 (11)
-  - '🇺🇸 美国 | USA #8'
-  - 🇨🇭 瑞士 | CHE 4
-  - 🔥Join+Telegram:@Farah_VPN🟣-70fj
-  - A🟢🇳🇱res[🤖💬🔮🧩]_dokng.com_472c05bf
-  - 🇺🇸_美国 (157)
-  - C🟠🇪🇸hos[🤖💬🔮📺]_dokng.com_36095b36
+  - 🇦🇪_阿拉伯联合酋长国
+  - 🔥Join+Telegram:@Farah_VPN🟣-1WNc
+  - 🔥Join+Telegram:@Farah_VPN🟣-MXSX
+  - 🇳🇿NZ_96
   - 🇮🇹_意大利 (2)
-  - C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_fb1442e7
-  - 🇳🇱 荷兰 | NLD 3
-  - 🇺🇸_美国 (182)
+  - 🇳🇿NZ_95
+  - 🔥Join+Telegram:@Farah_VPN🟣-aUP2
+  - 🇺🇸_美国 (148)
+  - 🇳🇿NZ_100
+  - 🇳🇿NZ_103
+  - 🔥Join+Telegram:@Farah_VPN🟣-tdbS
+  - 🇪🇸_西班牙 (12)
+  - 🔥Join+Telegram:@Farah_VPN🟣-70fj
+  - 🇺🇸_美国 (123)
   - 🔥Join+Telegram:@Farah_VPN🟣-7vVO
-  - 🇬🇧_英国 (24)
-  - 🇨🇿 捷克 | CZE
-  - 🇦🇹 奥地利 | AUT
-  - 🇩🇪 德国 | DEU 4
-  - 🇪🇸 西班牙 | ESP
-  - 🇧🇪 比利时 | BEL 2
-  - 🇬🇧_英国 (52)
-  - 🇮🇹 意大利 | ITA 5
-  - 🇬🇧_英国 (2)
-  - 🔥Join+Telegram:@Farah_VPN🟣-j8B2
-  - 🇵🇱 波兰 | POL
-  - D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_2433d9db
-  - C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_5c4c1a9c
+  - '🇺🇸 美国 | USA #8'
+  - 🇬🇧_英国 (16)
+  - 🔥Join+Telegram:@Farah_VPN🟣-CpQO
+  - 🇳🇿NZ_98
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -1034,211 +964,211 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇨🇳hos_dokng.com_194ca714
   - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
-  - 🔥Join+Telegram:@Farah_VPN🟣-aLne
-  - 🇬🇧_英国 (23)
-  - 🔥Join+Telegram:@Farah_VPN🟣-xyFy
   - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
-  - 🇬🇧_英国 (9)
-  - 🇬🇧_英国 (31)
-  - 🇩🇪_德国 (4)
+  - D🔴🇨🇳hos_dokng.com_194ca714
+  - 🔥Join+Telegram:@Farah_VPN🟣-aLne
+  - 🇬🇧_英国 (33)
+  - 🔥Join+Telegram:@Farah_VPN🟣-rHoQ
+  - 🔥Join+Telegram:@Farah_VPN🟣-xyFy
   - 🇺🇸_美国 (129)
-  - 🔥Join+Telegram:@Farah_VPN🟣-HQdW
-  - 🔥Join+Telegram:@Farah_VPN🟣-Gonu
-  - 🇬🇧_英国 (13)
-  - 🇬🇧_英国 (49)
-  - 🇺🇸_美国 (89)
-  - 🇺🇸_美国 (126)
-  - 🇵🇱_波兰 (3)
-  - 🔥Join+Telegram:@Farah_VPN🟣-Gt2j
+  - 🇬🇧_英国
+  - 🇬🇧_英国 (30)
+  - 🇺🇸_美国 (90)
+  - D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_b346ecce
   - 🇺🇸_美国 (124)
   - 🇺🇸_美国 (88)
-  - 🔥Join+Telegram:@Farah_VPN🟣-rHoQ
-  - 🔥Join+Telegram:@Farah_VPN🟣-N3Ik
-  - 🇨🇦_加拿大 (40)
-  - 🇬🇧_英国 (33)
-  - 🇬🇧_英国 (11)
-  - 🇳🇴_挪威
-  - 🇦🇪_阿拉伯联合酋长国 (5)
-  - 🇨🇦_加拿大 (33)
-  - 加拿大 - 多伦多 - 38
-  - 🇬🇧_英国
-  - 🔥Join+Telegram:@Farah_VPN🟣-pqZO
-  - 🇨🇦_加拿大 (18)
-  - 🔥Join+Telegram:@Farah_VPN🟣-QnXW
+  - 🇬🇧_英国 (31)
+  - 🇺🇸_美国 (126)
+  - 🔥Join+Telegram:@Farah_VPN🟣-Gonu
   - 🇺🇦_乌克兰 (8)
-  - 🔥Join+Telegram:@Farah_VPN🟣-EtyC
-  - 🇨🇦_加拿大 (19)
-  - 🔥Join+Telegram:@Farah_VPN🟣-1WNc
-  - 🔥Join+Telegram:@Farah_VPN🟣-96xM
-  - 🇨🇦_加拿大 (3)
+  - 🇺🇦_乌克兰 (9)
+  - 🇬🇧_英国 (28)
+  - 🇬🇧_英国 (11)
+  - 🇬🇧_英国 (8)
+  - 🇨🇦_加拿大 (40)
+  - 🇩🇪_德国 (4)
+  - 🇬🇧_英国 (9)
+  - 🔥Join+Telegram:@Farah_VPN🟣-N3Ik
   - 🇨🇦_加拿大 (4)
-  - 🇳🇿NZ_96
-  - 🔥Join+Telegram:@Farah_VPN🟣-U6NL
-  - C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_185545a2
   - 🇨🇦_加拿大 (39)
+  - 🔥Join+Telegram:@Farah_VPN🟣-QnXW
+  - 🔥Join+Telegram:@Farah_VPN🟣-pqZO
+  - 🇨🇦_加拿大 (33)
+  - 🇬🇧_英国 (23)
+  - 🇨🇦_加拿大 (24)
+  - 🇨🇦_加拿大 (2)
+  - 🔥Join+Telegram:@Farah_VPN🟣-HQdW
   - 🇩🇪_德国 (10)
-  - 🔥Join+Telegram:@Farah_VPN🟣-dOIw
-  - 🔥Join+Telegram:@Farah_VPN🟣-M7Ai
-  - 🇳🇿NZ_101
-  - 加拿大 - 多伦多 - 37
-  - 🇺🇸_美国 (97)
+  - 🔥Join+Telegram:@Farah_VPN🟣-n0TB
+  - 🇨🇦_加拿大 (19)
+  - 🇩🇪_德国 (16)
+  - '🇩🇪 德国 | DEU #6'
+  - 🔥Join+Telegram:@Farah_VPN🟣-Jyjq
+  - 🇬🇧_英国 (13)
   - 🇩🇪_德国 (2)
-  - 🇳🇿NZ_102
-  - 🔥Join+Telegram:@Farah_VPN🟣-aUP2
-  - 🇺🇸_美国 (116)
-  - 🇳🇿NZ_97
-  - C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_1de7af04
-  - 🇳🇿NZ_94
-  - 🇩🇪_德国 (30)
-  - 🔥Join+Telegram:@Farah_VPN🟣-oJzM
-  - 🇩🇪_德国 (25)
+  - 🇨🇦_加拿大 (3)
+  - 🇨🇦_加拿大
+  - 🇩🇪_德国 (26)
+  - 🔥Join+Telegram:@Farah_VPN🟣-EtyC
+  - 🇵🇱_波兰 (3)
+  - 🔥Join+Telegram:@Farah_VPN🟣-M7Ai
   - '🇩🇪 德国 | DEU #8'
-  - 🇩🇪_德国 (31)
-  - 🔥Join+Telegram:@Farah_VPN🟣-Exbo
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - 🇬🇧_英国 (49)
+  - 🇨🇦_加拿大 (18)
+  - 🇺🇸_美国 (116)
+  - 🇺🇦_乌克兰 (11)
+  - 🔥Join+Telegram:@Farah_VPN🟣-Gt2j
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_5b554332
+  - 🇳🇿NZ_102
+  - 🇳🇿NZ_97
+  - 🇳🇿NZ_101
+  - 🇳🇿NZ_94
+  - 🔥Join+Telegram:@Farah_VPN🟣-oJzM
+  - 🇳🇿NZ_99
+  - 🇦🇪_阿拉伯联合酋长国 (7)
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_a3115f96
+  - 🇦🇪_阿拉伯联合酋长国 (5)
   - 🇺🇸_美国 (69)
+  - 🔥Join+Telegram:@Farah_VPN🟣-U6NL
+  - '🇮🇹 意大利 | ITA #3'
+  - C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_1de7af04
+  - 🔥Join+Telegram:@Farah_VPN🟣-96xM
   - 🇺🇸_美国 (119)
+  - 🔥Join+Telegram:@Farah_VPN🟣-Exbo
+  - C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_185545a2
+  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - 🔥Join+Telegram:@Farah_VPN🟣-RrjQ
+  - 🔥Join+Telegram:@Farah_VPN🟣-dOIw
+  - 🇩🇪_德国 (31)
+  - 🇩🇪_德国 (25)
+  - 🇺🇸_美国 (97)
+  - 🇺🇸_美国 (99)
   - 🇩🇪_德国 (27)
-  - 🇬🇧_英国 (18)
-  - 🇪🇸_西班牙 (8)
-  - 🇳🇿NZ_98
-  - 🇪🇸_西班牙 (6)
-  - 🇪🇸_西班牙 (12)
-  - 🔥Join+Telegram:@Farah_VPN🟣-tdbS
-  - 🇺🇸_美国 (148)
-  - 🇪🇸_西班牙 (5)
-  - 🇪🇸_西班牙 (11)
-  - '🇺🇸 美国 | USA #8'
-  - 🇨🇭 瑞士 | CHE 4
-  - 🔥Join+Telegram:@Farah_VPN🟣-70fj
-  - A🟢🇳🇱res[🤖💬🔮🧩]_dokng.com_472c05bf
-  - 🇺🇸_美国 (157)
-  - C🟠🇪🇸hos[🤖💬🔮📺]_dokng.com_36095b36
+  - 🇦🇪_阿拉伯联合酋长国
+  - 🔥Join+Telegram:@Farah_VPN🟣-1WNc
+  - 🔥Join+Telegram:@Farah_VPN🟣-MXSX
+  - 🇳🇿NZ_96
   - 🇮🇹_意大利 (2)
-  - C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_fb1442e7
-  - 🇳🇱 荷兰 | NLD 3
-  - 🇺🇸_美国 (182)
+  - 🇳🇿NZ_95
+  - 🔥Join+Telegram:@Farah_VPN🟣-aUP2
+  - 🇺🇸_美国 (148)
+  - 🇳🇿NZ_100
+  - 🇳🇿NZ_103
+  - 🔥Join+Telegram:@Farah_VPN🟣-tdbS
+  - 🇪🇸_西班牙 (12)
+  - 🔥Join+Telegram:@Farah_VPN🟣-70fj
+  - 🇺🇸_美国 (123)
   - 🔥Join+Telegram:@Farah_VPN🟣-7vVO
-  - 🇬🇧_英国 (24)
-  - 🇨🇿 捷克 | CZE
-  - 🇦🇹 奥地利 | AUT
-  - 🇩🇪 德国 | DEU 4
-  - 🇪🇸 西班牙 | ESP
-  - 🇧🇪 比利时 | BEL 2
-  - 🇬🇧_英国 (52)
-  - 🇮🇹 意大利 | ITA 5
-  - 🇬🇧_英国 (2)
-  - 🔥Join+Telegram:@Farah_VPN🟣-j8B2
-  - 🇵🇱 波兰 | POL
-  - D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_2433d9db
-  - C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_5c4c1a9c
+  - '🇺🇸 美国 | USA #8'
+  - 🇬🇧_英国 (16)
+  - 🔥Join+Telegram:@Farah_VPN🟣-CpQO
+  - 🇳🇿NZ_98
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - D🔴🇨🇳hos_dokng.com_194ca714
   - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
-  - 🔥Join+Telegram:@Farah_VPN🟣-aLne
-  - 🇬🇧_英国 (23)
-  - 🔥Join+Telegram:@Farah_VPN🟣-xyFy
   - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
-  - 🇬🇧_英国 (9)
-  - 🇬🇧_英国 (31)
-  - 🇩🇪_德国 (4)
+  - D🔴🇨🇳hos_dokng.com_194ca714
+  - 🔥Join+Telegram:@Farah_VPN🟣-aLne
+  - 🇬🇧_英国 (33)
+  - 🔥Join+Telegram:@Farah_VPN🟣-rHoQ
+  - 🔥Join+Telegram:@Farah_VPN🟣-xyFy
   - 🇺🇸_美国 (129)
-  - 🔥Join+Telegram:@Farah_VPN🟣-HQdW
-  - 🔥Join+Telegram:@Farah_VPN🟣-Gonu
-  - 🇬🇧_英国 (13)
-  - 🇬🇧_英国 (49)
-  - 🇺🇸_美国 (89)
-  - 🇺🇸_美国 (126)
-  - 🇵🇱_波兰 (3)
-  - 🔥Join+Telegram:@Farah_VPN🟣-Gt2j
+  - 🇬🇧_英国
+  - 🇬🇧_英国 (30)
+  - 🇺🇸_美国 (90)
+  - D🔴🇯🇵mob[🤖💬🔮🧩]_dokng.com_b346ecce
   - 🇺🇸_美国 (124)
   - 🇺🇸_美国 (88)
-  - 🔥Join+Telegram:@Farah_VPN🟣-rHoQ
-  - 🔥Join+Telegram:@Farah_VPN🟣-N3Ik
-  - 🇨🇦_加拿大 (40)
-  - 🇬🇧_英国 (33)
-  - 🇬🇧_英国 (11)
-  - 🇳🇴_挪威
-  - 🇦🇪_阿拉伯联合酋长国 (5)
-  - 🇨🇦_加拿大 (33)
-  - 加拿大 - 多伦多 - 38
-  - 🇬🇧_英国
-  - 🔥Join+Telegram:@Farah_VPN🟣-pqZO
-  - 🇨🇦_加拿大 (18)
-  - 🔥Join+Telegram:@Farah_VPN🟣-QnXW
+  - 🇬🇧_英国 (31)
+  - 🇺🇸_美国 (126)
+  - 🔥Join+Telegram:@Farah_VPN🟣-Gonu
   - 🇺🇦_乌克兰 (8)
-  - 🔥Join+Telegram:@Farah_VPN🟣-EtyC
-  - 🇨🇦_加拿大 (19)
-  - 🔥Join+Telegram:@Farah_VPN🟣-1WNc
-  - 🔥Join+Telegram:@Farah_VPN🟣-96xM
-  - 🇨🇦_加拿大 (3)
+  - 🇺🇦_乌克兰 (9)
+  - 🇬🇧_英国 (28)
+  - 🇬🇧_英国 (11)
+  - 🇬🇧_英国 (8)
+  - 🇨🇦_加拿大 (40)
+  - 🇩🇪_德国 (4)
+  - 🇬🇧_英国 (9)
+  - 🔥Join+Telegram:@Farah_VPN🟣-N3Ik
   - 🇨🇦_加拿大 (4)
-  - 🇳🇿NZ_96
-  - 🔥Join+Telegram:@Farah_VPN🟣-U6NL
-  - C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_185545a2
   - 🇨🇦_加拿大 (39)
+  - 🔥Join+Telegram:@Farah_VPN🟣-QnXW
+  - 🔥Join+Telegram:@Farah_VPN🟣-pqZO
+  - 🇨🇦_加拿大 (33)
+  - 🇬🇧_英国 (23)
+  - 🇨🇦_加拿大 (24)
+  - 🇨🇦_加拿大 (2)
+  - 🔥Join+Telegram:@Farah_VPN🟣-HQdW
   - 🇩🇪_德国 (10)
-  - 🔥Join+Telegram:@Farah_VPN🟣-dOIw
-  - 🔥Join+Telegram:@Farah_VPN🟣-M7Ai
-  - 🇳🇿NZ_101
-  - 加拿大 - 多伦多 - 37
-  - 🇺🇸_美国 (97)
+  - 🔥Join+Telegram:@Farah_VPN🟣-n0TB
+  - 🇨🇦_加拿大 (19)
+  - 🇩🇪_德国 (16)
+  - '🇩🇪 德国 | DEU #6'
+  - 🔥Join+Telegram:@Farah_VPN🟣-Jyjq
+  - 🇬🇧_英国 (13)
   - 🇩🇪_德国 (2)
-  - 🇳🇿NZ_102
-  - 🔥Join+Telegram:@Farah_VPN🟣-aUP2
-  - 🇺🇸_美国 (116)
-  - 🇳🇿NZ_97
-  - C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_1de7af04
-  - 🇳🇿NZ_94
-  - 🇩🇪_德国 (30)
-  - 🔥Join+Telegram:@Farah_VPN🟣-oJzM
-  - 🇩🇪_德国 (25)
+  - 🇨🇦_加拿大 (3)
+  - 🇨🇦_加拿大
+  - 🇩🇪_德国 (26)
+  - 🔥Join+Telegram:@Farah_VPN🟣-EtyC
+  - 🇵🇱_波兰 (3)
+  - 🔥Join+Telegram:@Farah_VPN🟣-M7Ai
   - '🇩🇪 德国 | DEU #8'
-  - 🇩🇪_德国 (31)
-  - 🔥Join+Telegram:@Farah_VPN🟣-Exbo
-  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - 🇬🇧_英国 (49)
+  - 🇨🇦_加拿大 (18)
+  - 🇺🇸_美国 (116)
+  - 🇺🇦_乌克兰 (11)
+  - 🔥Join+Telegram:@Farah_VPN🟣-Gt2j
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_5b554332
+  - 🇳🇿NZ_102
+  - 🇳🇿NZ_97
+  - 🇳🇿NZ_101
+  - 🇳🇿NZ_94
+  - 🔥Join+Telegram:@Farah_VPN🟣-oJzM
+  - 🇳🇿NZ_99
+  - 🇦🇪_阿拉伯联合酋长国 (7)
+  - D🔴🇮🇹hos[🤖💬🔮🧩]_dokng.com_a3115f96
+  - 🇦🇪_阿拉伯联合酋长国 (5)
   - 🇺🇸_美国 (69)
+  - 🔥Join+Telegram:@Farah_VPN🟣-U6NL
+  - '🇮🇹 意大利 | ITA #3'
+  - C🟠🇩🇪hos[🤖💬🔮🧩]_dokng.com_1de7af04
+  - 🔥Join+Telegram:@Farah_VPN🟣-96xM
   - 🇺🇸_美国 (119)
+  - 🔥Join+Telegram:@Farah_VPN🟣-Exbo
+  - C🟠🇮🇹hos[🤖💬🔮🧩]_dokng.com_185545a2
+  - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
+  - 🔥Join+Telegram:@Farah_VPN🟣-RrjQ
+  - 🔥Join+Telegram:@Farah_VPN🟣-dOIw
+  - 🇩🇪_德国 (31)
+  - 🇩🇪_德国 (25)
+  - 🇺🇸_美国 (97)
+  - 🇺🇸_美国 (99)
   - 🇩🇪_德国 (27)
-  - 🇬🇧_英国 (18)
-  - 🇪🇸_西班牙 (8)
-  - 🇳🇿NZ_98
-  - 🇪🇸_西班牙 (6)
-  - 🇪🇸_西班牙 (12)
-  - 🔥Join+Telegram:@Farah_VPN🟣-tdbS
-  - 🇺🇸_美国 (148)
-  - 🇪🇸_西班牙 (5)
-  - 🇪🇸_西班牙 (11)
-  - '🇺🇸 美国 | USA #8'
-  - 🇨🇭 瑞士 | CHE 4
-  - 🔥Join+Telegram:@Farah_VPN🟣-70fj
-  - A🟢🇳🇱res[🤖💬🔮🧩]_dokng.com_472c05bf
-  - 🇺🇸_美国 (157)
-  - C🟠🇪🇸hos[🤖💬🔮📺]_dokng.com_36095b36
+  - 🇦🇪_阿拉伯联合酋长国
+  - 🔥Join+Telegram:@Farah_VPN🟣-1WNc
+  - 🔥Join+Telegram:@Farah_VPN🟣-MXSX
+  - 🇳🇿NZ_96
   - 🇮🇹_意大利 (2)
-  - C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_fb1442e7
-  - 🇳🇱 荷兰 | NLD 3
-  - 🇺🇸_美国 (182)
+  - 🇳🇿NZ_95
+  - 🔥Join+Telegram:@Farah_VPN🟣-aUP2
+  - 🇺🇸_美国 (148)
+  - 🇳🇿NZ_100
+  - 🇳🇿NZ_103
+  - 🔥Join+Telegram:@Farah_VPN🟣-tdbS
+  - 🇪🇸_西班牙 (12)
+  - 🔥Join+Telegram:@Farah_VPN🟣-70fj
+  - 🇺🇸_美国 (123)
   - 🔥Join+Telegram:@Farah_VPN🟣-7vVO
-  - 🇬🇧_英国 (24)
-  - 🇨🇿 捷克 | CZE
-  - 🇦🇹 奥地利 | AUT
-  - 🇩🇪 德国 | DEU 4
-  - 🇪🇸 西班牙 | ESP
-  - 🇧🇪 比利时 | BEL 2
-  - 🇬🇧_英国 (52)
-  - 🇮🇹 意大利 | ITA 5
-  - 🇬🇧_英国 (2)
-  - 🔥Join+Telegram:@Farah_VPN🟣-j8B2
-  - 🇵🇱 波兰 | POL
-  - D🔴🇨🇦hos[🤖💬🔮🧩]_dokng.com_2433d9db
-  - C🟠🇨🇦hos[🤖💬🔮🧩]_dokng.com_5c4c1a9c
+  - '🇺🇸 美国 | USA #8'
+  - 🇬🇧_英国 (16)
+  - 🔥Join+Telegram:@Farah_VPN🟣-CpQO
+  - 🇳🇿NZ_98
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

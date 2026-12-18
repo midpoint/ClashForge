@@ -32,27 +32,33 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- alterId: 0
-  cipher: auto
-  delay: 198
-  name: D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
-  network: ws
-  port: 10086
-  server: 120.48.133.162
-  type: vmess
+- type: ss
+  name: 🇬🇧_英国 (31)
+  server: 82.153.62.136
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
   udp: true
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: D🔴🇨🇳hos_dokng.com_194ca714
-  network: ws
-  port: 10086
-  server: 120.48.133.162
-  type: vmess
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
-  ws-opts:
-    path: /
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇬🇧_英国 (33)
+  server: 82.153.62.9
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇨🇦_加拿大 (4)
+  server: 178.93.212.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - alterId: 0
   cipher: auto
   name: D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
@@ -61,6 +67,16 @@ proxies:
   server: 120.48.133.162
   type: vmess
   uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
+  ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: D🔴🇨🇳hos_dokng.com_194ca714
+  network: ws
+  port: 10086
+  server: 120.48.133.162
+  type: vmess
+  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
   ws-opts:
     path: /
 proxy-groups:
@@ -75,9 +91,11 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
-  - D🔴🇨🇳hos_dokng.com_194ca714
+  - 🇬🇧_英国 (31)
+  - 🇬🇧_英国 (33)
+  - 🇨🇦_加拿大 (4)
   - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
+  - D🔴🇨🇳hos_dokng.com_194ca714
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -85,17 +103,21 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
-  - D🔴🇨🇳hos_dokng.com_194ca714
+  - 🇬🇧_英国 (31)
+  - 🇬🇧_英国 (33)
+  - 🇨🇦_加拿大 (4)
   - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
+  - D🔴🇨🇳hos_dokng.com_194ca714
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
-  - D🔴🇨🇳hos_dokng.com_194ca714
+  - 🇬🇧_英国 (31)
+  - 🇬🇧_英国 (33)
+  - 🇨🇦_加拿大 (4)
   - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
+  - D🔴🇨🇳hos_dokng.com_194ca714
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

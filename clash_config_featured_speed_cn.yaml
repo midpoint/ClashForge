@@ -32,24 +32,31 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- type: ss
-  name: 🇬🇧_英国 (8)
-  server: 82.153.62.72
+- name: 🔥Join+Telegram:@Farah_VPN🟣-jHCE
+  type: ss
+  server: 82.153.62.136
   port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇩🇪_德国 (11)
-  server: 64.204.147.45
-  port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
   udp: true
-  tls: false
-  skip-cert-verify: false
+- name: 🇹🇼 台湾3|@ripaojiedian
+  server: er8u54dh.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 2902c46c8493
+  udp: true
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- alterId: 0
+  cipher: auto
+  name: D🔴🇨🇳hos_dokng.com_194ca714
+  network: ws
+  port: 10086
+  server: 120.48.133.162
+  type: vmess
+  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
+  ws-opts:
+    path: /
 - alterId: 0
   cipher: auto
   name: D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
@@ -62,14 +69,15 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: D🔴🇨🇳hos_dokng.com_194ca714
+  delay: 198
+  name: D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
   network: ws
   port: 10086
   server: 120.48.133.162
   type: vmess
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
-  ws-opts:
-    path: /
+  udp: true
+  uuid: c2739007-0b45-4799-8c8f-63265965d926
+  x-toolall-mihomo: true
 proxy-groups:
 - name: 节点选择
   type: select
@@ -82,10 +90,11 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇬🇧_英国 (8)
-  - 🇩🇪_德国 (11)
-  - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
+  - 🔥Join+Telegram:@Farah_VPN🟣-jHCE
+  - 🇹🇼 台湾3|@ripaojiedian
   - D🔴🇨🇳hos_dokng.com_194ca714
+  - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
+  - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -93,19 +102,21 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇬🇧_英国 (8)
-  - 🇩🇪_德国 (11)
-  - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
+  - 🔥Join+Telegram:@Farah_VPN🟣-jHCE
+  - 🇹🇼 台湾3|@ripaojiedian
   - D🔴🇨🇳hos_dokng.com_194ca714
+  - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
+  - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🇬🇧_英国 (8)
-  - 🇩🇪_德国 (11)
-  - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
+  - 🔥Join+Telegram:@Farah_VPN🟣-jHCE
+  - 🇹🇼 台湾3|@ripaojiedian
   - D🔴🇨🇳hos_dokng.com_194ca714
+  - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
+  - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

@@ -32,16 +32,30 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🇬🇧GB_47
+- name: 🇬🇧GB_81
   type: ss
-  server: 82.153.62.36
+  server: 82.153.62.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇷IR_111
+- name: 🇬🇧GB_83
   type: ss
-  server: 151.247.88.54
+  server: 82.153.62.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇰DK_14
+  type: ss
+  server: 158.173.134.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧GB_54
+  type: ss
+  server: 82.153.62.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -57,6 +71,16 @@ proxies:
   udp: true
   uuid: c2739007-0b45-4799-8c8f-63265965d926
   x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
+  network: ws
+  port: 10086
+  server: 120.48.133.162
+  type: vmess
+  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
+  ws-opts:
+    path: /
 proxy-groups:
 - name: 节点选择
   type: select
@@ -69,9 +93,12 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇬🇧GB_47
-  - 🇮🇷IR_111
+  - 🇬🇧GB_81
+  - 🇬🇧GB_83
+  - 🇩🇰DK_14
+  - 🇬🇧GB_54
   - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
+  - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -79,17 +106,23 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇬🇧GB_47
-  - 🇮🇷IR_111
+  - 🇬🇧GB_81
+  - 🇬🇧GB_83
+  - 🇩🇰DK_14
+  - 🇬🇧GB_54
   - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
+  - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🇬🇧GB_47
-  - 🇮🇷IR_111
+  - 🇬🇧GB_81
+  - 🇬🇧GB_83
+  - 🇩🇰DK_14
+  - 🇬🇧GB_54
   - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
+  - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

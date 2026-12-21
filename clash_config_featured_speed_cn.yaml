@@ -32,45 +32,85 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🇬🇧GB_81
-  type: ss
-  server: 82.153.62.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵JP_40|453KB/s|K001-260618 [59e988335dab]
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
   udp: true
-- name: 🇬🇧GB_83
-  type: ss
-  server: 82.153.62.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  username: tB4vN7qP
+- name: 🇹🇭TH_10|298KB/s|R002-260618 [9b8a3a01d8d7]
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.206
+  sub_tag: R002-260618
+  type: socks5
   udp: true
-- name: 🇩🇰DK_14
-  type: ss
-  server: 158.173.134.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  username: ks878449260d
+- name: 🇹🇭TH_5|294KB/s|K001-260618 [7e4691461965]
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.140
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
   udp: true
-- name: 🇬🇧GB_54
-  type: ss
-  server: 82.153.62.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  username: ks878449260d
+- name: 韩国|@ripaojiedian
+  network: tcp
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: 🇹🇭TH_8|278KB/s|R002-260618 [d682bb139ac8]
+  password: -D3s0GRfhYcd9Z4vaBy04ina
+  port: 62000
+  server: 87.83.236.228
+  sub_tag: R002-260618
+  type: socks5
   udp: true
-- alterId: 0
-  cipher: auto
-  delay: 198
-  name: D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
+  username: ks8783236c597
+- client-fingerprint: chrome
+  name: 🇺🇸US_1404|1.1MB/s|B004-260618 [42bbd9002ee9]
   network: ws
-  port: 10086
-  server: 120.48.133.162
-  type: vmess
+  packet-encoding: xudp
+  port: 443
+  server: 172.64.146.111
+  servername: mhox6xz96zge3qv5hisufj9b.pages.dev
+  sub_tag: B004-260618
+  tls: true
+  type: vless
   udp: true
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
-  x-toolall-mihomo: true
+  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: mhox6xz96zge3qv5hisufj9b.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/53.0.2785.143 Safari/537.36
+    max-early-data: 2560
+    path: /vl/SaXqikbSPA3ImtmZKAFin
+  xudp: true
+- name: 🇭🇰HK_82|109KB/s|R002-260618 [a1babb84b3e0]
+  port: 443
+  server: 202.85.53.25
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇹🇭TH_20|277KB/s|R002-260618 [38ded68431e7]
+  password: wj2sNvDu
+  port: 62000
+  server: 45.201.36.125
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
+  username: y2stTQnf
 - alterId: 0
   cipher: auto
   name: D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
@@ -93,11 +133,14 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇬🇧GB_81
-  - 🇬🇧GB_83
-  - 🇩🇰DK_14
-  - 🇬🇧GB_54
-  - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
+  - 🇯🇵JP_40|453KB/s|K001-260618 [59e988335dab]
+  - 🇹🇭TH_10|298KB/s|R002-260618 [9b8a3a01d8d7]
+  - 🇹🇭TH_5|294KB/s|K001-260618 [7e4691461965]
+  - 韩国|@ripaojiedian
+  - 🇹🇭TH_8|278KB/s|R002-260618 [d682bb139ac8]
+  - 🇺🇸US_1404|1.1MB/s|B004-260618 [42bbd9002ee9]
+  - 🇭🇰HK_82|109KB/s|R002-260618 [a1babb84b3e0]
+  - 🇹🇭TH_20|277KB/s|R002-260618 [38ded68431e7]
   - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
   url: http://www.gstatic.com/generate_204
   interval: 300
@@ -106,22 +149,28 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇬🇧GB_81
-  - 🇬🇧GB_83
-  - 🇩🇰DK_14
-  - 🇬🇧GB_54
-  - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
+  - 🇯🇵JP_40|453KB/s|K001-260618 [59e988335dab]
+  - 🇹🇭TH_10|298KB/s|R002-260618 [9b8a3a01d8d7]
+  - 🇹🇭TH_5|294KB/s|K001-260618 [7e4691461965]
+  - 韩国|@ripaojiedian
+  - 🇹🇭TH_8|278KB/s|R002-260618 [d682bb139ac8]
+  - 🇺🇸US_1404|1.1MB/s|B004-260618 [42bbd9002ee9]
+  - 🇭🇰HK_82|109KB/s|R002-260618 [a1babb84b3e0]
+  - 🇹🇭TH_20|277KB/s|R002-260618 [38ded68431e7]
   - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🇬🇧GB_81
-  - 🇬🇧GB_83
-  - 🇩🇰DK_14
-  - 🇬🇧GB_54
-  - D🔴🇨🇳hos[🐙]_dokng.com_9b5531ea
+  - 🇯🇵JP_40|453KB/s|K001-260618 [59e988335dab]
+  - 🇹🇭TH_10|298KB/s|R002-260618 [9b8a3a01d8d7]
+  - 🇹🇭TH_5|294KB/s|K001-260618 [7e4691461965]
+  - 韩国|@ripaojiedian
+  - 🇹🇭TH_8|278KB/s|R002-260618 [d682bb139ac8]
+  - 🇺🇸US_1404|1.1MB/s|B004-260618 [42bbd9002ee9]
+  - 🇭🇰HK_82|109KB/s|R002-260618 [a1babb84b3e0]
+  - 🇹🇭TH_20|277KB/s|R002-260618 [38ded68431e7]
   - D🔴🇨🇳hos[🐙]_dokng.com_b5eda4e2
 rules:
 - DOMAIN,app.adjust.com,DIRECT

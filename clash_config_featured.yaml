@@ -33,19 +33,35 @@ dns:
     - 0.0.0.0/32
 proxies:
 - cipher: aes-256-gcm
-  name: 🇺🇸US_187|1021KB/s|B007-260618 [0bfad75a3202]
+  name: 🇺🇸US_941|1.2MB/s|F003-260618 [ebdc348dc166]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.86.51.18
-  sub_tag: B007-260618
+  server: 172.111.38.161
+  sub_tag: F003-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_4|1.2MB/s|B006-260618 [dab5aaba0964]
-  password: itzvpn@321
-  port: 8388
-  server: 40.160.86.43
-  sub_tag: B006-260618
+  name: 🇺🇸US_938|1.0MB/s|F003-260618 [011f04a04f47]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.106.176.197
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_750|1004KB/s|A004-260618 [42e73a84a6ee]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.107.226.37
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_33|887KB/s|A004-260618 [521cf4839e9a]
+  password: kDWvXYZoTBcGkC4
+  port: 8881
+  server: 15.204.246.108
+  sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -58,6 +74,22 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
+  name: 🇺🇸US_187|1021KB/s|B007-260618 [0bfad75a3202]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.86.51.18
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_190|937KB/s|A004-260618 [0ccf6aebe480]
+  password: pKEW8JPByTVTLtM
+  port: 443
+  server: 15.204.247.244
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: 🇺🇸US_172|1.2MB/s|A004-260618 [1c80f77f832d]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -66,66 +98,11 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: US美国(mibei77.com 米贝节点分享) (31)
+  name: 🇺🇸US_568|961KB/s|A001-260618 [462d9837b9fa]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.86.135.112
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_938|1.0MB/s|F003-260618 [011f04a04f47]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 216.106.176.197
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_949|1.2MB/s|F003-260618 [c540a4b22dc4]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.154.136.167
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇺🇸US_297|1.2MB/s|M003-260806 [de485680bb03]
-  password: H12pAAJYL
-  port: 443
-  server: 108.181.133.138
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_360|759KB/s|M003-260806 [f6d8f9688b2e]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.72
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-jGzH
-  type: ss
-  server: 38.107.226.194
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-R23N
-  type: ss
-  server: 142.202.49.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_750|1004KB/s|A004-260618 [42e73a84a6ee]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.107.226.37
-  sub_tag: A004-260618
+  server: 172.111.38.69
+  sub_tag: A001-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -137,50 +114,49 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_145|1.2MB/s|B007-260618 [6c4f87f38525]
+  name: 🇺🇸US_899|991KB/s|F003-260618 [98667a47387c]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.107.226.140
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_944|1.2MB/s|F003-260618 [93a56161d38c]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.154.136.42
+  server: 67.220.95.38
   sub_tag: F003-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_723|1.2MB/s|A004-260618 [a4727bec6631]
+  name: 🇺🇸US_29|1.2MB/s|A004-260618 [bd1e79add0e4]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.107.226.46
+  server: 185.230.230.18
   sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_941|1.2MB/s|F003-260618 [ebdc348dc166]
+  name: 🇺🇸US_1293|1.2MB/s|A004-260618 [c6c52de1cfdb]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.111.38.161
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_746|1.2MB/s|A004-260618 [fbd42f8d4d7e]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 216.106.176.109
+  server: 66.163.122.94
   sub_tag: A004-260618
   type: ss
   udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸US_297|1.2MB/s|M003-260806 [de485680bb03]
+  password: H12pAAJYL
+  port: 443
+  server: 108.181.133.138
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-Atl0
+  type: ss
+  server: 172.111.38.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - cipher: aes-256-gcm
-  name: GB英国(mibei77.com 米贝节点分享) (15)
+  name: US美国(mibei77.com 米贝节点分享) (69)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.111.38.103
+  server: 67.220.95.43
   skip-cert-verify: false
   tls: false
   type: ss
@@ -194,92 +170,22 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_568|961KB/s|A001-260618 [462d9837b9fa]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.69
-  sub_tag: A001-260618
+  name: 🇺🇸US_179|1.2MB/s|B004-260618 [5ff338995af4]
+  password: itzvpn@321
+  port: 8388
+  server: 135.148.42.13
+  sub_tag: B004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_1106|125KB/s|B007-260618 [a05469d95d63]
+  name: 🇺🇸US_944|1.2MB/s|F003-260618 [93a56161d38c]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 142.202.49.80
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_29|1.2MB/s|A004-260618 [bd1e79add0e4]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.230.230.18
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-b1Ny
-  type: ss
-  server: 142.202.49.107
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1252|1.2MB/s|A004-260618 [37381b0e8080]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.49.109
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_940|1.2MB/s|F003-260618 [5e1f33cc4cd8]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.143
+  server: 23.154.136.42
   sub_tag: F003-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_896|1.1MB/s|F003-260618 [8ae4765abc9b]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.71
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-bPb4
-  type: ss
-  server: 172.111.38.94
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1005|1.2MB/s|A001-260618 [2eb653a6b3af]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.107.226.107
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_920|1.1MB/s|F003-260618 [487c342daf10]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.241
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_887|811KB/s|F003-260618 [fc3785a3ebd5]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 67.220.95.130
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-dUPc
+- name: 🔥Join+Telegram:@Farah_VPN🟣-Vm5H
   type: ss
   server: 66.163.122.95
   port: 19999
@@ -287,82 +193,10 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_908|1.1MB/s|F003-260618 [7c6b5b840590]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.114
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 🇺🇸US_46|879KB/s|A004-260618 [1feecb3b9b0d]
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 98.98.79.198
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_903|1021KB/s|F003-260618 [9eaba65e4691]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.154.136.45
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: US美国(mibei77.com 米贝节点分享) (69)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 67.220.95.43
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_950|838KB/s|F003-260618 [35b6d0afb2ad]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.107.226.124
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_900|517KB/s|F003-260618 [1e6802bd0fa0]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 67.220.85.45
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_411|1.1MB/s|A004-260618 [1f9abfc27052]
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 38.107.226.5
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_142|1.2MB/s|A004-260618 [920011e739f6]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 193.151.163.18
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_327|871KB/s|A004-260618 [c59b56d661d9]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.107.226.88
+  name: 🇺🇸US_235|1.1MB/s|A004-260618 [0267784556de]
+  password: pKEW8JPByTVTLtM
+  port: 4444
+  server: 15.204.247.244
   sub_tag: A004-260618
   type: ss
   udp: true
@@ -375,134 +209,52 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_179|1.2MB/s|B004-260618 [5ff338995af4]
-  password: itzvpn@321
-  port: 8388
-  server: 135.148.42.13
-  sub_tag: B004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1255|1.2MB/s|A004-260618 [86d460d46e1b]
+  name: 🇺🇸US_1252|1.2MB/s|A004-260618 [37381b0e8080]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 169.197.141.126
+  server: 142.202.49.109
   sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_840|892KB/s|F003-260618 [c3479738022b]
+  name: 🇺🇸US_908|1.1MB/s|F003-260618 [7c6b5b840590]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.107.226.17
+  server: 172.111.38.114
   sub_tag: F003-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: GB英国(mibei77.com 米贝节点分享) (18)
+  name: 🇺🇸US_949|1.2MB/s|F003-260618 [c540a4b22dc4]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 169.197.141.213
+  server: 23.154.136.167
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_4|1.2MB/s|B006-260618 [dab5aaba0964]
+  password: itzvpn@321
+  port: 8388
+  server: 40.160.86.43
+  sub_tag: B006-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB英国(mibei77.com 米贝节点分享) (15)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.103
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_698|879KB/s|A004-260618 [4df8a94bfeef]
+  name: 🇺🇸US_145|1.2MB/s|B007-260618 [6c4f87f38525]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.86.135.127
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_898|1.0MB/s|F003-260618 [70210e240dbc]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 216.152.149.158
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1083|1.2MB/s|A004-260618 [79bb12084852]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.48.23
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1095|1.1MB/s|A004-260618 [25e65a9b6acf]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.99.82.160
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1228|1.0MB/s|A004-260618 [6e0d23a282da]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.100.228
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_936|1.1MB/s|F003-260618 [b28b1fe06190]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 193.151.161.18
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- name: 🇬🇷GR_99
-  type: ss
-  server: 185.155.103.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US_325
-  type: vmess
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: false
-  sni: ''
-  ws-opts: {}
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1231|1.1MB/s|A004-260618 [3ed9ee999946]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.69.231
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1081|1.1MB/s|A004-260618 [923d89588d02]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.116.33.18
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_899|991KB/s|F003-260618 [98667a47387c]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 67.220.95.38
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇺🇸US_143|1.0MB/s|S004-260618 [a2b50afe2a9e]
-  password: TyWIy6paiFUX
-  port: 443
-  server: 38.99.82.34
-  sub_tag: S004-260618
+  server: 38.107.226.140
+  sub_tag: B007-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -514,27 +266,119 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_3|1.1MB/s|B004-260618 [ef19814cc39d]
+  name: 🇺🇸US_327|871KB/s|A004-260618 [c59b56d661d9]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.91.100.39
-  sub_tag: B004-260618
+  server: 38.107.226.88
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-GX4A
+  type: ss
+  server: 142.202.49.107
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_360|759KB/s|M003-260806 [f6d8f9688b2e]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.72
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-NvfT
+  type: ss
+  server: 38.107.226.111
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_920|1.1MB/s|F003-260618 [487c342daf10]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.241
+  sub_tag: F003-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: GB英国(mibei77.com 米贝节点分享) (16)
+  name: 🇺🇸US_746|1.2MB/s|A004-260618 [fbd42f8d4d7e]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.154.136.117
+  server: 216.106.176.109
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_942|396KB/s|F003-260618 [fc1fd4a29d8e]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.86.135.96
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1133|889KB/s|A004-260618 [6b9c768d4115]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.107.226.39
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_723|1.2MB/s|A004-260618 [a4727bec6631]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.107.226.46
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇺🇸US_46|879KB/s|A004-260618 [1feecb3b9b0d]
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 98.98.79.198
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_184|952KB/s|A004-260618 [188e2d47922d]
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 67.220.95.49
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: 🇬🇷GR_101
+  type: ss
+  server: 185.155.103.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: US美国(mibei77.com 米贝节点分享) (12)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.85.159
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_912|904KB/s|F003-260618 [1e4e47b9a2ef]
+  name: 🇺🇸US_921|157KB/s|F003-260618 [551ba34703b4]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 66.163.123.120
+  server: 38.91.101.116
   sub_tag: F003-260618
   type: ss
   udp: true
@@ -554,34 +398,183 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - cipher: aes-256-gcm
-  name: ❓Other_17|589KB/s|A004-260618 [8e5d51aef62d]
+  name: 🇺🇸US_903|1021KB/s|F003-260618 [9eaba65e4691]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.91.100.144
+  server: 23.154.136.45
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_919|1.2MB/s|F003-260618 [0ac9bb87d82f]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 193.151.163.9
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_347|474KB/s|M003-260806 [1b6991f9bd6c]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.74
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_950|838KB/s|F003-260618 [35b6d0afb2ad]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.107.226.124
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1255|1.2MB/s|A004-260618 [86d460d46e1b]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.126
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1081|1.1MB/s|A004-260618 [923d89588d02]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.116.33.18
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_644|847KB/s|A004-260618 [f307c9aa4c64]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.100.224
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-4nmf
+  type: ss
+  server: 169.197.141.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-LaoB
+  type: ss
+  server: 38.91.100.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: GB英国(mibei77.com 米贝节点分享) (16)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.154.136.117
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_698|879KB/s|A004-260618 [4df8a94bfeef]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.86.135.127
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_940|1.2MB/s|F003-260618 [5e1f33cc4cd8]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.143
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1228|1.0MB/s|A004-260618 [6e0d23a282da]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.100.228
   sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇺🇸US_364|938KB/s|B007-260618 [91b278c86ac7]
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  port: 28960
-  server: 138.197.89.234
-  sub_tag: B007-260618
+  name: 🇺🇸US_143|1.0MB/s|S004-260618 [a2b50afe2a9e]
+  password: TyWIy6paiFUX
+  port: 443
+  server: 38.99.82.34
+  sub_tag: S004-260618
   type: ss
   udp: true
+- name: 🇬🇷GR_102
+  type: ss
+  server: 185.155.103.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_1082|841KB/s|A004-260618 [b81797bb3d05]
+  name: 🇺🇸US_1085|1021KB/s|A004-260618 [1ca13f84da41]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.91.100.187
+  server: 38.91.100.67
   sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_727|377KB/s|A004-260618 [e0c41403eb9e]
+  name: 🇺🇸US_1005|1.2MB/s|A001-260618 [2eb653a6b3af]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.91.101.150
+  server: 38.107.226.107
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1004|1002KB/s|A001-260618 [8f614feb898b]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.81
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1229|1.1MB/s|A004-260618 [adb1fe45aca1]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.101.98
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_923|1.0MB/s|F003-260618 [bec973194cc6]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.100.21
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-LN53
+  type: ss
+  server: 167.17.69.247
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_900|517KB/s|F003-260618 [1e6802bd0fa0]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.85.45
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: ❓Other_17|589KB/s|A004-260618 [8e5d51aef62d]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.100.144
   sub_tag: A004-260618
   type: ss
   udp: true
@@ -600,57 +593,169 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-xuJJ
-  type: ss
-  server: 38.91.100.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_668|778KB/s|A004-260618 [fe081946b75e]
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 67.220.95.246
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: 美国 288
+  type: vmess
+  network: tcp
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  tls: false
+  alterId: 0
+  cipher: aes-128-gcm
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_411|1.1MB/s|A004-260618 [1f9abfc27052]
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 38.107.226.5
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸US_364|938KB/s|B007-260618 [91b278c86ac7]
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  port: 28960
+  server: 138.197.89.234
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_806|765KB/s|C001-260618 [c6525ae8a6fb]
+  network: tcp
+  port: 1270
+  server: 38.107.226.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  sub_tag: C001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇺🇸US_695|1.1MB/s|A004-260618 [681e4465e8a4]
+  name: 🇺🇸US_626|685KB/s|A004-260618 [d7aab42699d4]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 169.197.141.139
+  server: 38.86.135.243
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-DjJM
-  type: ss
-  server: 169.197.141.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US_1|6.5MB/s|K001-260618 [002f760ee26f]
+  password: ''
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇺🇸US_469|529KB/s|R002-260618 [03d2978930c1]
+  port: 9443
+  server: 149.102.227.91
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_942|396KB/s|F003-260618 [fc1fd4a29d8e]
+  name: 🇺🇸US_912|904KB/s|F003-260618 [1e4e47b9a2ef]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.86.135.96
+  server: 66.163.123.120
   sub_tag: F003-260618
   type: ss
   udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-Pspk
-  type: ss
-  server: 167.17.69.247
-  port: 19999
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
+  name: 🇺🇸US_616|1.1MB/s|A004-260618 [44a6c40511ce]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-n5Ra
+  port: 19999
+  server: 38.91.101.90
+  sub_tag: A004-260618
   type: ss
-  server: 38.107.226.111
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_936|1.1MB/s|F003-260618 [b28b1fe06190]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 193.151.161.18
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_837|1.0MB/s|F003-260618 [d4f49559daae]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.85.84
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1006|781KB/s|A001-260618 [f732ee3c9aa9]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.52
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1074|1.1MB/s|A004-260618 [6737daa87469]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.101.238
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1083|1.2MB/s|A004-260618 [79bb12084852]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.48.23
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_887|811KB/s|F003-260618 [fc3785a3ebd5]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.95.130
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-As5g
+  type: ss
+  server: 23.154.136.233
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - cipher: aes-256-gcm
-  name: US美国(mibei77.com 米贝节点分享) (12)
+  name: 🇺🇸US_898|1.0MB/s|F003-260618 [70210e240dbc]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 67.220.85.159
-  skip-cert-verify: false
-  tls: false
+  server: 216.152.149.158
+  sub_tag: F003-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -661,101 +766,28 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- alterId: '0'
+- name: 🔥Join+Telegram:@Farah_VPN🟣-Eu6F
+  type: ss
+  server: 169.197.141.62
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
   cipher: auto
-  name: 🇺🇸US_976|1000KB/s|M003-260806 [afe69aec9749]
+  name: 🇺🇸US_800|172KB/s|B007-260618 [392d198701b1]
   network: tcp
   packet-encoding: xudp
-  port: 11371
-  server: 172.111.38.196
+  port: 1270
+  server: 38.86.135.159
   servername: xmfhlpy.com
   skip-cert-verify: false
-  sub_tag: M003-260806
+  sub_tag: B007-260618
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1000|1.0MB/s|A001-260618 [1b4a6f774905]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.245.168.8
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_919|1.2MB/s|F003-260618 [0ac9bb87d82f]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 193.151.163.9
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1257|164KB/s|A004-260618 [ae7bc0ddc566]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.100.42
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇺🇸US_432|6.4MB/s|K001-260618 [b2de528b4ce5]
-  password: ''
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- cipher: aes-256-gcm
-  name: 🇨🇦CA_3|979KB/s|B004-260618 [dd9116329f25]
-  password: itzvpn@321
-  port: 8388
-  server: 192.99.151.230
-  sub_tag: B004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_906|873KB/s|F003-260618 [f76d1b4401c9]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 216.152.149.171
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-vXEo
-  type: ss
-  server: 23.154.136.233
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-hLii
-  type: ss
-  server: 66.163.123.48
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US_469|529KB/s|R002-260618 [03d2978930c1]
-  port: 9443
-  server: 149.102.227.91
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1256|1.1MB/s|A004-260618 [08f6a2849a66]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.100.149
-  sub_tag: A004-260618
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 🇺🇸US_1159|502KB/s|B007-260618 [8d272dc8df43]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -765,66 +797,11 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_991|1.1MB/s|A001-260618 [e4b7b94372b6]
+  name: 🇺🇸US_1082|841KB/s|A004-260618 [b81797bb3d05]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 169.197.141.53
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- name: 🇬🇷GR_98
-  type: ss
-  server: 185.155.103.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1084|742KB/s|A004-260618 [35611f8ad569]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.100.81
+  server: 38.91.100.187
   sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_921|157KB/s|F003-260618 [551ba34703b4]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.101.116
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_47|1.4MB/s|A004-260618 [61d3b73c3fb9]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.40.57.138
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_617|1016KB/s|A004-260618 [a339fc94298b]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 66.163.123.20
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1076|169KB/s|A004-260618 [2bcba06ec1cd]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.99.82.22
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1218|176KB/s|A001-260618 [b5c3d74e31fc]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 67.220.85.149
-  sub_tag: A001-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -836,6 +813,55 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
+  name: 🇺🇸US_905|1.2MB/s|F003-260618 [fa3536395f8b]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.99.82.154
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1218|176KB/s|A001-260618 [b5c3d74e31fc]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.85.149
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1254|729KB/s|A004-260618 [bab4e4521f9d]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.101.65
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: GB英国(mibei77.com 米贝节点分享) (18)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.213
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1231|1.1MB/s|A004-260618 [3ed9ee999946]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.69.231
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_142|1.2MB/s|A004-260618 [920011e739f6]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 193.151.163.18
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: 🇺🇸US_774|1.1MB/s|B004-260618 [f14816e442da]
   password: itzvpn@321
   port: 8388
@@ -843,19 +869,12 @@ proxies:
   sub_tag: B004-260618
   type: ss
   udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-XQiO
-  type: ss
-  server: 169.197.141.62
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_1133|889KB/s|A004-260618 [6b9c768d4115]
+  name: 🇺🇸US_906|873KB/s|F003-260618 [f76d1b4401c9]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.107.226.39
-  sub_tag: A004-260618
+  server: 216.152.149.171
+  sub_tag: F003-260618
   type: ss
   udp: true
 proxy-groups:
@@ -870,106 +889,106 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇺🇸US_187|1021KB/s|B007-260618 [0bfad75a3202]
-  - 🇺🇸US_4|1.2MB/s|B006-260618 [dab5aaba0964]
-  - GB英国(mibei77.com 米贝节点分享) (20)
-  - 🇺🇸US_172|1.2MB/s|A004-260618 [1c80f77f832d]
-  - US美国(mibei77.com 米贝节点分享) (31)
-  - 🇺🇸US_938|1.0MB/s|F003-260618 [011f04a04f47]
-  - 🇺🇸US_949|1.2MB/s|F003-260618 [c540a4b22dc4]
-  - 🇺🇸US_297|1.2MB/s|M003-260806 [de485680bb03]
-  - 🇺🇸US_360|759KB/s|M003-260806 [f6d8f9688b2e]
-  - 🔥Join+Telegram:@Farah_VPN🟣-jGzH
-  - 🔥Join+Telegram:@Farah_VPN🟣-R23N
-  - 🇺🇸US_750|1004KB/s|A004-260618 [42e73a84a6ee]
-  - 🇺🇸US_913|798KB/s|F003-260618 [69cd6dfdf759]
-  - 🇺🇸US_145|1.2MB/s|B007-260618 [6c4f87f38525]
-  - 🇺🇸US_944|1.2MB/s|F003-260618 [93a56161d38c]
-  - 🇺🇸US_723|1.2MB/s|A004-260618 [a4727bec6631]
   - 🇺🇸US_941|1.2MB/s|F003-260618 [ebdc348dc166]
-  - 🇺🇸US_746|1.2MB/s|A004-260618 [fbd42f8d4d7e]
-  - GB英国(mibei77.com 米贝节点分享) (15)
-  - 🇺🇸US_930|1.2MB/s|F003-260618 [41606369e3e9]
+  - 🇺🇸US_938|1.0MB/s|F003-260618 [011f04a04f47]
+  - 🇺🇸US_750|1004KB/s|A004-260618 [42e73a84a6ee]
+  - 🇺🇸US_33|887KB/s|A004-260618 [521cf4839e9a]
+  - GB英国(mibei77.com 米贝节点分享) (20)
+  - 🇺🇸US_187|1021KB/s|B007-260618 [0bfad75a3202]
+  - 🇺🇸US_190|937KB/s|A004-260618 [0ccf6aebe480]
+  - 🇺🇸US_172|1.2MB/s|A004-260618 [1c80f77f832d]
   - 🇺🇸US_568|961KB/s|A001-260618 [462d9837b9fa]
-  - 🇺🇸US_1106|125KB/s|B007-260618 [a05469d95d63]
-  - 🇺🇸US_29|1.2MB/s|A004-260618 [bd1e79add0e4]
-  - 🔥Join+Telegram:@Farah_VPN🟣-b1Ny
-  - 🇺🇸US_1252|1.2MB/s|A004-260618 [37381b0e8080]
-  - 🇺🇸US_940|1.2MB/s|F003-260618 [5e1f33cc4cd8]
-  - 🇺🇸US_896|1.1MB/s|F003-260618 [8ae4765abc9b]
-  - 🔥Join+Telegram:@Farah_VPN🟣-bPb4
-  - 🇺🇸US_1005|1.2MB/s|A001-260618 [2eb653a6b3af]
-  - 🇺🇸US_920|1.1MB/s|F003-260618 [487c342daf10]
-  - 🇺🇸US_887|811KB/s|F003-260618 [fc3785a3ebd5]
-  - 🔥Join+Telegram:@Farah_VPN🟣-dUPc
-  - 🇺🇸US_908|1.1MB/s|F003-260618 [7c6b5b840590]
-  - 🇺🇸US_46|879KB/s|A004-260618 [1feecb3b9b0d]
-  - 🇺🇸US_903|1021KB/s|F003-260618 [9eaba65e4691]
-  - US美国(mibei77.com 米贝节点分享) (69)
-  - 🇺🇸US_950|838KB/s|F003-260618 [35b6d0afb2ad]
-  - 🇺🇸US_900|517KB/s|F003-260618 [1e6802bd0fa0]
-  - 🇺🇸US_411|1.1MB/s|A004-260618 [1f9abfc27052]
-  - 🇺🇸US_142|1.2MB/s|A004-260618 [920011e739f6]
-  - 🇺🇸US_327|871KB/s|A004-260618 [c59b56d661d9]
-  - 🇺🇸US_1259|857KB/s|A004-260618 [213e9c816727]
-  - 🇺🇸US_179|1.2MB/s|B004-260618 [5ff338995af4]
-  - 🇺🇸US_1255|1.2MB/s|A004-260618 [86d460d46e1b]
-  - 🇺🇸US_840|892KB/s|F003-260618 [c3479738022b]
-  - GB英国(mibei77.com 米贝节点分享) (18)
-  - 🇺🇸US_698|879KB/s|A004-260618 [4df8a94bfeef]
-  - 🇺🇸US_898|1.0MB/s|F003-260618 [70210e240dbc]
-  - 🇺🇸US_1083|1.2MB/s|A004-260618 [79bb12084852]
-  - 🇺🇸US_1095|1.1MB/s|A004-260618 [25e65a9b6acf]
-  - 🇺🇸US_1228|1.0MB/s|A004-260618 [6e0d23a282da]
-  - 🇺🇸US_936|1.1MB/s|F003-260618 [b28b1fe06190]
-  - 🇬🇷GR_99
-  - 🇺🇸US_325
-  - 🇺🇸US_1231|1.1MB/s|A004-260618 [3ed9ee999946]
-  - 🇺🇸US_1081|1.1MB/s|A004-260618 [923d89588d02]
+  - 🇺🇸US_913|798KB/s|F003-260618 [69cd6dfdf759]
   - 🇺🇸US_899|991KB/s|F003-260618 [98667a47387c]
-  - 🇺🇸US_143|1.0MB/s|S004-260618 [a2b50afe2a9e]
+  - 🇺🇸US_29|1.2MB/s|A004-260618 [bd1e79add0e4]
+  - 🇺🇸US_1293|1.2MB/s|A004-260618 [c6c52de1cfdb]
+  - 🇺🇸US_297|1.2MB/s|M003-260806 [de485680bb03]
+  - 🔥Join+Telegram:@Farah_VPN🟣-Atl0
+  - US美国(mibei77.com 米贝节点分享) (69)
+  - 🇺🇸US_930|1.2MB/s|F003-260618 [41606369e3e9]
+  - 🇺🇸US_179|1.2MB/s|B004-260618 [5ff338995af4]
+  - 🇺🇸US_944|1.2MB/s|F003-260618 [93a56161d38c]
+  - 🔥Join+Telegram:@Farah_VPN🟣-Vm5H
+  - 🇺🇸US_235|1.1MB/s|A004-260618 [0267784556de]
+  - 🇺🇸US_1259|857KB/s|A004-260618 [213e9c816727]
+  - 🇺🇸US_1252|1.2MB/s|A004-260618 [37381b0e8080]
+  - 🇺🇸US_908|1.1MB/s|F003-260618 [7c6b5b840590]
+  - 🇺🇸US_949|1.2MB/s|F003-260618 [c540a4b22dc4]
+  - 🇺🇸US_4|1.2MB/s|B006-260618 [dab5aaba0964]
+  - GB英国(mibei77.com 米贝节点分享) (15)
+  - 🇺🇸US_145|1.2MB/s|B007-260618 [6c4f87f38525]
   - 🇺🇸US_828|1.2MB/s|F003-260618 [a8a9490fbad5]
-  - 🇺🇸US_3|1.1MB/s|B004-260618 [ef19814cc39d]
-  - GB英国(mibei77.com 米贝节点分享) (16)
-  - 🇺🇸US_912|904KB/s|F003-260618 [1e4e47b9a2ef]
-  - 🇺🇸US_435|1.1MB/s|A004-260618 [603172a69165]
-  - ❓Other_17|589KB/s|A004-260618 [8e5d51aef62d]
-  - 🇺🇸US_364|938KB/s|B007-260618 [91b278c86ac7]
-  - 🇺🇸US_1082|841KB/s|A004-260618 [b81797bb3d05]
-  - 🇺🇸US_727|377KB/s|A004-260618 [e0c41403eb9e]
-  - 🇺🇸US_801|1.1MB/s|B007-260618 [f455d7b695ce]
-  - 🔥Join+Telegram:@Farah_VPN🟣-xuJJ
-  - 🇺🇸US_695|1.1MB/s|A004-260618 [681e4465e8a4]
-  - 🔥Join+Telegram:@Farah_VPN🟣-DjJM
+  - 🇺🇸US_327|871KB/s|A004-260618 [c59b56d661d9]
+  - 🔥Join+Telegram:@Farah_VPN🟣-GX4A
+  - 🇺🇸US_360|759KB/s|M003-260806 [f6d8f9688b2e]
+  - 🔥Join+Telegram:@Farah_VPN🟣-NvfT
+  - 🇺🇸US_920|1.1MB/s|F003-260618 [487c342daf10]
+  - 🇺🇸US_746|1.2MB/s|A004-260618 [fbd42f8d4d7e]
   - 🇺🇸US_942|396KB/s|F003-260618 [fc1fd4a29d8e]
-  - 🔥Join+Telegram:@Farah_VPN🟣-Pspk
-  - 🔥Join+Telegram:@Farah_VPN🟣-n5Ra
-  - US美国(mibei77.com 米贝节点分享) (12)
-  - 🇺🇸US_739|1.1MB/s|A004-260618 [7fff7190edc9]
-  - 🇺🇸US_976|1000KB/s|M003-260806 [afe69aec9749]
-  - 🇺🇸US_1000|1.0MB/s|A001-260618 [1b4a6f774905]
-  - 🇺🇸US_919|1.2MB/s|F003-260618 [0ac9bb87d82f]
-  - 🇺🇸US_1257|164KB/s|A004-260618 [ae7bc0ddc566]
-  - 🇺🇸US_432|6.4MB/s|K001-260618 [b2de528b4ce5]
-  - 🇨🇦CA_3|979KB/s|B004-260618 [dd9116329f25]
-  - 🇺🇸US_906|873KB/s|F003-260618 [f76d1b4401c9]
-  - 🔥Join+Telegram:@Farah_VPN🟣-vXEo
-  - 🔥Join+Telegram:@Farah_VPN🟣-hLii
-  - 🇺🇸US_469|529KB/s|R002-260618 [03d2978930c1]
-  - 🇺🇸US_1256|1.1MB/s|A004-260618 [08f6a2849a66]
-  - 🇺🇸US_1159|502KB/s|B007-260618 [8d272dc8df43]
-  - 🇺🇸US_991|1.1MB/s|A001-260618 [e4b7b94372b6]
-  - 🇬🇷GR_98
-  - 🇺🇸US_1084|742KB/s|A004-260618 [35611f8ad569]
-  - 🇺🇸US_921|157KB/s|F003-260618 [551ba34703b4]
-  - 🇺🇸US_47|1.4MB/s|A004-260618 [61d3b73c3fb9]
-  - 🇺🇸US_617|1016KB/s|A004-260618 [a339fc94298b]
-  - 🇺🇸US_1076|169KB/s|A004-260618 [2bcba06ec1cd]
-  - 🇺🇸US_1218|176KB/s|A001-260618 [b5c3d74e31fc]
-  - 🇺🇸US_570|1.2MB/s|A001-260618 [d50cd4e56410]
-  - 🇺🇸US_774|1.1MB/s|B004-260618 [f14816e442da]
-  - 🔥Join+Telegram:@Farah_VPN🟣-XQiO
   - 🇺🇸US_1133|889KB/s|A004-260618 [6b9c768d4115]
+  - 🇺🇸US_723|1.2MB/s|A004-260618 [a4727bec6631]
+  - 🇺🇸US_46|879KB/s|A004-260618 [1feecb3b9b0d]
+  - 🇺🇸US_184|952KB/s|A004-260618 [188e2d47922d]
+  - 🇬🇷GR_101
+  - US美国(mibei77.com 米贝节点分享) (12)
+  - 🇺🇸US_921|157KB/s|F003-260618 [551ba34703b4]
+  - 🇺🇸US_435|1.1MB/s|A004-260618 [603172a69165]
+  - 🇺🇸US_903|1021KB/s|F003-260618 [9eaba65e4691]
+  - 🇺🇸US_919|1.2MB/s|F003-260618 [0ac9bb87d82f]
+  - 🇺🇸US_347|474KB/s|M003-260806 [1b6991f9bd6c]
+  - 🇺🇸US_950|838KB/s|F003-260618 [35b6d0afb2ad]
+  - 🇺🇸US_1255|1.2MB/s|A004-260618 [86d460d46e1b]
+  - 🇺🇸US_1081|1.1MB/s|A004-260618 [923d89588d02]
+  - 🇺🇸US_644|847KB/s|A004-260618 [f307c9aa4c64]
+  - 🔥Join+Telegram:@Farah_VPN🟣-4nmf
+  - 🔥Join+Telegram:@Farah_VPN🟣-LaoB
+  - GB英国(mibei77.com 米贝节点分享) (16)
+  - 🇺🇸US_698|879KB/s|A004-260618 [4df8a94bfeef]
+  - 🇺🇸US_940|1.2MB/s|F003-260618 [5e1f33cc4cd8]
+  - 🇺🇸US_1228|1.0MB/s|A004-260618 [6e0d23a282da]
+  - 🇺🇸US_143|1.0MB/s|S004-260618 [a2b50afe2a9e]
+  - 🇬🇷GR_102
+  - 🇺🇸US_1085|1021KB/s|A004-260618 [1ca13f84da41]
+  - 🇺🇸US_1005|1.2MB/s|A001-260618 [2eb653a6b3af]
+  - 🇺🇸US_1004|1002KB/s|A001-260618 [8f614feb898b]
+  - 🇺🇸US_1229|1.1MB/s|A004-260618 [adb1fe45aca1]
+  - 🇺🇸US_923|1.0MB/s|F003-260618 [bec973194cc6]
+  - 🔥Join+Telegram:@Farah_VPN🟣-LN53
+  - 🇺🇸US_900|517KB/s|F003-260618 [1e6802bd0fa0]
+  - ❓Other_17|589KB/s|A004-260618 [8e5d51aef62d]
+  - 🇺🇸US_801|1.1MB/s|B007-260618 [f455d7b695ce]
+  - 🇺🇸US_668|778KB/s|A004-260618 [fe081946b75e]
+  - 美国 288
+  - 🇺🇸US_411|1.1MB/s|A004-260618 [1f9abfc27052]
+  - 🇺🇸US_364|938KB/s|B007-260618 [91b278c86ac7]
+  - 🇺🇸US_806|765KB/s|C001-260618 [c6525ae8a6fb]
+  - 🇺🇸US_626|685KB/s|A004-260618 [d7aab42699d4]
+  - 🇺🇸US_1|6.5MB/s|K001-260618 [002f760ee26f]
+  - 🇺🇸US_469|529KB/s|R002-260618 [03d2978930c1]
+  - 🇺🇸US_912|904KB/s|F003-260618 [1e4e47b9a2ef]
+  - 🇺🇸US_616|1.1MB/s|A004-260618 [44a6c40511ce]
+  - 🇺🇸US_936|1.1MB/s|F003-260618 [b28b1fe06190]
+  - 🇺🇸US_837|1.0MB/s|F003-260618 [d4f49559daae]
+  - 🇺🇸US_1006|781KB/s|A001-260618 [f732ee3c9aa9]
+  - 🇺🇸US_1074|1.1MB/s|A004-260618 [6737daa87469]
+  - 🇺🇸US_1083|1.2MB/s|A004-260618 [79bb12084852]
+  - 🇺🇸US_887|811KB/s|F003-260618 [fc3785a3ebd5]
+  - 🔥Join+Telegram:@Farah_VPN🟣-As5g
+  - 🇺🇸US_898|1.0MB/s|F003-260618 [70210e240dbc]
+  - 🇺🇸US_739|1.1MB/s|A004-260618 [7fff7190edc9]
+  - 🔥Join+Telegram:@Farah_VPN🟣-Eu6F
+  - 🇺🇸US_800|172KB/s|B007-260618 [392d198701b1]
+  - 🇺🇸US_1159|502KB/s|B007-260618 [8d272dc8df43]
+  - 🇺🇸US_1082|841KB/s|A004-260618 [b81797bb3d05]
+  - 🇺🇸US_570|1.2MB/s|A001-260618 [d50cd4e56410]
+  - 🇺🇸US_905|1.2MB/s|F003-260618 [fa3536395f8b]
+  - 🇺🇸US_1218|176KB/s|A001-260618 [b5c3d74e31fc]
+  - 🇺🇸US_1254|729KB/s|A004-260618 [bab4e4521f9d]
+  - GB英国(mibei77.com 米贝节点分享) (18)
+  - 🇺🇸US_1231|1.1MB/s|A004-260618 [3ed9ee999946]
+  - 🇺🇸US_142|1.2MB/s|A004-260618 [920011e739f6]
+  - 🇺🇸US_774|1.1MB/s|B004-260618 [f14816e442da]
+  - 🇺🇸US_906|873KB/s|F003-260618 [f76d1b4401c9]
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -977,211 +996,211 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇺🇸US_187|1021KB/s|B007-260618 [0bfad75a3202]
-  - 🇺🇸US_4|1.2MB/s|B006-260618 [dab5aaba0964]
-  - GB英国(mibei77.com 米贝节点分享) (20)
-  - 🇺🇸US_172|1.2MB/s|A004-260618 [1c80f77f832d]
-  - US美国(mibei77.com 米贝节点分享) (31)
-  - 🇺🇸US_938|1.0MB/s|F003-260618 [011f04a04f47]
-  - 🇺🇸US_949|1.2MB/s|F003-260618 [c540a4b22dc4]
-  - 🇺🇸US_297|1.2MB/s|M003-260806 [de485680bb03]
-  - 🇺🇸US_360|759KB/s|M003-260806 [f6d8f9688b2e]
-  - 🔥Join+Telegram:@Farah_VPN🟣-jGzH
-  - 🔥Join+Telegram:@Farah_VPN🟣-R23N
-  - 🇺🇸US_750|1004KB/s|A004-260618 [42e73a84a6ee]
-  - 🇺🇸US_913|798KB/s|F003-260618 [69cd6dfdf759]
-  - 🇺🇸US_145|1.2MB/s|B007-260618 [6c4f87f38525]
-  - 🇺🇸US_944|1.2MB/s|F003-260618 [93a56161d38c]
-  - 🇺🇸US_723|1.2MB/s|A004-260618 [a4727bec6631]
   - 🇺🇸US_941|1.2MB/s|F003-260618 [ebdc348dc166]
-  - 🇺🇸US_746|1.2MB/s|A004-260618 [fbd42f8d4d7e]
-  - GB英国(mibei77.com 米贝节点分享) (15)
-  - 🇺🇸US_930|1.2MB/s|F003-260618 [41606369e3e9]
+  - 🇺🇸US_938|1.0MB/s|F003-260618 [011f04a04f47]
+  - 🇺🇸US_750|1004KB/s|A004-260618 [42e73a84a6ee]
+  - 🇺🇸US_33|887KB/s|A004-260618 [521cf4839e9a]
+  - GB英国(mibei77.com 米贝节点分享) (20)
+  - 🇺🇸US_187|1021KB/s|B007-260618 [0bfad75a3202]
+  - 🇺🇸US_190|937KB/s|A004-260618 [0ccf6aebe480]
+  - 🇺🇸US_172|1.2MB/s|A004-260618 [1c80f77f832d]
   - 🇺🇸US_568|961KB/s|A001-260618 [462d9837b9fa]
-  - 🇺🇸US_1106|125KB/s|B007-260618 [a05469d95d63]
-  - 🇺🇸US_29|1.2MB/s|A004-260618 [bd1e79add0e4]
-  - 🔥Join+Telegram:@Farah_VPN🟣-b1Ny
-  - 🇺🇸US_1252|1.2MB/s|A004-260618 [37381b0e8080]
-  - 🇺🇸US_940|1.2MB/s|F003-260618 [5e1f33cc4cd8]
-  - 🇺🇸US_896|1.1MB/s|F003-260618 [8ae4765abc9b]
-  - 🔥Join+Telegram:@Farah_VPN🟣-bPb4
-  - 🇺🇸US_1005|1.2MB/s|A001-260618 [2eb653a6b3af]
-  - 🇺🇸US_920|1.1MB/s|F003-260618 [487c342daf10]
-  - 🇺🇸US_887|811KB/s|F003-260618 [fc3785a3ebd5]
-  - 🔥Join+Telegram:@Farah_VPN🟣-dUPc
-  - 🇺🇸US_908|1.1MB/s|F003-260618 [7c6b5b840590]
-  - 🇺🇸US_46|879KB/s|A004-260618 [1feecb3b9b0d]
-  - 🇺🇸US_903|1021KB/s|F003-260618 [9eaba65e4691]
-  - US美国(mibei77.com 米贝节点分享) (69)
-  - 🇺🇸US_950|838KB/s|F003-260618 [35b6d0afb2ad]
-  - 🇺🇸US_900|517KB/s|F003-260618 [1e6802bd0fa0]
-  - 🇺🇸US_411|1.1MB/s|A004-260618 [1f9abfc27052]
-  - 🇺🇸US_142|1.2MB/s|A004-260618 [920011e739f6]
-  - 🇺🇸US_327|871KB/s|A004-260618 [c59b56d661d9]
-  - 🇺🇸US_1259|857KB/s|A004-260618 [213e9c816727]
-  - 🇺🇸US_179|1.2MB/s|B004-260618 [5ff338995af4]
-  - 🇺🇸US_1255|1.2MB/s|A004-260618 [86d460d46e1b]
-  - 🇺🇸US_840|892KB/s|F003-260618 [c3479738022b]
-  - GB英国(mibei77.com 米贝节点分享) (18)
-  - 🇺🇸US_698|879KB/s|A004-260618 [4df8a94bfeef]
-  - 🇺🇸US_898|1.0MB/s|F003-260618 [70210e240dbc]
-  - 🇺🇸US_1083|1.2MB/s|A004-260618 [79bb12084852]
-  - 🇺🇸US_1095|1.1MB/s|A004-260618 [25e65a9b6acf]
-  - 🇺🇸US_1228|1.0MB/s|A004-260618 [6e0d23a282da]
-  - 🇺🇸US_936|1.1MB/s|F003-260618 [b28b1fe06190]
-  - 🇬🇷GR_99
-  - 🇺🇸US_325
-  - 🇺🇸US_1231|1.1MB/s|A004-260618 [3ed9ee999946]
-  - 🇺🇸US_1081|1.1MB/s|A004-260618 [923d89588d02]
+  - 🇺🇸US_913|798KB/s|F003-260618 [69cd6dfdf759]
   - 🇺🇸US_899|991KB/s|F003-260618 [98667a47387c]
-  - 🇺🇸US_143|1.0MB/s|S004-260618 [a2b50afe2a9e]
+  - 🇺🇸US_29|1.2MB/s|A004-260618 [bd1e79add0e4]
+  - 🇺🇸US_1293|1.2MB/s|A004-260618 [c6c52de1cfdb]
+  - 🇺🇸US_297|1.2MB/s|M003-260806 [de485680bb03]
+  - 🔥Join+Telegram:@Farah_VPN🟣-Atl0
+  - US美国(mibei77.com 米贝节点分享) (69)
+  - 🇺🇸US_930|1.2MB/s|F003-260618 [41606369e3e9]
+  - 🇺🇸US_179|1.2MB/s|B004-260618 [5ff338995af4]
+  - 🇺🇸US_944|1.2MB/s|F003-260618 [93a56161d38c]
+  - 🔥Join+Telegram:@Farah_VPN🟣-Vm5H
+  - 🇺🇸US_235|1.1MB/s|A004-260618 [0267784556de]
+  - 🇺🇸US_1259|857KB/s|A004-260618 [213e9c816727]
+  - 🇺🇸US_1252|1.2MB/s|A004-260618 [37381b0e8080]
+  - 🇺🇸US_908|1.1MB/s|F003-260618 [7c6b5b840590]
+  - 🇺🇸US_949|1.2MB/s|F003-260618 [c540a4b22dc4]
+  - 🇺🇸US_4|1.2MB/s|B006-260618 [dab5aaba0964]
+  - GB英国(mibei77.com 米贝节点分享) (15)
+  - 🇺🇸US_145|1.2MB/s|B007-260618 [6c4f87f38525]
   - 🇺🇸US_828|1.2MB/s|F003-260618 [a8a9490fbad5]
-  - 🇺🇸US_3|1.1MB/s|B004-260618 [ef19814cc39d]
-  - GB英国(mibei77.com 米贝节点分享) (16)
-  - 🇺🇸US_912|904KB/s|F003-260618 [1e4e47b9a2ef]
-  - 🇺🇸US_435|1.1MB/s|A004-260618 [603172a69165]
-  - ❓Other_17|589KB/s|A004-260618 [8e5d51aef62d]
-  - 🇺🇸US_364|938KB/s|B007-260618 [91b278c86ac7]
-  - 🇺🇸US_1082|841KB/s|A004-260618 [b81797bb3d05]
-  - 🇺🇸US_727|377KB/s|A004-260618 [e0c41403eb9e]
-  - 🇺🇸US_801|1.1MB/s|B007-260618 [f455d7b695ce]
-  - 🔥Join+Telegram:@Farah_VPN🟣-xuJJ
-  - 🇺🇸US_695|1.1MB/s|A004-260618 [681e4465e8a4]
-  - 🔥Join+Telegram:@Farah_VPN🟣-DjJM
+  - 🇺🇸US_327|871KB/s|A004-260618 [c59b56d661d9]
+  - 🔥Join+Telegram:@Farah_VPN🟣-GX4A
+  - 🇺🇸US_360|759KB/s|M003-260806 [f6d8f9688b2e]
+  - 🔥Join+Telegram:@Farah_VPN🟣-NvfT
+  - 🇺🇸US_920|1.1MB/s|F003-260618 [487c342daf10]
+  - 🇺🇸US_746|1.2MB/s|A004-260618 [fbd42f8d4d7e]
   - 🇺🇸US_942|396KB/s|F003-260618 [fc1fd4a29d8e]
-  - 🔥Join+Telegram:@Farah_VPN🟣-Pspk
-  - 🔥Join+Telegram:@Farah_VPN🟣-n5Ra
-  - US美国(mibei77.com 米贝节点分享) (12)
-  - 🇺🇸US_739|1.1MB/s|A004-260618 [7fff7190edc9]
-  - 🇺🇸US_976|1000KB/s|M003-260806 [afe69aec9749]
-  - 🇺🇸US_1000|1.0MB/s|A001-260618 [1b4a6f774905]
-  - 🇺🇸US_919|1.2MB/s|F003-260618 [0ac9bb87d82f]
-  - 🇺🇸US_1257|164KB/s|A004-260618 [ae7bc0ddc566]
-  - 🇺🇸US_432|6.4MB/s|K001-260618 [b2de528b4ce5]
-  - 🇨🇦CA_3|979KB/s|B004-260618 [dd9116329f25]
-  - 🇺🇸US_906|873KB/s|F003-260618 [f76d1b4401c9]
-  - 🔥Join+Telegram:@Farah_VPN🟣-vXEo
-  - 🔥Join+Telegram:@Farah_VPN🟣-hLii
-  - 🇺🇸US_469|529KB/s|R002-260618 [03d2978930c1]
-  - 🇺🇸US_1256|1.1MB/s|A004-260618 [08f6a2849a66]
-  - 🇺🇸US_1159|502KB/s|B007-260618 [8d272dc8df43]
-  - 🇺🇸US_991|1.1MB/s|A001-260618 [e4b7b94372b6]
-  - 🇬🇷GR_98
-  - 🇺🇸US_1084|742KB/s|A004-260618 [35611f8ad569]
-  - 🇺🇸US_921|157KB/s|F003-260618 [551ba34703b4]
-  - 🇺🇸US_47|1.4MB/s|A004-260618 [61d3b73c3fb9]
-  - 🇺🇸US_617|1016KB/s|A004-260618 [a339fc94298b]
-  - 🇺🇸US_1076|169KB/s|A004-260618 [2bcba06ec1cd]
-  - 🇺🇸US_1218|176KB/s|A001-260618 [b5c3d74e31fc]
-  - 🇺🇸US_570|1.2MB/s|A001-260618 [d50cd4e56410]
-  - 🇺🇸US_774|1.1MB/s|B004-260618 [f14816e442da]
-  - 🔥Join+Telegram:@Farah_VPN🟣-XQiO
   - 🇺🇸US_1133|889KB/s|A004-260618 [6b9c768d4115]
+  - 🇺🇸US_723|1.2MB/s|A004-260618 [a4727bec6631]
+  - 🇺🇸US_46|879KB/s|A004-260618 [1feecb3b9b0d]
+  - 🇺🇸US_184|952KB/s|A004-260618 [188e2d47922d]
+  - 🇬🇷GR_101
+  - US美国(mibei77.com 米贝节点分享) (12)
+  - 🇺🇸US_921|157KB/s|F003-260618 [551ba34703b4]
+  - 🇺🇸US_435|1.1MB/s|A004-260618 [603172a69165]
+  - 🇺🇸US_903|1021KB/s|F003-260618 [9eaba65e4691]
+  - 🇺🇸US_919|1.2MB/s|F003-260618 [0ac9bb87d82f]
+  - 🇺🇸US_347|474KB/s|M003-260806 [1b6991f9bd6c]
+  - 🇺🇸US_950|838KB/s|F003-260618 [35b6d0afb2ad]
+  - 🇺🇸US_1255|1.2MB/s|A004-260618 [86d460d46e1b]
+  - 🇺🇸US_1081|1.1MB/s|A004-260618 [923d89588d02]
+  - 🇺🇸US_644|847KB/s|A004-260618 [f307c9aa4c64]
+  - 🔥Join+Telegram:@Farah_VPN🟣-4nmf
+  - 🔥Join+Telegram:@Farah_VPN🟣-LaoB
+  - GB英国(mibei77.com 米贝节点分享) (16)
+  - 🇺🇸US_698|879KB/s|A004-260618 [4df8a94bfeef]
+  - 🇺🇸US_940|1.2MB/s|F003-260618 [5e1f33cc4cd8]
+  - 🇺🇸US_1228|1.0MB/s|A004-260618 [6e0d23a282da]
+  - 🇺🇸US_143|1.0MB/s|S004-260618 [a2b50afe2a9e]
+  - 🇬🇷GR_102
+  - 🇺🇸US_1085|1021KB/s|A004-260618 [1ca13f84da41]
+  - 🇺🇸US_1005|1.2MB/s|A001-260618 [2eb653a6b3af]
+  - 🇺🇸US_1004|1002KB/s|A001-260618 [8f614feb898b]
+  - 🇺🇸US_1229|1.1MB/s|A004-260618 [adb1fe45aca1]
+  - 🇺🇸US_923|1.0MB/s|F003-260618 [bec973194cc6]
+  - 🔥Join+Telegram:@Farah_VPN🟣-LN53
+  - 🇺🇸US_900|517KB/s|F003-260618 [1e6802bd0fa0]
+  - ❓Other_17|589KB/s|A004-260618 [8e5d51aef62d]
+  - 🇺🇸US_801|1.1MB/s|B007-260618 [f455d7b695ce]
+  - 🇺🇸US_668|778KB/s|A004-260618 [fe081946b75e]
+  - 美国 288
+  - 🇺🇸US_411|1.1MB/s|A004-260618 [1f9abfc27052]
+  - 🇺🇸US_364|938KB/s|B007-260618 [91b278c86ac7]
+  - 🇺🇸US_806|765KB/s|C001-260618 [c6525ae8a6fb]
+  - 🇺🇸US_626|685KB/s|A004-260618 [d7aab42699d4]
+  - 🇺🇸US_1|6.5MB/s|K001-260618 [002f760ee26f]
+  - 🇺🇸US_469|529KB/s|R002-260618 [03d2978930c1]
+  - 🇺🇸US_912|904KB/s|F003-260618 [1e4e47b9a2ef]
+  - 🇺🇸US_616|1.1MB/s|A004-260618 [44a6c40511ce]
+  - 🇺🇸US_936|1.1MB/s|F003-260618 [b28b1fe06190]
+  - 🇺🇸US_837|1.0MB/s|F003-260618 [d4f49559daae]
+  - 🇺🇸US_1006|781KB/s|A001-260618 [f732ee3c9aa9]
+  - 🇺🇸US_1074|1.1MB/s|A004-260618 [6737daa87469]
+  - 🇺🇸US_1083|1.2MB/s|A004-260618 [79bb12084852]
+  - 🇺🇸US_887|811KB/s|F003-260618 [fc3785a3ebd5]
+  - 🔥Join+Telegram:@Farah_VPN🟣-As5g
+  - 🇺🇸US_898|1.0MB/s|F003-260618 [70210e240dbc]
+  - 🇺🇸US_739|1.1MB/s|A004-260618 [7fff7190edc9]
+  - 🔥Join+Telegram:@Farah_VPN🟣-Eu6F
+  - 🇺🇸US_800|172KB/s|B007-260618 [392d198701b1]
+  - 🇺🇸US_1159|502KB/s|B007-260618 [8d272dc8df43]
+  - 🇺🇸US_1082|841KB/s|A004-260618 [b81797bb3d05]
+  - 🇺🇸US_570|1.2MB/s|A001-260618 [d50cd4e56410]
+  - 🇺🇸US_905|1.2MB/s|F003-260618 [fa3536395f8b]
+  - 🇺🇸US_1218|176KB/s|A001-260618 [b5c3d74e31fc]
+  - 🇺🇸US_1254|729KB/s|A004-260618 [bab4e4521f9d]
+  - GB英国(mibei77.com 米贝节点分享) (18)
+  - 🇺🇸US_1231|1.1MB/s|A004-260618 [3ed9ee999946]
+  - 🇺🇸US_142|1.2MB/s|A004-260618 [920011e739f6]
+  - 🇺🇸US_774|1.1MB/s|B004-260618 [f14816e442da]
+  - 🇺🇸US_906|873KB/s|F003-260618 [f76d1b4401c9]
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🇺🇸US_187|1021KB/s|B007-260618 [0bfad75a3202]
-  - 🇺🇸US_4|1.2MB/s|B006-260618 [dab5aaba0964]
-  - GB英国(mibei77.com 米贝节点分享) (20)
-  - 🇺🇸US_172|1.2MB/s|A004-260618 [1c80f77f832d]
-  - US美国(mibei77.com 米贝节点分享) (31)
-  - 🇺🇸US_938|1.0MB/s|F003-260618 [011f04a04f47]
-  - 🇺🇸US_949|1.2MB/s|F003-260618 [c540a4b22dc4]
-  - 🇺🇸US_297|1.2MB/s|M003-260806 [de485680bb03]
-  - 🇺🇸US_360|759KB/s|M003-260806 [f6d8f9688b2e]
-  - 🔥Join+Telegram:@Farah_VPN🟣-jGzH
-  - 🔥Join+Telegram:@Farah_VPN🟣-R23N
-  - 🇺🇸US_750|1004KB/s|A004-260618 [42e73a84a6ee]
-  - 🇺🇸US_913|798KB/s|F003-260618 [69cd6dfdf759]
-  - 🇺🇸US_145|1.2MB/s|B007-260618 [6c4f87f38525]
-  - 🇺🇸US_944|1.2MB/s|F003-260618 [93a56161d38c]
-  - 🇺🇸US_723|1.2MB/s|A004-260618 [a4727bec6631]
   - 🇺🇸US_941|1.2MB/s|F003-260618 [ebdc348dc166]
-  - 🇺🇸US_746|1.2MB/s|A004-260618 [fbd42f8d4d7e]
-  - GB英国(mibei77.com 米贝节点分享) (15)
-  - 🇺🇸US_930|1.2MB/s|F003-260618 [41606369e3e9]
+  - 🇺🇸US_938|1.0MB/s|F003-260618 [011f04a04f47]
+  - 🇺🇸US_750|1004KB/s|A004-260618 [42e73a84a6ee]
+  - 🇺🇸US_33|887KB/s|A004-260618 [521cf4839e9a]
+  - GB英国(mibei77.com 米贝节点分享) (20)
+  - 🇺🇸US_187|1021KB/s|B007-260618 [0bfad75a3202]
+  - 🇺🇸US_190|937KB/s|A004-260618 [0ccf6aebe480]
+  - 🇺🇸US_172|1.2MB/s|A004-260618 [1c80f77f832d]
   - 🇺🇸US_568|961KB/s|A001-260618 [462d9837b9fa]
-  - 🇺🇸US_1106|125KB/s|B007-260618 [a05469d95d63]
-  - 🇺🇸US_29|1.2MB/s|A004-260618 [bd1e79add0e4]
-  - 🔥Join+Telegram:@Farah_VPN🟣-b1Ny
-  - 🇺🇸US_1252|1.2MB/s|A004-260618 [37381b0e8080]
-  - 🇺🇸US_940|1.2MB/s|F003-260618 [5e1f33cc4cd8]
-  - 🇺🇸US_896|1.1MB/s|F003-260618 [8ae4765abc9b]
-  - 🔥Join+Telegram:@Farah_VPN🟣-bPb4
-  - 🇺🇸US_1005|1.2MB/s|A001-260618 [2eb653a6b3af]
-  - 🇺🇸US_920|1.1MB/s|F003-260618 [487c342daf10]
-  - 🇺🇸US_887|811KB/s|F003-260618 [fc3785a3ebd5]
-  - 🔥Join+Telegram:@Farah_VPN🟣-dUPc
-  - 🇺🇸US_908|1.1MB/s|F003-260618 [7c6b5b840590]
-  - 🇺🇸US_46|879KB/s|A004-260618 [1feecb3b9b0d]
-  - 🇺🇸US_903|1021KB/s|F003-260618 [9eaba65e4691]
-  - US美国(mibei77.com 米贝节点分享) (69)
-  - 🇺🇸US_950|838KB/s|F003-260618 [35b6d0afb2ad]
-  - 🇺🇸US_900|517KB/s|F003-260618 [1e6802bd0fa0]
-  - 🇺🇸US_411|1.1MB/s|A004-260618 [1f9abfc27052]
-  - 🇺🇸US_142|1.2MB/s|A004-260618 [920011e739f6]
-  - 🇺🇸US_327|871KB/s|A004-260618 [c59b56d661d9]
-  - 🇺🇸US_1259|857KB/s|A004-260618 [213e9c816727]
-  - 🇺🇸US_179|1.2MB/s|B004-260618 [5ff338995af4]
-  - 🇺🇸US_1255|1.2MB/s|A004-260618 [86d460d46e1b]
-  - 🇺🇸US_840|892KB/s|F003-260618 [c3479738022b]
-  - GB英国(mibei77.com 米贝节点分享) (18)
-  - 🇺🇸US_698|879KB/s|A004-260618 [4df8a94bfeef]
-  - 🇺🇸US_898|1.0MB/s|F003-260618 [70210e240dbc]
-  - 🇺🇸US_1083|1.2MB/s|A004-260618 [79bb12084852]
-  - 🇺🇸US_1095|1.1MB/s|A004-260618 [25e65a9b6acf]
-  - 🇺🇸US_1228|1.0MB/s|A004-260618 [6e0d23a282da]
-  - 🇺🇸US_936|1.1MB/s|F003-260618 [b28b1fe06190]
-  - 🇬🇷GR_99
-  - 🇺🇸US_325
-  - 🇺🇸US_1231|1.1MB/s|A004-260618 [3ed9ee999946]
-  - 🇺🇸US_1081|1.1MB/s|A004-260618 [923d89588d02]
+  - 🇺🇸US_913|798KB/s|F003-260618 [69cd6dfdf759]
   - 🇺🇸US_899|991KB/s|F003-260618 [98667a47387c]
-  - 🇺🇸US_143|1.0MB/s|S004-260618 [a2b50afe2a9e]
+  - 🇺🇸US_29|1.2MB/s|A004-260618 [bd1e79add0e4]
+  - 🇺🇸US_1293|1.2MB/s|A004-260618 [c6c52de1cfdb]
+  - 🇺🇸US_297|1.2MB/s|M003-260806 [de485680bb03]
+  - 🔥Join+Telegram:@Farah_VPN🟣-Atl0
+  - US美国(mibei77.com 米贝节点分享) (69)
+  - 🇺🇸US_930|1.2MB/s|F003-260618 [41606369e3e9]
+  - 🇺🇸US_179|1.2MB/s|B004-260618 [5ff338995af4]
+  - 🇺🇸US_944|1.2MB/s|F003-260618 [93a56161d38c]
+  - 🔥Join+Telegram:@Farah_VPN🟣-Vm5H
+  - 🇺🇸US_235|1.1MB/s|A004-260618 [0267784556de]
+  - 🇺🇸US_1259|857KB/s|A004-260618 [213e9c816727]
+  - 🇺🇸US_1252|1.2MB/s|A004-260618 [37381b0e8080]
+  - 🇺🇸US_908|1.1MB/s|F003-260618 [7c6b5b840590]
+  - 🇺🇸US_949|1.2MB/s|F003-260618 [c540a4b22dc4]
+  - 🇺🇸US_4|1.2MB/s|B006-260618 [dab5aaba0964]
+  - GB英国(mibei77.com 米贝节点分享) (15)
+  - 🇺🇸US_145|1.2MB/s|B007-260618 [6c4f87f38525]
   - 🇺🇸US_828|1.2MB/s|F003-260618 [a8a9490fbad5]
-  - 🇺🇸US_3|1.1MB/s|B004-260618 [ef19814cc39d]
-  - GB英国(mibei77.com 米贝节点分享) (16)
-  - 🇺🇸US_912|904KB/s|F003-260618 [1e4e47b9a2ef]
-  - 🇺🇸US_435|1.1MB/s|A004-260618 [603172a69165]
-  - ❓Other_17|589KB/s|A004-260618 [8e5d51aef62d]
-  - 🇺🇸US_364|938KB/s|B007-260618 [91b278c86ac7]
-  - 🇺🇸US_1082|841KB/s|A004-260618 [b81797bb3d05]
-  - 🇺🇸US_727|377KB/s|A004-260618 [e0c41403eb9e]
-  - 🇺🇸US_801|1.1MB/s|B007-260618 [f455d7b695ce]
-  - 🔥Join+Telegram:@Farah_VPN🟣-xuJJ
-  - 🇺🇸US_695|1.1MB/s|A004-260618 [681e4465e8a4]
-  - 🔥Join+Telegram:@Farah_VPN🟣-DjJM
+  - 🇺🇸US_327|871KB/s|A004-260618 [c59b56d661d9]
+  - 🔥Join+Telegram:@Farah_VPN🟣-GX4A
+  - 🇺🇸US_360|759KB/s|M003-260806 [f6d8f9688b2e]
+  - 🔥Join+Telegram:@Farah_VPN🟣-NvfT
+  - 🇺🇸US_920|1.1MB/s|F003-260618 [487c342daf10]
+  - 🇺🇸US_746|1.2MB/s|A004-260618 [fbd42f8d4d7e]
   - 🇺🇸US_942|396KB/s|F003-260618 [fc1fd4a29d8e]
-  - 🔥Join+Telegram:@Farah_VPN🟣-Pspk
-  - 🔥Join+Telegram:@Farah_VPN🟣-n5Ra
-  - US美国(mibei77.com 米贝节点分享) (12)
-  - 🇺🇸US_739|1.1MB/s|A004-260618 [7fff7190edc9]
-  - 🇺🇸US_976|1000KB/s|M003-260806 [afe69aec9749]
-  - 🇺🇸US_1000|1.0MB/s|A001-260618 [1b4a6f774905]
-  - 🇺🇸US_919|1.2MB/s|F003-260618 [0ac9bb87d82f]
-  - 🇺🇸US_1257|164KB/s|A004-260618 [ae7bc0ddc566]
-  - 🇺🇸US_432|6.4MB/s|K001-260618 [b2de528b4ce5]
-  - 🇨🇦CA_3|979KB/s|B004-260618 [dd9116329f25]
-  - 🇺🇸US_906|873KB/s|F003-260618 [f76d1b4401c9]
-  - 🔥Join+Telegram:@Farah_VPN🟣-vXEo
-  - 🔥Join+Telegram:@Farah_VPN🟣-hLii
-  - 🇺🇸US_469|529KB/s|R002-260618 [03d2978930c1]
-  - 🇺🇸US_1256|1.1MB/s|A004-260618 [08f6a2849a66]
-  - 🇺🇸US_1159|502KB/s|B007-260618 [8d272dc8df43]
-  - 🇺🇸US_991|1.1MB/s|A001-260618 [e4b7b94372b6]
-  - 🇬🇷GR_98
-  - 🇺🇸US_1084|742KB/s|A004-260618 [35611f8ad569]
-  - 🇺🇸US_921|157KB/s|F003-260618 [551ba34703b4]
-  - 🇺🇸US_47|1.4MB/s|A004-260618 [61d3b73c3fb9]
-  - 🇺🇸US_617|1016KB/s|A004-260618 [a339fc94298b]
-  - 🇺🇸US_1076|169KB/s|A004-260618 [2bcba06ec1cd]
-  - 🇺🇸US_1218|176KB/s|A001-260618 [b5c3d74e31fc]
-  - 🇺🇸US_570|1.2MB/s|A001-260618 [d50cd4e56410]
-  - 🇺🇸US_774|1.1MB/s|B004-260618 [f14816e442da]
-  - 🔥Join+Telegram:@Farah_VPN🟣-XQiO
   - 🇺🇸US_1133|889KB/s|A004-260618 [6b9c768d4115]
+  - 🇺🇸US_723|1.2MB/s|A004-260618 [a4727bec6631]
+  - 🇺🇸US_46|879KB/s|A004-260618 [1feecb3b9b0d]
+  - 🇺🇸US_184|952KB/s|A004-260618 [188e2d47922d]
+  - 🇬🇷GR_101
+  - US美国(mibei77.com 米贝节点分享) (12)
+  - 🇺🇸US_921|157KB/s|F003-260618 [551ba34703b4]
+  - 🇺🇸US_435|1.1MB/s|A004-260618 [603172a69165]
+  - 🇺🇸US_903|1021KB/s|F003-260618 [9eaba65e4691]
+  - 🇺🇸US_919|1.2MB/s|F003-260618 [0ac9bb87d82f]
+  - 🇺🇸US_347|474KB/s|M003-260806 [1b6991f9bd6c]
+  - 🇺🇸US_950|838KB/s|F003-260618 [35b6d0afb2ad]
+  - 🇺🇸US_1255|1.2MB/s|A004-260618 [86d460d46e1b]
+  - 🇺🇸US_1081|1.1MB/s|A004-260618 [923d89588d02]
+  - 🇺🇸US_644|847KB/s|A004-260618 [f307c9aa4c64]
+  - 🔥Join+Telegram:@Farah_VPN🟣-4nmf
+  - 🔥Join+Telegram:@Farah_VPN🟣-LaoB
+  - GB英国(mibei77.com 米贝节点分享) (16)
+  - 🇺🇸US_698|879KB/s|A004-260618 [4df8a94bfeef]
+  - 🇺🇸US_940|1.2MB/s|F003-260618 [5e1f33cc4cd8]
+  - 🇺🇸US_1228|1.0MB/s|A004-260618 [6e0d23a282da]
+  - 🇺🇸US_143|1.0MB/s|S004-260618 [a2b50afe2a9e]
+  - 🇬🇷GR_102
+  - 🇺🇸US_1085|1021KB/s|A004-260618 [1ca13f84da41]
+  - 🇺🇸US_1005|1.2MB/s|A001-260618 [2eb653a6b3af]
+  - 🇺🇸US_1004|1002KB/s|A001-260618 [8f614feb898b]
+  - 🇺🇸US_1229|1.1MB/s|A004-260618 [adb1fe45aca1]
+  - 🇺🇸US_923|1.0MB/s|F003-260618 [bec973194cc6]
+  - 🔥Join+Telegram:@Farah_VPN🟣-LN53
+  - 🇺🇸US_900|517KB/s|F003-260618 [1e6802bd0fa0]
+  - ❓Other_17|589KB/s|A004-260618 [8e5d51aef62d]
+  - 🇺🇸US_801|1.1MB/s|B007-260618 [f455d7b695ce]
+  - 🇺🇸US_668|778KB/s|A004-260618 [fe081946b75e]
+  - 美国 288
+  - 🇺🇸US_411|1.1MB/s|A004-260618 [1f9abfc27052]
+  - 🇺🇸US_364|938KB/s|B007-260618 [91b278c86ac7]
+  - 🇺🇸US_806|765KB/s|C001-260618 [c6525ae8a6fb]
+  - 🇺🇸US_626|685KB/s|A004-260618 [d7aab42699d4]
+  - 🇺🇸US_1|6.5MB/s|K001-260618 [002f760ee26f]
+  - 🇺🇸US_469|529KB/s|R002-260618 [03d2978930c1]
+  - 🇺🇸US_912|904KB/s|F003-260618 [1e4e47b9a2ef]
+  - 🇺🇸US_616|1.1MB/s|A004-260618 [44a6c40511ce]
+  - 🇺🇸US_936|1.1MB/s|F003-260618 [b28b1fe06190]
+  - 🇺🇸US_837|1.0MB/s|F003-260618 [d4f49559daae]
+  - 🇺🇸US_1006|781KB/s|A001-260618 [f732ee3c9aa9]
+  - 🇺🇸US_1074|1.1MB/s|A004-260618 [6737daa87469]
+  - 🇺🇸US_1083|1.2MB/s|A004-260618 [79bb12084852]
+  - 🇺🇸US_887|811KB/s|F003-260618 [fc3785a3ebd5]
+  - 🔥Join+Telegram:@Farah_VPN🟣-As5g
+  - 🇺🇸US_898|1.0MB/s|F003-260618 [70210e240dbc]
+  - 🇺🇸US_739|1.1MB/s|A004-260618 [7fff7190edc9]
+  - 🔥Join+Telegram:@Farah_VPN🟣-Eu6F
+  - 🇺🇸US_800|172KB/s|B007-260618 [392d198701b1]
+  - 🇺🇸US_1159|502KB/s|B007-260618 [8d272dc8df43]
+  - 🇺🇸US_1082|841KB/s|A004-260618 [b81797bb3d05]
+  - 🇺🇸US_570|1.2MB/s|A001-260618 [d50cd4e56410]
+  - 🇺🇸US_905|1.2MB/s|F003-260618 [fa3536395f8b]
+  - 🇺🇸US_1218|176KB/s|A001-260618 [b5c3d74e31fc]
+  - 🇺🇸US_1254|729KB/s|A004-260618 [bab4e4521f9d]
+  - GB英国(mibei77.com 米贝节点分享) (18)
+  - 🇺🇸US_1231|1.1MB/s|A004-260618 [3ed9ee999946]
+  - 🇺🇸US_142|1.2MB/s|A004-260618 [920011e739f6]
+  - 🇺🇸US_774|1.1MB/s|B004-260618 [f14816e442da]
+  - 🇺🇸US_906|873KB/s|F003-260618 [f76d1b4401c9]
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

@@ -32,10 +32,6 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: U⚪🏳️ukn_dokng.com_e6634bb5
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
 - name: 🇹🇭TH_10|298KB/s|R002-260618 [9b8a3a01d8d7]
   password: YlRoWvE0dL_cUqS94wPeKnA4
   port: 62000
@@ -53,90 +49,41 @@ proxies:
   type: socks5
   udp: true
   username: ks878449260d
-- name: 🇺🇸US_428|568KB/s|R002-260618 [83c31957de44]
-  port: 443
-  server: 137.175.22.40
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇹🇭TH_12|288KB/s|K001-260618 [c6bc9706b37b]
-  password: wj2sNvDu
-  port: 62000
-  server: 45.201.39.74
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  type: socks5
-  udp: true
-  username: y2stTQnf
-- name: 🇹🇭TH_8|278KB/s|R002-260618 [d682bb139ac8]
+- name: 🇹🇭TH_18|236KB/s|R002-260618 [336034dc8ad5]
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000
-  server: 87.83.236.228
+  server: 87.83.236.186
   sub_tag: R002-260618
   type: socks5
   udp: true
   username: ks8783236c597
-- name: 🇻🇳VN_4|291KB/s|K001-260618 [d12a4ef48263]
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.236
-  skip-cert-verify: true
-  sub_tag: K001-260618
+- name: D🔴🇭🇰hos_dokng.com_7c4ba016
+  password: '123'
+  port: 8888
+  server: 47.243.225.10
   type: socks5
+  username: '123'
+- name: 🔥Join+Telegram:@Farah_VPN🟣-bPjZ
+  type: ss
+  server: 202.50.253.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  username: qT46DZLv
-- name: 🇹🇭TH_20|277KB/s|R002-260618 [38ded68431e7]
-  password: wj2sNvDu
-  port: 62000
-  server: 45.201.36.125
-  sub_tag: R002-260618
-  type: socks5
-  udp: true
-  username: y2stTQnf
-- name: 🇯🇵JP_48|394KB/s|R002-260618 [fb9ff20d12c2]
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  sub_tag: R002-260618
-  type: socks5
-  udp: true
-  username: paZFN3JA
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国 | USA
-  port: 11371
-  server: 202.50.253.96
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-BiL6
   type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
+  server: 120.48.133.162
+  port: 10086
+  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
+  alterId: 0
   cipher: auto
-  name: D🔴🇩🇪hos[🤖💬🔮🎵]_dokng.com_98ad9346
-  port: 1270
-  server: 64.204.147.71
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇵🇱 波兰 | POL 5
-  server: 31.77.56.142
-  port: 8443
-  type: vless
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  tls: true
-  servername: pl1.relayhub.icu
-  client-fingerprint: firefox
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    mode: packet-up
-  udp: true
+  network: ws
+  tls: false
+  sni: ''
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
 proxy-groups:
 - name: 节点选择
   type: select
@@ -149,18 +96,12 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - U⚪🏳️ukn_dokng.com_e6634bb5
   - 🇹🇭TH_10|298KB/s|R002-260618 [9b8a3a01d8d7]
   - 🇹🇭TH_5|294KB/s|K001-260618 [7e4691461965]
-  - 🇺🇸US_428|568KB/s|R002-260618 [83c31957de44]
-  - 🇹🇭TH_12|288KB/s|K001-260618 [c6bc9706b37b]
-  - 🇹🇭TH_8|278KB/s|R002-260618 [d682bb139ac8]
-  - 🇻🇳VN_4|291KB/s|K001-260618 [d12a4ef48263]
-  - 🇹🇭TH_20|277KB/s|R002-260618 [38ded68431e7]
-  - 🇯🇵JP_48|394KB/s|R002-260618 [fb9ff20d12c2]
-  - 🇺🇸 美国 | USA
-  - D🔴🇩🇪hos[🤖💬🔮🎵]_dokng.com_98ad9346
-  - 🇵🇱 波兰 | POL 5
+  - 🇹🇭TH_18|236KB/s|R002-260618 [336034dc8ad5]
+  - D🔴🇭🇰hos_dokng.com_7c4ba016
+  - 🔥Join+Telegram:@Farah_VPN🟣-bPjZ
+  - 🔥Join+Telegram:@Farah_VPN🟣-BiL6
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -168,35 +109,23 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - U⚪🏳️ukn_dokng.com_e6634bb5
   - 🇹🇭TH_10|298KB/s|R002-260618 [9b8a3a01d8d7]
   - 🇹🇭TH_5|294KB/s|K001-260618 [7e4691461965]
-  - 🇺🇸US_428|568KB/s|R002-260618 [83c31957de44]
-  - 🇹🇭TH_12|288KB/s|K001-260618 [c6bc9706b37b]
-  - 🇹🇭TH_8|278KB/s|R002-260618 [d682bb139ac8]
-  - 🇻🇳VN_4|291KB/s|K001-260618 [d12a4ef48263]
-  - 🇹🇭TH_20|277KB/s|R002-260618 [38ded68431e7]
-  - 🇯🇵JP_48|394KB/s|R002-260618 [fb9ff20d12c2]
-  - 🇺🇸 美国 | USA
-  - D🔴🇩🇪hos[🤖💬🔮🎵]_dokng.com_98ad9346
-  - 🇵🇱 波兰 | POL 5
+  - 🇹🇭TH_18|236KB/s|R002-260618 [336034dc8ad5]
+  - D🔴🇭🇰hos_dokng.com_7c4ba016
+  - 🔥Join+Telegram:@Farah_VPN🟣-bPjZ
+  - 🔥Join+Telegram:@Farah_VPN🟣-BiL6
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - U⚪🏳️ukn_dokng.com_e6634bb5
   - 🇹🇭TH_10|298KB/s|R002-260618 [9b8a3a01d8d7]
   - 🇹🇭TH_5|294KB/s|K001-260618 [7e4691461965]
-  - 🇺🇸US_428|568KB/s|R002-260618 [83c31957de44]
-  - 🇹🇭TH_12|288KB/s|K001-260618 [c6bc9706b37b]
-  - 🇹🇭TH_8|278KB/s|R002-260618 [d682bb139ac8]
-  - 🇻🇳VN_4|291KB/s|K001-260618 [d12a4ef48263]
-  - 🇹🇭TH_20|277KB/s|R002-260618 [38ded68431e7]
-  - 🇯🇵JP_48|394KB/s|R002-260618 [fb9ff20d12c2]
-  - 🇺🇸 美国 | USA
-  - D🔴🇩🇪hos[🤖💬🔮🎵]_dokng.com_98ad9346
-  - 🇵🇱 波兰 | POL 5
+  - 🇹🇭TH_18|236KB/s|R002-260618 [336034dc8ad5]
+  - D🔴🇭🇰hos_dokng.com_7c4ba016
+  - 🔥Join+Telegram:@Farah_VPN🟣-bPjZ
+  - 🔥Join+Telegram:@Farah_VPN🟣-BiL6
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

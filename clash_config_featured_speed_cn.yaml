@@ -32,20 +32,7 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🇨🇭 瑞士 | CHE
-  server: 178.83.209.160
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: 🔥Join+Telegram:@Farah_VPN🟣-tDRF
+- name: 🔥Join+Telegram:@Farah_VPN🟣-7Vh8
   type: vmess
   server: 120.48.133.162
   port: 10086
@@ -71,8 +58,7 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇨🇭 瑞士 | CHE
-  - 🔥Join+Telegram:@Farah_VPN🟣-tDRF
+  - 🔥Join+Telegram:@Farah_VPN🟣-7Vh8
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -80,15 +66,13 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇨🇭 瑞士 | CHE
-  - 🔥Join+Telegram:@Farah_VPN🟣-tDRF
+  - 🔥Join+Telegram:@Farah_VPN🟣-7Vh8
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🇨🇭 瑞士 | CHE
-  - 🔥Join+Telegram:@Farah_VPN🟣-tDRF
+  - 🔥Join+Telegram:@Farah_VPN🟣-7Vh8
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

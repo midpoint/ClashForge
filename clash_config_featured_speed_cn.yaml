@@ -32,28 +32,20 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🔥Join+Telegram:@Farah_VPN🟣-wIB6
+- name: 🇨🇭 瑞士 | CHE
+  server: 178.83.209.160
+  port: 52014
   type: vless
-  server: 37.120.188.7
-  port: 443
-  uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
-  security: none
-  tls: false
-  sni: ''
-  skip-cert-verify: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: 37.120.188.7
-- name: C🟠🇭🇰hos_dokng.com_77cc46e4
-  password: '6666'
-  port: 6666
-  server: 8.210.222.7
-  type: socks5
-  username: '6666'
-- name: 🔥Join+Telegram:@Farah_VPN🟣-6HVE
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: 🔥Join+Telegram:@Farah_VPN🟣-tDRF
   type: vmess
   server: 120.48.133.162
   port: 10086
@@ -79,9 +71,8 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-wIB6
-  - C🟠🇭🇰hos_dokng.com_77cc46e4
-  - 🔥Join+Telegram:@Farah_VPN🟣-6HVE
+  - 🇨🇭 瑞士 | CHE
+  - 🔥Join+Telegram:@Farah_VPN🟣-tDRF
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -89,17 +80,15 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-wIB6
-  - C🟠🇭🇰hos_dokng.com_77cc46e4
-  - 🔥Join+Telegram:@Farah_VPN🟣-6HVE
+  - 🇨🇭 瑞士 | CHE
+  - 🔥Join+Telegram:@Farah_VPN🟣-tDRF
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-wIB6
-  - C🟠🇭🇰hos_dokng.com_77cc46e4
-  - 🔥Join+Telegram:@Farah_VPN🟣-6HVE
+  - 🇨🇭 瑞士 | CHE
+  - 🔥Join+Telegram:@Farah_VPN🟣-tDRF
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

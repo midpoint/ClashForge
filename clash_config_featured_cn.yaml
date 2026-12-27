@@ -42,31 +42,6 @@ proxies:
   skip-cert-verify: true
   udp: true
   delay: 1535
-- name: C🟠🇭🇰hos_dokng.com_77cc46e4
-  password: '6666'
-  port: 6666
-  server: 8.210.222.7
-  type: socks5
-  username: '6666'
-- name: undefined - undefined - 11
-  server: tyy129.magiclampcloud.com
-  type: trojan
-  country: 🇨🇳CN
-  port: 59443
-  password: 5f9b5bfbf52c85aeddefdca3abc694b1
-  sni: tyy129.magiclampcloud.com
-  skip-cert-verify: true
-  udp: true
-  delay: 1912
-- name: undefined - undefined - 12
-  server: tyy129.magiclampcloud.com
-  type: trojan
-  country: 🇨🇳CN
-  port: 59443
-  password: 367473e73056a0192925e43298b88201
-  skip-cert-verify: true
-  udp: true
-  delay: 716
 - name: undefined - undefined - 5
   server: tyy129.magiclampcloud.com
   type: trojan
@@ -76,6 +51,25 @@ proxies:
   skip-cert-verify: true
   udp: true
   delay: 1811
+- name: undefined - undefined - 4
+  server: tyy129.magiclampcloud.com
+  type: trojan
+  country: 🇨🇳CN
+  port: 59443
+  password: e1cb7ebf88a4b935a9ccc5378660ecc2
+  sni: tyy129.magiclampcloud.com
+  skip-cert-verify: true
+  udp: true
+  delay: 1914
+- name: undefined - undefined - 12
+  server: tyy129.magiclampcloud.com
+  type: trojan
+  country: 🇨🇳CN
+  port: 59443
+  password: 367473e73056a0192925e43298b88201
+  skip-cert-verify: true
+  udp: true
+  delay: 716
 - name: undefined - undefined - 1
   server: tyy129.magiclampcloud.com
   type: trojan
@@ -96,16 +90,50 @@ proxies:
   skip-cert-verify: true
   udp: true
   delay: 1915
-- name: undefined - undefined - 4
+- name: undefined - undefined - 8
   server: tyy129.magiclampcloud.com
   type: trojan
   country: 🇨🇳CN
   port: 59443
-  password: e1cb7ebf88a4b935a9ccc5378660ecc2
+  password: 35d0b407d742f02e3aceaa9c28f60e15
   sni: tyy129.magiclampcloud.com
   skip-cert-verify: true
   udp: true
-  delay: 1914
+  delay: 1912
+- name: undefined - undefined - 11
+  server: tyy129.magiclampcloud.com
+  type: trojan
+  country: 🇨🇳CN
+  port: 59443
+  password: 5f9b5bfbf52c85aeddefdca3abc694b1
+  sni: tyy129.magiclampcloud.com
+  skip-cert-verify: true
+  udp: true
+  delay: 1912
+- name: 🔥Join+Telegram:@Farah_VPN🟣-tDRF
+  type: vmess
+  server: 120.48.133.162
+  port: 10086
+  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: false
+  sni: ''
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
+- name: undefined - undefined - 7
+  server: ja262.magiclampcloud.cn
+  type: trojan
+  country: 🇨🇳CN
+  port: 59443
+  password: 2fa9fbc5087f5905380fcac2479e2156
+  sni: ja262.magiclampcloud.cn
+  skip-cert-verify: true
+  udp: true
+  delay: 1885
 - name: undefined - undefined - 3
   server: ja262.magiclampcloud.cn
   type: trojan
@@ -136,110 +164,26 @@ proxies:
   skip-cert-verify: true
   udp: true
   delay: 1883
-- name: 🔥Join+Telegram:@Farah_VPN🟣-SsKM
-  type: trojan
-  server: ja262.magiclampcloud.cn
-  port: 59443
-  password: ce0c3a409dd52a7fcefeb25dc7e32d5f
-  sni: ja262.magiclampcloud.cn
-  skip-cert-verify: false
-- name: undefined - undefined - 7
-  server: ja262.magiclampcloud.cn
-  type: trojan
-  country: 🇨🇳CN
-  port: 59443
-  password: 2fa9fbc5087f5905380fcac2479e2156
-  sni: ja262.magiclampcloud.cn
-  skip-cert-verify: true
-  udp: true
-  delay: 1885
-- name: undefined - undefined - 8
-  server: tyy129.magiclampcloud.com
-  type: trojan
-  country: 🇨🇳CN
-  port: 59443
-  password: 35d0b407d742f02e3aceaa9c28f60e15
-  sni: tyy129.magiclampcloud.com
-  skip-cert-verify: true
-  udp: true
-  delay: 1912
-- name: 🔥Join+Telegram:@Farah_VPN🟣-6HVE
-  type: vmess
-  server: 120.48.133.162
-  port: 10086
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: false
-  sni: ''
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- cipher: aes-256-gcm
-  name: GB英国(mibei77.com 米贝节点分享) (2)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
+- name: 🇬🇧GB_87
+  type: ss
   server: 82.153.62.145
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-8QMu
-  type: trojan
-  server: 167.88.61.20
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  sni: api.browseseniorrolesandenhanceyourcareertoday.com
-  skip-cert-verify: false
-- cipher: aes-256-gcm
-  name: 🇩🇪DE_7|2.6MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸US_315
+  type: ss
   server: 64.204.147.90
-  type: ss
-  udp: true
-- name: 🇰🇷 韩国 | KOR 2
-  server: 43.200.1.210
-  port: 443
-  type: trojan
-  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
-  sni: 43.200.1.210
-  skip-cert-verify: true
-  udp: true
-- name: 🇭🇰 香港 | HKG
-  server: 103.238.227.211
-  port: 21003
-  type: vless
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  tls: true
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: 'eb9539689690d35c'
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇭🇰 香港 | HKG 2
-  server: 103.238.227.211
-  port: 21004
-  type: vless
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  tls: true
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: '2f34703f16523c80'
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇧🇷BR_8|1.9MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.244.213.36
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-XYvy
   type: ss
+  server: 64.204.147.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
   password: gs4BXwT6SW
@@ -247,117 +191,142 @@ proxies:
   server: 154.26.192.123
   type: http
   username: fQ67Dpe5dU
-- cipher: aes-256-gcm
-  name: 巴西(mibei77.com 米贝节点分享) (15)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.244.213.45
-  skip-cert-verify: false
-  tls: false
+- name: 🇮🇷IR_117
   type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 巴西(mibei77.com 米贝节点分享) (4)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 151.244.213.36
   port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇷IR_130
+  type: ss
   server: 151.244.213.9
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-wIB6
-  type: vless
-  server: 37.120.188.7
-  port: 443
-  uuid: 64e6830d-b8f2-47bf-9cf2-3145daa7d4ff
-  security: none
-  tls: false
-  sni: ''
-  skip-cert-verify: false
-  network: ws
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: 37.120.188.7
-- name: US_speednode_0199
-  port: 443
-  server: 137.175.22.96
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: 巴西(mibei77.com 米贝节点分享) (8)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.244.213.27
-  skip-cert-verify: false
-  tls: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇷IR_128
   type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: B🟡🇻🇳bus_dokng.com_b7fbd102
-  password: 480w0Yy4
-  port: 62000
-  server: 221.133.22.51
-  type: socks5
-  username: KUs4xRXd
-- name: ProxyPool | 🇳🇱 荷兰 | NLD
-  server: 164.37.224.249
-  port: 443
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
-    short-id: 'f72d4a2c7cbbacb1'
-  servername: 80cb66x.nl13.h1clayd.click
-  client-fingerprint: qq
-  network: xhttp
-  xhttp-opts:
-    path: /d610f026b146
-    host: 80cb66x.nl13.h1clayd.click
-    mode: auto
+- name: 🇮🇷IR_132
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-htlz
+- name: 🔥Join+Telegram:@Farah_VPN🟣-7Flr
   type: trojan
-  server: 66.163.127.225
+  server: 216.152.147.74
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  sni: cdn.indyourperfectremotetechjobfromthecomfortofhome.com
+  sni: api.connectingpeoplewithgreatjobs.com
   skip-cert-verify: false
-- cipher: aes-256-gcm
-  name: 巴西(mibei77.com 米贝节点分享) (7)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.244.213.54
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: DE德国(mibei77.com 米贝节点分享) (7)
+  port: 11371
+  server: 64.204.147.69
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  tls: false
-  type: ss
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
   udp: true
-- name: B🟡🇻🇳bus_dokng.com_c5a6feb6
-  password: 480w0Yy4
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 14
+  port: 1270
+  server: 151.242.31.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇵🇱 波兰 | POL 3
+  server: 79.182.72.100
+  port: 443
+  type: vless
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  tls: true
+  reality-opts:
+    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
+    short-id: 'c03a3603d7c73b68'
+  servername: 5852aax.pl7.fernpath.top
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /6f05d6ead046
+    host: 5852aax.pl7.fernpath.top
+    mode: auto
+  udp: true
+- name: 🇨🇭 瑞士 | CHE
+  server: 178.83.209.160
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+- name: ProxyPool | 🇩🇪 德国 | DEU 2
+  server: 151.242.31.70
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-PX0t
+  type: trojan
+  server: 193.108.119.15
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: courses.iloverussia2026.com
+  skip-cert-verify: false
+- name: A🟢🇻🇳res_dokng.com_527aaa07
+  password: jHsK2gqs
   port: 62000
-  server: 221.133.22.195
+  server: 103.184.113.84
   type: socks5
-  username: KUs4xRXd
-- name: 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
-  password: ''
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
+  username: qT46DZLv
+- name: D🔴🇻🇳hos_dokng.com_11eacb89
+  password: jHsK2gqs
+  port: 62000
+  server: 103.184.113.190
+  type: socks5
+  username: qT46DZLv
+- name: 🇦🇹 奥地利 | AUT
+  server: 82.110.60.16
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  type: http
-  udp: true
-  username: ''
-- name: US_speednode_0277
-  port: 443
-  server: 137.175.22.52
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
 - name: 🇺🇸 美国5|@ripaojiedian
   server: 38.106.19.247
   port: 22301
@@ -366,39 +335,51 @@ proxies:
   sni: qwec35.sadmartini.com
   skip-cert-verify: true
   udp: true
-- name: A🟢🇻🇳res_dokng.com_527aaa07
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.84
-  type: socks5
-  username: qT46DZLv
-- name: NL_speednode_0062
-  password: 'null'
+- name: ProxyPool | 🇪🇪 爱沙尼亚 | EST
+  server: 132.243.65.220
+  port: 8443
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: ee3.relayhub.icu
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    mode: packet-up
+  udp: true
+- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
+  password: None
   port: 9002
-  server: 84.17.47.150
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: B🟡🇻🇳bus_dokng.com_c5a6feb6
+  password: 480w0Yy4
+  port: 62000
+  server: 221.133.22.195
+  type: socks5
+  username: KUs4xRXd
+- name: NL_speednode_0048
+  password: 'null'
+  port: 443
+  server: 103.97.88.154
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: 🇸🇬 新加坡 | SGP 2
-  server: 213.35.126.38
-  port: 443
-  type: vless
-  uuid: 9744a73b-359d-4524-818d-0935f015692c
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 213.35.126.38
-  udp: true
 - alterId: 0
   cipher: auto
-  client-fingerprint: chrome
-  name: DE德国(mibei77.com 米贝节点分享) (10)
-  port: 1270
-  server: 64.204.147.161
+  name: 🇮🇹IT意大利
+  port: 11371
+  server: 202.50.253.69
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -406,14 +387,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸US_1721|545KB/s|R002-260618 [b8a3c5c15c6f]
-  port: 443
-  server: 137.175.22.41
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: DE德国(mibei77.com 米贝节点分享) (14)
@@ -429,63 +402,42 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🔥Join+Telegram:@Farah_VPN🟣-EUVm
-  type: trojan
-  server: 193.108.119.15
+- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_6bf625b9
+  password: 'null'
   port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  sni: courses.iloverussia2026.com
-  skip-cert-verify: false
-- name: 🇺🇸 US_282
-  type: trojan
-  server: 158.247.253.243
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  sni: ''
-  skip-cert-verify: false
-- name: 🇯🇵JP_72|529KB/s|R002-260618 [fb9ff20d12c2]
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  sub_tag: R002-260618
-  type: socks5
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sni: 23.133.176.14
+  tls: true
+  type: http
+  username: 'null'
+- alterId: 0
+  cipher: auto
+  name: 🇪🇸 西班牙 | ESP
+  port: 1270
+  server: 151.247.78.62
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
-  username: paZFN3JA
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
+  password: ''
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - name: 🇺🇸US_1767|1.4MB/s|R002-260618 [52d5ec4afb4c]
   port: 443
   server: 23.133.176.14
   skip-cert-verify: true
   sni: 23.133.176.14
   sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: DE德国(mibei77.com 米贝节点分享) (11)
-  port: 1270
-  server: 64.204.147.251
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸US_72|2.4MB/s|K001-260618 [e570d33fa903]
-  password: tta09q3b
-  port: 62000
-  server: 23.230.200.136
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  type: socks5
-  udp: true
-  username: uqywawrz
-- name: NL_speednode_0068
-  port: 9002
-  server: 84.17.47.126
-  skip-cert-verify: true
   tls: true
   type: http
   udp: true
@@ -499,102 +451,14 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74
+- name: D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_f53c6917
   port: 9002
-  server: 158.173.154.5
+  server: 158.173.154.1
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f
-  password: 'null'
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f03b1640
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1db8b948
-  password: dongtaiwang.com
-  port: 25673
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: FR_speednode_0020
-  port: 443
-  server: 82.66.235.221
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: DE_speednode_0005
-  port: 443
-  server: 213.109.163.119
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: D🔴🇻🇳hos_dokng.com_11eacb89
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.190
-  type: socks5
-  username: qT46DZLv
-- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_9b0650db
-  password: 'null'
-  port: 443
-  server: 185.140.209.235
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1616c85e
-  port: 25674
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- name: NL_speednode_0061
-  port: 9002
-  server: 84.17.47.150
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_8d208906
   password: None
   port: 9002
@@ -604,6 +468,78 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
+- name: 🇰🇷KR-158.247.253.243-3776
+  server: 158.247.253.243
+  port: 443
+  type: trojan
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  skip-cert-verify: false
+- name: NL_speednode_0064
+  password: None
+  port: 9002
+  server: 84.17.47.146
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: NL_speednode_0068
+  port: 9002
+  server: 84.17.47.126
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_1768|814KB/s|R002-260618 [f485c49773a6]
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 162.243.146.243
+  sni: a2f392f3.acsnet.co
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: testuser1
+- name: DK_speednode_0009
+  port: 9002
+  server: 158.173.154.2
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_1721|545KB/s|R002-260618 [b8a3c5c15c6f]
+  port: 443
+  server: 137.175.22.41
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: FR_speednode_0020
+  port: 443
+  server: 82.66.235.221
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
+  password: ''
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f4205fb0
   password: 'null'
   port: 9002
@@ -614,195 +550,50 @@ proxies:
   udp: true
   username: 'null'
   x-toolall-mihomo: true
-- name: DK_speednode_0012
+- name: NL_speednode_0067
   port: 9002
-  server: 158.173.154.4
+  server: 84.17.47.147
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_08e74764
-  port: 443
-  server: 159.69.94.125
-  skip-cert-verify: true
-  sni: 159.69.94.125
-  tls: true
-  type: http
-- name: US_speednode_0290
-  port: 443
-  server: 162.217.114.50
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c2a23261
-  password: 'null'
+- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_b6064ee5
   port: 9002
-  server: 193.176.84.33
-  skip-cert-verify: true
-  sni: 193.176.84.33
-  tls: true
-  type: http
-  username: 'null'
-- name: NL_speednode_0064
-  password: None
-  port: 9002
-  server: 84.17.47.146
+  server: 84.17.47.125
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_130517fb
-  port: 25673
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: ProxyPool | 🇩🇪 德国 | DEU 7
-  server: 46.28.65.25
+- name: 🔥Join+Telegram:@Farah_VPN🟣-E7ds
+  type: trojan
+  server: 167.88.61.20
   port: 443
-  type: vless
-  uuid: ec1195e3-3dba-455b-b289-87c54b105c73
-  tls: true
-  packet-encoding: xudp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: pp79bTIQXSXzBRV2xisOMCq_XABcnbcJHPve3sPdHww
-    short-id: 'bcc73a37f53824d1'
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: US_speednode_0286
-  port: 443
-  server: 38.28.193.188
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_4ba8c170
-  password: dongtaiwang.com
-  port: 25672
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: U⚪🏳️ukn[🤖💬🔮🧩]_dokng.com_a9f4a826
-  password: dongtaiwang.com
-  port: 25674
-  server: 137.175.82.41
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_0ef746f9
-  port: 45678
-  server: 137.175.82.41
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: D🔴🇺🇸hos[💬🔮🧩📺]_dokng.com_9a741d92
-  port: 25671
-  server: 137.175.82.42
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- name: 🇧🇷 巴西 | BRA-UbY1
-  server: 151.244.213.34
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
-- name: RO_speednode_0117
-  password: 'null'
-  port: 9002
-  server: 193.176.84.17
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 巴西(mibei77.com 米贝节点分享) (12)
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 151.244.213.52
-  servername: cloudflare.com
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: api.browseseniorrolesandenhanceyourcareertoday.com
   skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: RO_speednode_0077
-  port: 9002
-  server: 193.176.84.33
+- name: DE_speednode_0005
+  port: 443
+  server: 213.109.163.119
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 巴西(mibei77.com 米贝节点分享) (2)
-  port: 11371
-  server: 151.244.213.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_caa83497
-  password: 'null'
+- name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_77b5350d
   port: 9002
-  server: 193.176.84.23
+  server: 193.176.84.32
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+- name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_0b5076bf
+  password: ''
+  port: 9002
+  server: 193.176.84.26
   skip-cert-verify: true
   tls: true
   type: http
-  username: 'null'
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
 - name: RO_speednode_0110
   password: None
   port: 9002
@@ -811,49 +602,206 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸 美国 | USA 3
-  server: 38.180.90.30
-  port: 443
-  type: vless
-  uuid: d2f54800-2f9d-47e8-b358-823db05b6fb4
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 8Z0uSEL6CB7SD8HA6wcWo5g5aFugYwaeO2E8uDA4mGU
-    short-id: '1f0edd3675488f96'
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇺🇸US_139|6.3MB/s|R002-260618 [2031b741041b]
+- name: RO_speednode_0096
   password: 'null'
   port: 9002
-  server: 138.199.35.206
+  server: 193.176.84.36
   skip-cert-verify: true
-  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
-- name: 🇺🇸US_2149|3.8MB/s|R002-260618 [430dc52727da]
-  port: 9002
-  server: 138.199.35.198
+- name: 🇵🇱 波兰 | POL 2
+  server: 82.41.162.158
+  port: 443
+  type: vless
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  tls: true
+  reality-opts:
+    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
+    short-id: 'c03a3603d7c73b68'
+  servername: 5852aax.pl7.fernpath.top
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /6f05d6ead046
+    host: 5852aax.pl7.fernpath.top
+    mode: auto
+  udp: true
+- name: D🔴🇺🇸hos[🤖💬🎮✈️]_dokng.com_fccd5dab
+  port: 7615
+  server: 47.90.206.169
   skip-cert-verify: true
-  sub_tag: R002-260618
+  tls: true
+  type: http
+- name: SG_speednode_0129
+  port: 443
+  server: 185.250.38.135
+  skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_e1a5b654
-  port: 25673
-  server: 137.175.82.44
+- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f
+  password: 'null'
+  port: 9002
+  server: 84.17.47.125
   skip-cert-verify: true
-  type: hysteria
-  up: '11'
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
   x-toolall-mihomo: true
+- name: US_speednode_0289
+  port: 443
+  server: 3.224.225.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: C🟠🇨🇿hos[🤖💬🧩🎵]_dokng.com_4ed6383e
+  password: None
+  port: 9443
+  server: 152.233.16.174
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: RO_speednode_0088
+  password: 'null'
+  port: 9002
+  server: 193.176.84.30
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: DE_speednode_0004
+  port: 443
+  server: 193.233.75.115
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0240
+  password: 'null'
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: RO_speednode_0097
+  password: None
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0252
+  password: None
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO_speednode_0120
+  password: 'null'
+  port: 9002
+  server: 193.176.84.16
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🔥Join+Telegram:@Farah_VPN🟣-W2ds
+  type: trojan
+  server: 66.163.127.225
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: cdn.indyourperfectremotetechjobfromthecomfortofhome.com
+  skip-cert-verify: false
+- name: RO_speednode_0107
+  port: 9002
+  server: 193.176.84.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_cf95381b
+  password: 'null'
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_bc940786
+  password: 'null'
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  sni: 138.199.35.197
+  tls: true
+  type: http
+  username: 'null'
+- name: US_speednode_0211
+  password: 'null'
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: 巴西(mibei77.com 米贝节点分享) (9)
+  port: 11371
+  server: 151.244.213.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: RO_speednode_0091
+  password: 'null'
+  port: 9002
+  server: 193.176.84.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: D🔴🇮🇩hos_dokng.com_46094f91
+  password: APJ7RmY9
+  port: 62000
+  server: 202.155.99.119
+  type: socks5
+  username: gebHTLF6
+- alterId: 0
+  cipher: auto
+  name: 🇧🇷 巴西 | BRA 6
+  port: 1270
+  server: 151.244.213.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_12ca5365
+  port: 9002
+  server: 193.176.84.34
+  skip-cert-verify: true
+  tls: true
+  type: http
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
@@ -867,93 +815,95 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_bc940786
+- name: RO_speednode_0086
   password: 'null'
   port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  sni: 138.199.35.197
-  tls: true
-  type: http
-  username: 'null'
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 巴西(mibei77.com 米贝节点分享) (11)
-  port: 11371
-  server: 151.244.213.24
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US_speednode_0229
-  password: 'null'
-  port: 9002
-  server: 138.199.35.210
+  server: 193.176.84.40
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '20'
-  name: D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_f77fd3a6
-  password: dongtaiwang.com
-  port: 25674
-  server: 38.174.184.195
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- name: US_speednode_0260
+- name: US_speednode_0190
   password: None
   port: 9002
-  server: 138.199.35.210
+  server: 138.199.35.202
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇺🇸US_1993|533KB/s|R002-260618 [03d2978930c1]
-  port: 9443
-  server: 149.102.227.91
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0206
-  password: None
-  port: 9002
-  server: 138.199.35.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: US_speednode_0259
+- name: US_speednode_0189
+  password: 'null'
   port: 9002
   server: 138.199.35.208
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇺🇸US_146|5.2MB/s|R002-260618 [5385a051842e]
+  username: 'null'
+- name: RO_speednode_0114
   password: 'null'
   port: 9002
-  server: 138.199.35.216
+  server: 193.176.84.32
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: NL_speednode_0061
+  port: 9002
+  server: 84.17.47.150
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0264
+  password: None
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 巴西(mibei77.com 米贝节点分享) (14)
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 151.244.213.25
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: RO_speednode_0112
+  port: 9002
+  server: 193.176.84.40
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_156|8.6MB/s|R002-260618 [6e8a0676eb8f]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.207
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
   username: 'null'
+- name: US_speednode_0193
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_3bb67d21
@@ -969,45 +919,34 @@ proxies:
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_fe94c29a
-  port: 25671
-  server: 137.175.82.41
+- name: US_speednode_0267
+  password: None
+  port: 9002
+  server: 138.199.35.208
   skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 巴西(mibei77.com 米贝节点分享) (9)
-  port: 11371
-  server: 151.244.213.42
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
   tls: true
-  type: vmess
+  type: http
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 巴西(mibei77.com 米贝节点分享) (6)
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 151.244.213.43
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
+- name: 🇺🇸US_134|6.2MB/s|R002-260618 [39054f90cbcc]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  sni: 138.199.35.202
+  sub_tag: R002-260618
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  username: 'null'
+- name: US_speednode_0261
+  password: 'null'
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 proxy-groups:
 - name: 节点选择
   type: select
@@ -1021,105 +960,105 @@ proxy-groups:
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
   - undefined - undefined - 2
-  - C🟠🇭🇰hos_dokng.com_77cc46e4
-  - undefined - undefined - 11
-  - undefined - undefined - 12
   - undefined - undefined - 5
+  - undefined - undefined - 4
+  - undefined - undefined - 12
   - undefined - undefined - 1
   - undefined - undefined - 6
-  - undefined - undefined - 4
+  - undefined - undefined - 8
+  - undefined - undefined - 11
+  - 🔥Join+Telegram:@Farah_VPN🟣-tDRF
+  - undefined - undefined - 7
   - undefined - undefined - 3
   - undefined - undefined - 9
   - undefined - undefined - 10
-  - 🔥Join+Telegram:@Farah_VPN🟣-SsKM
-  - undefined - undefined - 7
-  - undefined - undefined - 8
-  - 🔥Join+Telegram:@Farah_VPN🟣-6HVE
-  - GB英国(mibei77.com 米贝节点分享) (2)
-  - 🔥Join+Telegram:@Farah_VPN🟣-8QMu
-  - 🇩🇪DE_7|2.6MB/s
-  - 🇰🇷 韩国 | KOR 2
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG 2
-  - 🇧🇷BR_8|1.9MB/s
+  - 🇬🇧GB_87
+  - 🇺🇸US_315
+  - 🔥Join+Telegram:@Farah_VPN🟣-XYvy
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 巴西(mibei77.com 米贝节点分享) (15)
-  - 巴西(mibei77.com 米贝节点分享) (4)
-  - 🔥Join+Telegram:@Farah_VPN🟣-wIB6
-  - US_speednode_0199
-  - 巴西(mibei77.com 米贝节点分享) (8)
-  - B🟡🇻🇳bus_dokng.com_b7fbd102
-  - ProxyPool | 🇳🇱 荷兰 | NLD
-  - 🔥Join+Telegram:@Farah_VPN🟣-htlz
-  - 巴西(mibei77.com 米贝节点分享) (7)
-  - B🟡🇻🇳bus_dokng.com_c5a6feb6
-  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
-  - US_speednode_0277
-  - 🇺🇸 美国5|@ripaojiedian
+  - 🇮🇷IR_117
+  - 🇮🇷IR_130
+  - 🇮🇷IR_128
+  - 🇮🇷IR_132
+  - 🔥Join+Telegram:@Farah_VPN🟣-7Flr
+  - DE德国(mibei77.com 米贝节点分享) (7)
+  - 🇩🇪 德国 | DEU 14
+  - 🇵🇱 波兰 | POL 3
+  - 🇨🇭 瑞士 | CHE
+  - ProxyPool | 🇩🇪 德国 | DEU 2
+  - 🔥Join+Telegram:@Farah_VPN🟣-PX0t
   - A🟢🇻🇳res_dokng.com_527aaa07
-  - NL_speednode_0062
-  - 🇸🇬 新加坡 | SGP 2
-  - DE德国(mibei77.com 米贝节点分享) (10)
-  - 🇺🇸US_1721|545KB/s|R002-260618 [b8a3c5c15c6f]
-  - DE德国(mibei77.com 米贝节点分享) (14)
-  - 🔥Join+Telegram:@Farah_VPN🟣-EUVm
-  - 🇺🇸 US_282
-  - 🇯🇵JP_72|529KB/s|R002-260618 [fb9ff20d12c2]
-  - 🇺🇸US_1767|1.4MB/s|R002-260618 [52d5ec4afb4c]
-  - DE德国(mibei77.com 米贝节点分享) (11)
-  - 🇺🇸US_72|2.4MB/s|K001-260618 [e570d33fa903]
-  - NL_speednode_0068
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_7a217f0f
-  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f03b1640
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1db8b948
-  - FR_speednode_0020
-  - DE_speednode_0005
   - D🔴🇻🇳hos_dokng.com_11eacb89
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_9b0650db
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1616c85e
-  - NL_speednode_0061
+  - 🇦🇹 奥地利 | AUT
+  - 🇺🇸 美国5|@ripaojiedian
+  - ProxyPool | 🇪🇪 爱沙尼亚 | EST
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
+  - B🟡🇻🇳bus_dokng.com_c5a6feb6
+  - NL_speednode_0048
+  - 🇮🇹IT意大利
+  - DE德国(mibei77.com 米贝节点分享) (14)
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_6bf625b9
+  - 🇪🇸 西班牙 | ESP
+  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
+  - 🇺🇸US_1767|1.4MB/s|R002-260618 [52d5ec4afb4c]
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_7a217f0f
+  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_f53c6917
   - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_8d208906
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f4205fb0
-  - DK_speednode_0012
-  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_08e74764
-  - US_speednode_0290
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c2a23261
+  - 🇰🇷KR-158.247.253.243-3776
   - NL_speednode_0064
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_130517fb
-  - ProxyPool | 🇩🇪 德国 | DEU 7
-  - US_speednode_0286
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_4ba8c170
-  - U⚪🏳️ukn[🤖💬🔮🧩]_dokng.com_a9f4a826
-  - D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_0ef746f9
-  - D🔴🇺🇸hos[💬🔮🧩📺]_dokng.com_9a741d92
-  - 🇧🇷 巴西 | BRA-UbY1
-  - RO_speednode_0117
-  - 巴西(mibei77.com 米贝节点分享) (12)
-  - RO_speednode_0077
-  - 巴西(mibei77.com 米贝节点分享) (2)
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_caa83497
+  - NL_speednode_0068
+  - 🇺🇸US_1768|814KB/s|R002-260618 [f485c49773a6]
+  - DK_speednode_0009
+  - 🇺🇸US_1721|545KB/s|R002-260618 [b8a3c5c15c6f]
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636
+  - FR_speednode_0020
+  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f4205fb0
+  - NL_speednode_0067
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_b6064ee5
+  - 🔥Join+Telegram:@Farah_VPN🟣-E7ds
+  - DE_speednode_0005
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_77b5350d
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_0b5076bf
   - RO_speednode_0110
-  - 🇺🇸 美国 | USA 3
-  - 🇺🇸US_139|6.3MB/s|R002-260618 [2031b741041b]
-  - 🇺🇸US_2149|3.8MB/s|R002-260618 [430dc52727da]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_e1a5b654
-  - 巴西(mibei77.com 米贝节点分享) (5)
+  - RO_speednode_0096
+  - 🇵🇱 波兰 | POL 2
+  - D🔴🇺🇸hos[🤖💬🎮✈️]_dokng.com_fccd5dab
+  - SG_speednode_0129
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f
+  - US_speednode_0289
+  - C🟠🇨🇿hos[🤖💬🧩🎵]_dokng.com_4ed6383e
+  - RO_speednode_0088
+  - DE_speednode_0004
+  - US_speednode_0240
+  - RO_speednode_0097
+  - US_speednode_0252
+  - RO_speednode_0120
+  - 🔥Join+Telegram:@Farah_VPN🟣-W2ds
+  - RO_speednode_0107
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_cf95381b
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_bc940786
-  - 巴西(mibei77.com 米贝节点分享) (11)
-  - US_speednode_0229
-  - D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_f77fd3a6
-  - US_speednode_0260
-  - 🇺🇸US_1993|533KB/s|R002-260618 [03d2978930c1]
-  - US_speednode_0206
-  - US_speednode_0259
-  - 🇺🇸US_146|5.2MB/s|R002-260618 [5385a051842e]
-  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_3bb67d21
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_fe94c29a
+  - US_speednode_0211
   - 巴西(mibei77.com 米贝节点分享) (9)
-  - 巴西(mibei77.com 米贝节点分享) (6)
+  - RO_speednode_0091
+  - D🔴🇮🇩hos_dokng.com_46094f91
+  - 🇧🇷 巴西 | BRA 6
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_12ca5365
+  - 巴西(mibei77.com 米贝节点分享) (5)
+  - RO_speednode_0086
+  - US_speednode_0190
+  - US_speednode_0189
+  - RO_speednode_0114
+  - NL_speednode_0061
+  - US_speednode_0264
+  - 巴西(mibei77.com 米贝节点分享) (14)
+  - RO_speednode_0112
+  - 🇺🇸US_156|8.6MB/s|R002-260618 [6e8a0676eb8f]
+  - US_speednode_0193
+  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_3bb67d21
+  - US_speednode_0267
+  - 🇺🇸US_134|6.2MB/s|R002-260618 [39054f90cbcc]
+  - US_speednode_0261
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -1128,210 +1067,210 @@ proxy-groups:
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
   - undefined - undefined - 2
-  - C🟠🇭🇰hos_dokng.com_77cc46e4
-  - undefined - undefined - 11
-  - undefined - undefined - 12
   - undefined - undefined - 5
+  - undefined - undefined - 4
+  - undefined - undefined - 12
   - undefined - undefined - 1
   - undefined - undefined - 6
-  - undefined - undefined - 4
+  - undefined - undefined - 8
+  - undefined - undefined - 11
+  - 🔥Join+Telegram:@Farah_VPN🟣-tDRF
+  - undefined - undefined - 7
   - undefined - undefined - 3
   - undefined - undefined - 9
   - undefined - undefined - 10
-  - 🔥Join+Telegram:@Farah_VPN🟣-SsKM
-  - undefined - undefined - 7
-  - undefined - undefined - 8
-  - 🔥Join+Telegram:@Farah_VPN🟣-6HVE
-  - GB英国(mibei77.com 米贝节点分享) (2)
-  - 🔥Join+Telegram:@Farah_VPN🟣-8QMu
-  - 🇩🇪DE_7|2.6MB/s
-  - 🇰🇷 韩国 | KOR 2
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG 2
-  - 🇧🇷BR_8|1.9MB/s
+  - 🇬🇧GB_87
+  - 🇺🇸US_315
+  - 🔥Join+Telegram:@Farah_VPN🟣-XYvy
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 巴西(mibei77.com 米贝节点分享) (15)
-  - 巴西(mibei77.com 米贝节点分享) (4)
-  - 🔥Join+Telegram:@Farah_VPN🟣-wIB6
-  - US_speednode_0199
-  - 巴西(mibei77.com 米贝节点分享) (8)
-  - B🟡🇻🇳bus_dokng.com_b7fbd102
-  - ProxyPool | 🇳🇱 荷兰 | NLD
-  - 🔥Join+Telegram:@Farah_VPN🟣-htlz
-  - 巴西(mibei77.com 米贝节点分享) (7)
-  - B🟡🇻🇳bus_dokng.com_c5a6feb6
-  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
-  - US_speednode_0277
-  - 🇺🇸 美国5|@ripaojiedian
+  - 🇮🇷IR_117
+  - 🇮🇷IR_130
+  - 🇮🇷IR_128
+  - 🇮🇷IR_132
+  - 🔥Join+Telegram:@Farah_VPN🟣-7Flr
+  - DE德国(mibei77.com 米贝节点分享) (7)
+  - 🇩🇪 德国 | DEU 14
+  - 🇵🇱 波兰 | POL 3
+  - 🇨🇭 瑞士 | CHE
+  - ProxyPool | 🇩🇪 德国 | DEU 2
+  - 🔥Join+Telegram:@Farah_VPN🟣-PX0t
   - A🟢🇻🇳res_dokng.com_527aaa07
-  - NL_speednode_0062
-  - 🇸🇬 新加坡 | SGP 2
-  - DE德国(mibei77.com 米贝节点分享) (10)
-  - 🇺🇸US_1721|545KB/s|R002-260618 [b8a3c5c15c6f]
-  - DE德国(mibei77.com 米贝节点分享) (14)
-  - 🔥Join+Telegram:@Farah_VPN🟣-EUVm
-  - 🇺🇸 US_282
-  - 🇯🇵JP_72|529KB/s|R002-260618 [fb9ff20d12c2]
-  - 🇺🇸US_1767|1.4MB/s|R002-260618 [52d5ec4afb4c]
-  - DE德国(mibei77.com 米贝节点分享) (11)
-  - 🇺🇸US_72|2.4MB/s|K001-260618 [e570d33fa903]
-  - NL_speednode_0068
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_7a217f0f
-  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f03b1640
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1db8b948
-  - FR_speednode_0020
-  - DE_speednode_0005
   - D🔴🇻🇳hos_dokng.com_11eacb89
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_9b0650db
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1616c85e
-  - NL_speednode_0061
+  - 🇦🇹 奥地利 | AUT
+  - 🇺🇸 美国5|@ripaojiedian
+  - ProxyPool | 🇪🇪 爱沙尼亚 | EST
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
+  - B🟡🇻🇳bus_dokng.com_c5a6feb6
+  - NL_speednode_0048
+  - 🇮🇹IT意大利
+  - DE德国(mibei77.com 米贝节点分享) (14)
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_6bf625b9
+  - 🇪🇸 西班牙 | ESP
+  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
+  - 🇺🇸US_1767|1.4MB/s|R002-260618 [52d5ec4afb4c]
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_7a217f0f
+  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_f53c6917
   - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_8d208906
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f4205fb0
-  - DK_speednode_0012
-  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_08e74764
-  - US_speednode_0290
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c2a23261
+  - 🇰🇷KR-158.247.253.243-3776
   - NL_speednode_0064
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_130517fb
-  - ProxyPool | 🇩🇪 德国 | DEU 7
-  - US_speednode_0286
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_4ba8c170
-  - U⚪🏳️ukn[🤖💬🔮🧩]_dokng.com_a9f4a826
-  - D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_0ef746f9
-  - D🔴🇺🇸hos[💬🔮🧩📺]_dokng.com_9a741d92
-  - 🇧🇷 巴西 | BRA-UbY1
-  - RO_speednode_0117
-  - 巴西(mibei77.com 米贝节点分享) (12)
-  - RO_speednode_0077
-  - 巴西(mibei77.com 米贝节点分享) (2)
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_caa83497
+  - NL_speednode_0068
+  - 🇺🇸US_1768|814KB/s|R002-260618 [f485c49773a6]
+  - DK_speednode_0009
+  - 🇺🇸US_1721|545KB/s|R002-260618 [b8a3c5c15c6f]
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636
+  - FR_speednode_0020
+  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f4205fb0
+  - NL_speednode_0067
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_b6064ee5
+  - 🔥Join+Telegram:@Farah_VPN🟣-E7ds
+  - DE_speednode_0005
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_77b5350d
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_0b5076bf
   - RO_speednode_0110
-  - 🇺🇸 美国 | USA 3
-  - 🇺🇸US_139|6.3MB/s|R002-260618 [2031b741041b]
-  - 🇺🇸US_2149|3.8MB/s|R002-260618 [430dc52727da]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_e1a5b654
-  - 巴西(mibei77.com 米贝节点分享) (5)
+  - RO_speednode_0096
+  - 🇵🇱 波兰 | POL 2
+  - D🔴🇺🇸hos[🤖💬🎮✈️]_dokng.com_fccd5dab
+  - SG_speednode_0129
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f
+  - US_speednode_0289
+  - C🟠🇨🇿hos[🤖💬🧩🎵]_dokng.com_4ed6383e
+  - RO_speednode_0088
+  - DE_speednode_0004
+  - US_speednode_0240
+  - RO_speednode_0097
+  - US_speednode_0252
+  - RO_speednode_0120
+  - 🔥Join+Telegram:@Farah_VPN🟣-W2ds
+  - RO_speednode_0107
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_cf95381b
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_bc940786
-  - 巴西(mibei77.com 米贝节点分享) (11)
-  - US_speednode_0229
-  - D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_f77fd3a6
-  - US_speednode_0260
-  - 🇺🇸US_1993|533KB/s|R002-260618 [03d2978930c1]
-  - US_speednode_0206
-  - US_speednode_0259
-  - 🇺🇸US_146|5.2MB/s|R002-260618 [5385a051842e]
-  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_3bb67d21
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_fe94c29a
+  - US_speednode_0211
   - 巴西(mibei77.com 米贝节点分享) (9)
-  - 巴西(mibei77.com 米贝节点分享) (6)
+  - RO_speednode_0091
+  - D🔴🇮🇩hos_dokng.com_46094f91
+  - 🇧🇷 巴西 | BRA 6
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_12ca5365
+  - 巴西(mibei77.com 米贝节点分享) (5)
+  - RO_speednode_0086
+  - US_speednode_0190
+  - US_speednode_0189
+  - RO_speednode_0114
+  - NL_speednode_0061
+  - US_speednode_0264
+  - 巴西(mibei77.com 米贝节点分享) (14)
+  - RO_speednode_0112
+  - 🇺🇸US_156|8.6MB/s|R002-260618 [6e8a0676eb8f]
+  - US_speednode_0193
+  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_3bb67d21
+  - US_speednode_0267
+  - 🇺🇸US_134|6.2MB/s|R002-260618 [39054f90cbcc]
+  - US_speednode_0261
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
   - undefined - undefined - 2
-  - C🟠🇭🇰hos_dokng.com_77cc46e4
-  - undefined - undefined - 11
-  - undefined - undefined - 12
   - undefined - undefined - 5
+  - undefined - undefined - 4
+  - undefined - undefined - 12
   - undefined - undefined - 1
   - undefined - undefined - 6
-  - undefined - undefined - 4
+  - undefined - undefined - 8
+  - undefined - undefined - 11
+  - 🔥Join+Telegram:@Farah_VPN🟣-tDRF
+  - undefined - undefined - 7
   - undefined - undefined - 3
   - undefined - undefined - 9
   - undefined - undefined - 10
-  - 🔥Join+Telegram:@Farah_VPN🟣-SsKM
-  - undefined - undefined - 7
-  - undefined - undefined - 8
-  - 🔥Join+Telegram:@Farah_VPN🟣-6HVE
-  - GB英国(mibei77.com 米贝节点分享) (2)
-  - 🔥Join+Telegram:@Farah_VPN🟣-8QMu
-  - 🇩🇪DE_7|2.6MB/s
-  - 🇰🇷 韩国 | KOR 2
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG 2
-  - 🇧🇷BR_8|1.9MB/s
+  - 🇬🇧GB_87
+  - 🇺🇸US_315
+  - 🔥Join+Telegram:@Farah_VPN🟣-XYvy
   - D🔴🇺🇸hos[🐙]_dokng.com_4e17894f
-  - 巴西(mibei77.com 米贝节点分享) (15)
-  - 巴西(mibei77.com 米贝节点分享) (4)
-  - 🔥Join+Telegram:@Farah_VPN🟣-wIB6
-  - US_speednode_0199
-  - 巴西(mibei77.com 米贝节点分享) (8)
-  - B🟡🇻🇳bus_dokng.com_b7fbd102
-  - ProxyPool | 🇳🇱 荷兰 | NLD
-  - 🔥Join+Telegram:@Farah_VPN🟣-htlz
-  - 巴西(mibei77.com 米贝节点分享) (7)
-  - B🟡🇻🇳bus_dokng.com_c5a6feb6
-  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
-  - US_speednode_0277
-  - 🇺🇸 美国5|@ripaojiedian
+  - 🇮🇷IR_117
+  - 🇮🇷IR_130
+  - 🇮🇷IR_128
+  - 🇮🇷IR_132
+  - 🔥Join+Telegram:@Farah_VPN🟣-7Flr
+  - DE德国(mibei77.com 米贝节点分享) (7)
+  - 🇩🇪 德国 | DEU 14
+  - 🇵🇱 波兰 | POL 3
+  - 🇨🇭 瑞士 | CHE
+  - ProxyPool | 🇩🇪 德国 | DEU 2
+  - 🔥Join+Telegram:@Farah_VPN🟣-PX0t
   - A🟢🇻🇳res_dokng.com_527aaa07
-  - NL_speednode_0062
-  - 🇸🇬 新加坡 | SGP 2
-  - DE德国(mibei77.com 米贝节点分享) (10)
-  - 🇺🇸US_1721|545KB/s|R002-260618 [b8a3c5c15c6f]
-  - DE德国(mibei77.com 米贝节点分享) (14)
-  - 🔥Join+Telegram:@Farah_VPN🟣-EUVm
-  - 🇺🇸 US_282
-  - 🇯🇵JP_72|529KB/s|R002-260618 [fb9ff20d12c2]
-  - 🇺🇸US_1767|1.4MB/s|R002-260618 [52d5ec4afb4c]
-  - DE德国(mibei77.com 米贝节点分享) (11)
-  - 🇺🇸US_72|2.4MB/s|K001-260618 [e570d33fa903]
-  - NL_speednode_0068
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_7a217f0f
-  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f03b1640
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1db8b948
-  - FR_speednode_0020
-  - DE_speednode_0005
   - D🔴🇻🇳hos_dokng.com_11eacb89
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_9b0650db
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_1616c85e
-  - NL_speednode_0061
+  - 🇦🇹 奥地利 | AUT
+  - 🇺🇸 美国5|@ripaojiedian
+  - ProxyPool | 🇪🇪 爱沙尼亚 | EST
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5a16ef58
+  - B🟡🇻🇳bus_dokng.com_c5a6feb6
+  - NL_speednode_0048
+  - 🇮🇹IT意大利
+  - DE德国(mibei77.com 米贝节点分享) (14)
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_6bf625b9
+  - 🇪🇸 西班牙 | ESP
+  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
+  - 🇺🇸US_1767|1.4MB/s|R002-260618 [52d5ec4afb4c]
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_7a217f0f
+  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_f53c6917
   - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_8d208906
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f4205fb0
-  - DK_speednode_0012
-  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_08e74764
-  - US_speednode_0290
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_c2a23261
+  - 🇰🇷KR-158.247.253.243-3776
   - NL_speednode_0064
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_130517fb
-  - ProxyPool | 🇩🇪 德国 | DEU 7
-  - US_speednode_0286
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_4ba8c170
-  - U⚪🏳️ukn[🤖💬🔮🧩]_dokng.com_a9f4a826
-  - D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_0ef746f9
-  - D🔴🇺🇸hos[💬🔮🧩📺]_dokng.com_9a741d92
-  - 🇧🇷 巴西 | BRA-UbY1
-  - RO_speednode_0117
-  - 巴西(mibei77.com 米贝节点分享) (12)
-  - RO_speednode_0077
-  - 巴西(mibei77.com 米贝节点分享) (2)
-  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_caa83497
+  - NL_speednode_0068
+  - 🇺🇸US_1768|814KB/s|R002-260618 [f485c49773a6]
+  - DK_speednode_0009
+  - 🇺🇸US_1721|545KB/s|R002-260618 [b8a3c5c15c6f]
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f6303636
+  - FR_speednode_0020
+  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f4205fb0
+  - NL_speednode_0067
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_b6064ee5
+  - 🔥Join+Telegram:@Farah_VPN🟣-E7ds
+  - DE_speednode_0005
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_77b5350d
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_0b5076bf
   - RO_speednode_0110
-  - 🇺🇸 美国 | USA 3
-  - 🇺🇸US_139|6.3MB/s|R002-260618 [2031b741041b]
-  - 🇺🇸US_2149|3.8MB/s|R002-260618 [430dc52727da]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_e1a5b654
-  - 巴西(mibei77.com 米贝节点分享) (5)
+  - RO_speednode_0096
+  - 🇵🇱 波兰 | POL 2
+  - D🔴🇺🇸hos[🤖💬🎮✈️]_dokng.com_fccd5dab
+  - SG_speednode_0129
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_2e05780f
+  - US_speednode_0289
+  - C🟠🇨🇿hos[🤖💬🧩🎵]_dokng.com_4ed6383e
+  - RO_speednode_0088
+  - DE_speednode_0004
+  - US_speednode_0240
+  - RO_speednode_0097
+  - US_speednode_0252
+  - RO_speednode_0120
+  - 🔥Join+Telegram:@Farah_VPN🟣-W2ds
+  - RO_speednode_0107
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_cf95381b
   - D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_bc940786
-  - 巴西(mibei77.com 米贝节点分享) (11)
-  - US_speednode_0229
-  - D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_f77fd3a6
-  - US_speednode_0260
-  - 🇺🇸US_1993|533KB/s|R002-260618 [03d2978930c1]
-  - US_speednode_0206
-  - US_speednode_0259
-  - 🇺🇸US_146|5.2MB/s|R002-260618 [5385a051842e]
-  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_3bb67d21
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_fe94c29a
+  - US_speednode_0211
   - 巴西(mibei77.com 米贝节点分享) (9)
-  - 巴西(mibei77.com 米贝节点分享) (6)
+  - RO_speednode_0091
+  - D🔴🇮🇩hos_dokng.com_46094f91
+  - 🇧🇷 巴西 | BRA 6
+  - D🔴🇷🇴hos[🤖💬🔮🧩]_dokng.com_12ca5365
+  - 巴西(mibei77.com 米贝节点分享) (5)
+  - RO_speednode_0086
+  - US_speednode_0190
+  - US_speednode_0189
+  - RO_speednode_0114
+  - NL_speednode_0061
+  - US_speednode_0264
+  - 巴西(mibei77.com 米贝节点分享) (14)
+  - RO_speednode_0112
+  - 🇺🇸US_156|8.6MB/s|R002-260618 [6e8a0676eb8f]
+  - US_speednode_0193
+  - A🟢🇧🇷res[🤖💬🧩🎵]_dokng.com_3bb67d21
+  - US_speednode_0267
+  - 🇺🇸US_134|6.2MB/s|R002-260618 [39054f90cbcc]
+  - US_speednode_0261
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

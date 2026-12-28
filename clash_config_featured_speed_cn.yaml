@@ -32,7 +32,35 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🔥Join+Telegram:@Farah_VPN🟣-7Vh8
+- name: 🇩🇪DE_18|3.2MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
+  password: ''
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
+  password: ''
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🔥Join+Telegram:@Farah_VPN🟣-QwSM
   type: vmess
   server: 120.48.133.162
   port: 10086
@@ -58,7 +86,10 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-7Vh8
+  - 🇩🇪DE_18|3.2MB/s
+  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
+  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
+  - 🔥Join+Telegram:@Farah_VPN🟣-QwSM
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -66,13 +97,19 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-7Vh8
+  - 🇩🇪DE_18|3.2MB/s
+  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
+  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
+  - 🔥Join+Telegram:@Farah_VPN🟣-QwSM
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-7Vh8
+  - 🇩🇪DE_18|3.2MB/s
+  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
+  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
+  - 🔥Join+Telegram:@Farah_VPN🟣-QwSM
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

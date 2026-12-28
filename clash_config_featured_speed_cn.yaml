@@ -32,25 +32,31 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🇩🇪DE_18|3.2MB/s
-  password: 'null'
+- name: C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284bd
   port: 443
-  server: 172.64.68.89
+  server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
-  username: 'null'
-- name: 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  password: ''
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇵🇱PL_2|1.2MB/s
+  network: xhttp
+  port: 2053
+  server: 179.253.95.154
+  servername: streamlive.portal-guard.com
   tls: true
-  type: http
+  type: vless
   udp: true
-  username: ''
-- name: 🔥Join+Telegram:@Farah_VPN🟣-QwSM
+  uuid: 786a8581-f9a3-4511-826f-8de315de4e52
+  xhttp-opts:
+    host: streamlive.portal-guard.com
+    mode: auto
+    path: /assets/stream-7e92c4/
+  xudp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-jrwK
   type: vmess
   server: 120.48.133.162
   port: 10086
@@ -76,9 +82,9 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇩🇪DE_18|3.2MB/s
-  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  - 🔥Join+Telegram:@Farah_VPN🟣-QwSM
+  - C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284bd
+  - 🇵🇱PL_2|1.2MB/s
+  - 🔥Join+Telegram:@Farah_VPN🟣-jrwK
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -86,17 +92,17 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇩🇪DE_18|3.2MB/s
-  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  - 🔥Join+Telegram:@Farah_VPN🟣-QwSM
+  - C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284bd
+  - 🇵🇱PL_2|1.2MB/s
+  - 🔥Join+Telegram:@Farah_VPN🟣-jrwK
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🇩🇪DE_18|3.2MB/s
-  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  - 🔥Join+Telegram:@Farah_VPN🟣-QwSM
+  - C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284bd
+  - 🇵🇱PL_2|1.2MB/s
+  - 🔥Join+Telegram:@Farah_VPN🟣-jrwK
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

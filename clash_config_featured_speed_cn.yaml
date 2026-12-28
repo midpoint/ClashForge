@@ -32,6 +32,14 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
+- name: 🇩🇪DE_18|3.2MB/s
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 - name: 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
   password: ''
   port: 443
@@ -42,17 +50,20 @@ proxies:
   type: http
   udp: true
   username: ''
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 5
-  port: 1270
-  server: 64.204.147.134
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-QwSM
   type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 120.48.133.162
+  port: 10086
+  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
+  alterId: 0
+  cipher: auto
+  network: ws
+  tls: false
+  sni: ''
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
 proxy-groups:
 - name: 节点选择
   type: select
@@ -65,8 +76,9 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
+  - 🇩🇪DE_18|3.2MB/s
   - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  - 🇩🇪 德国 | DEU 5
+  - 🔥Join+Telegram:@Farah_VPN🟣-QwSM
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -74,15 +86,17 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
+  - 🇩🇪DE_18|3.2MB/s
   - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  - 🇩🇪 德国 | DEU 5
+  - 🔥Join+Telegram:@Farah_VPN🟣-QwSM
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
+  - 🇩🇪DE_18|3.2MB/s
   - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  - 🇩🇪 德国 | DEU 5
+  - 🔥Join+Telegram:@Farah_VPN🟣-QwSM
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

@@ -32,33 +32,6 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🇭🇰HK_105
-  type: ss
-  server: 103.149.182.158
-  port: 8388
-  cipher: chacha20-ietf
-  password: asd123456
-  udp: true
-- name: D🔴🇰🇷hos_dokng.com_e6634bb5
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇪🇪 爱沙尼亚 | EST #1'
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  servername: ee3.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
 - name: 🔥Join+Telegram:@Farah_VPN🟣-qFIE
   type: vmess
   server: 120.48.133.162
@@ -85,9 +58,6 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇭🇰HK_105
-  - D🔴🇰🇷hos_dokng.com_e6634bb5
-  - '🇪🇪 爱沙尼亚 | EST #1'
   - 🔥Join+Telegram:@Farah_VPN🟣-qFIE
   url: http://www.gstatic.com/generate_204
   interval: 300
@@ -96,18 +66,12 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇭🇰HK_105
-  - D🔴🇰🇷hos_dokng.com_e6634bb5
-  - '🇪🇪 爱沙尼亚 | EST #1'
   - 🔥Join+Telegram:@Farah_VPN🟣-qFIE
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🇭🇰HK_105
-  - D🔴🇰🇷hos_dokng.com_e6634bb5
-  - '🇪🇪 爱沙尼亚 | EST #1'
   - 🔥Join+Telegram:@Farah_VPN🟣-qFIE
 rules:
 - DOMAIN,app.adjust.com,DIRECT

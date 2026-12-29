@@ -32,20 +32,42 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🔥Join+Telegram:@Farah_VPN🟣-qFIE
+- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
+  password: 'null'
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284bd
+  port: 443
+  server: 18.182.134.122
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🔥Join+Telegram:@Farah_VPN🟣-q0wU
   type: vmess
-  server: 120.48.133.162
-  port: 10086
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
+  server: 188.40.20.154
+  port: 443
+  uuid: e265efc4-9000-4167-9641-151bf3876f2d
   alterId: 0
   cipher: auto
-  network: ws
+  network: tcp
   tls: false
   sni: ''
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
+  ws-opts: {}
+- name: 日本 - 东京 - 1
+  server: 8.216.7.48
+  type: ss
+  country: 🇯🇵JP
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  delay: 171
 proxy-groups:
 - name: 节点选择
   type: select
@@ -58,7 +80,10 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-qFIE
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
+  - C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284bd
+  - 🔥Join+Telegram:@Farah_VPN🟣-q0wU
+  - 日本 - 东京 - 1
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -66,13 +91,19 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-qFIE
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
+  - C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284bd
+  - 🔥Join+Telegram:@Farah_VPN🟣-q0wU
+  - 日本 - 东京 - 1
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🔥Join+Telegram:@Farah_VPN🟣-qFIE
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
+  - C🟠🇯🇵hos[🤖🎞️🐙]_dokng.com_11b284bd
+  - 🔥Join+Telegram:@Farah_VPN🟣-q0wU
+  - 日本 - 东京 - 1
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

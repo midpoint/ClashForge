@@ -32,16 +32,51 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5ff8f0c1
+- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
   password: 'null'
   port: 443
-  server: 185.140.209.235
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9513c3ec
+  password: 'null'
+  port: 443
+  server: 172.64.69.89
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   username: 'null'
   x-toolall-mihomo: true
+- name: 🇩🇪 德国 | DEU 12
+  server: 144.31.150.19
+  port: 443
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: '56cf3d9448b626bf'
+  servername: fi-outgress.cdn.msemse.ru
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
+  password: ''
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
 proxy-groups:
 - name: 节点选择
   type: select
@@ -54,7 +89,10 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5ff8f0c1
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9513c3ec
+  - 🇩🇪 德国 | DEU 12
+  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -62,13 +100,19 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5ff8f0c1
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9513c3ec
+  - 🇩🇪 德国 | DEU 12
+  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5ff8f0c1
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9513c3ec
+  - 🇩🇪 德国 | DEU 12
+  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

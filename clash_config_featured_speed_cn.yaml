@@ -32,91 +32,16 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
-- name: 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  password: ''
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
-  password: ''
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 🇯🇵JP_87|546KB/s|B004-260618 [48f9d6ca7d0b]
-  password: ZWCdC3C1
-  port: 42000
-  server: 103.248.150.166
-  skip-cert-verify: true
-  sub_tag: B004-260618
-  type: socks5
-  udp: true
-  username: x0dM1dTw
-- name: 🇯🇵JP_72|529KB/s|R002-260618 [fb9ff20d12c2]
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  sub_tag: R002-260618
-  type: socks5
-  udp: true
-  username: paZFN3JA
-- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
+- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5ff8f0c1
   password: 'null'
   port: 443
-  server: 172.64.68.89
+  server: 185.140.209.235
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
   type: http
   udp: true
   username: 'null'
   x-toolall-mihomo: true
-- name: NL_speednode_0064
-  password: None
-  port: 9002
-  server: 84.17.47.146
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_6639edfc
-  port: 443
-  server: 51.15.24.45
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🔥Join+Telegram:@Farah_VPN🟣-faEJ
-  type: vmess
-  server: 120.48.133.162
-  port: 10086
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: false
-  sni: ''
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- name: NL_speednode_0062
-  password: 'null'
-  port: 9002
-  server: 84.17.47.150
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
 proxy-groups:
 - name: 节点选择
   type: select
@@ -129,15 +54,7 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
-  - 🇯🇵JP_87|546KB/s|B004-260618 [48f9d6ca7d0b]
-  - 🇯🇵JP_72|529KB/s|R002-260618 [fb9ff20d12c2]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
-  - NL_speednode_0064
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_6639edfc
-  - 🔥Join+Telegram:@Farah_VPN🟣-faEJ
-  - NL_speednode_0062
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5ff8f0c1
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -145,29 +62,13 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
-  - 🇯🇵JP_87|546KB/s|B004-260618 [48f9d6ca7d0b]
-  - 🇯🇵JP_72|529KB/s|R002-260618 [fb9ff20d12c2]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
-  - NL_speednode_0064
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_6639edfc
-  - 🔥Join+Telegram:@Farah_VPN🟣-faEJ
-  - NL_speednode_0062
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5ff8f0c1
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
-  - 🇯🇵JP_87|546KB/s|B004-260618 [48f9d6ca7d0b]
-  - 🇯🇵JP_72|529KB/s|R002-260618 [fb9ff20d12c2]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
-  - NL_speednode_0064
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_6639edfc
-  - 🔥Join+Telegram:@Farah_VPN🟣-faEJ
-  - NL_speednode_0062
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_5ff8f0c1
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

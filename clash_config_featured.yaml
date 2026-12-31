@@ -33,34 +33,10 @@ dns:
     - 0.0.0.0/32
 proxies:
 - cipher: aes-256-gcm
-  name: 🇺🇸US_1683|2.0MB/s|A004-260618 [6a453ecf8ba7]
+  name: 🇺🇸US_1691|2.4MB/s|A004-260618 [5b69fddc9d70]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 173.232.201.54
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2049|2.5MB/s|A004-260618 [a99b581863e1]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.201.9
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_403|2.3MB/s|F003-260618 [c5861f9ce24a]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.86.50.9
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1707|2.4MB/s|A004-260618 [510b45320272]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.201.36
+  server: 173.232.201.27
   sub_tag: A004-260618
   type: ss
   udp: true
@@ -73,6 +49,14 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
+  name: 🇺🇸US_403|2.3MB/s|F003-260618 [c5861f9ce24a]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.86.50.9
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: 🇺🇸US_402|2.4MB/s|F003-260618 [1872e5210ed6]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -80,21 +64,14 @@ proxies:
   sub_tag: F003-260618
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_982|2.0MB/s|A004-260618 [452c222db4ef]
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 173.232.201.62
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1683|2.0MB/s|A004-260618 [6a453ecf8ba7]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.201.54
   sub_tag: A004-260618
-  tls: true
-  type: vmess
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - alterId: 0
   cipher: auto
   name: 🇺🇸US_2136|2.0MB/s|A004-260618 [3a80cba773df]
@@ -110,6 +87,14 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_2093|1.6MB/s|M003-260806 [ed2c0fcfa6f8]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 15.204.108.116
+  sub_tag: M003-260806
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇺🇸US_1216|2.1MB/s|A004-260618 [0b2d8ca3a7a8]
@@ -125,14 +110,6 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2094|2.3MB/s|M003-260806 [1b942d375ea7]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.204.108.134
-  sub_tag: M003-260806
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: 🇺🇸US_1695|2.0MB/s|A004-260618 [1e04e80579ca]
@@ -156,6 +133,74 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_1034|2.0MB/s|A004-260618 [27929a179c12]
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 173.232.201.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_1621|1.7MB/s|A004-260618 [3408ad130493]
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 173.232.201.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_982|2.0MB/s|A004-260618 [452c222db4ef]
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 173.232.201.62
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1707|2.4MB/s|A004-260618 [510b45320272]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.201.36
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_1689|1.6MB/s|A004-260618 [8efe463ca7c3]
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 45.86.50.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - cipher: aes-256-gcm
   name: 🇺🇸US_797|2.9MB/s|F003-260618 [e0dba468839e]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -165,11 +210,11 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_2093|1.6MB/s|M003-260806 [ed2c0fcfa6f8]
+  name: 🇺🇸US_255|2.4MB/s|A001-260618 [39b018df1707]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 15.204.108.116
-  sub_tag: M003-260806
+  server: 15.204.106.165
+  sub_tag: A001-260618
   type: ss
   udp: true
 - alterId: 0
@@ -188,79 +233,11 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_255|2.4MB/s|A001-260618 [39b018df1707]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.204.106.165
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: 🇺🇸US_422|2.7MB/s|F003-260618 [c130680084da]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 15.204.106.185
   sub_tag: F003-260618
-  type: ss
-  udp: true
-- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_c22e83dc
-  password: 'null'
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- name: 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  password: ''
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_1689|1.6MB/s|A004-260618 [8efe463ca7c3]
-  network: raw
-  packet-encoding: xudp
-  port: 1270
-  server: 45.86.50.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-  x-toolall-mihomo: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1691|2.4MB/s|A004-260618 [5b69fddc9d70]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.201.27
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2092|2.9MB/s|M003-260806 [ad5603279a74]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.204.107.31
-  sub_tag: M003-260806
   type: ss
   udp: true
 - alterId: 0
@@ -278,145 +255,36 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_2092|2.9MB/s|M003-260806 [ad5603279a74]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 15.204.107.31
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_2188|2.1MB/s|M003-260806 [513950967062]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 15.204.106.176
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_2094|2.3MB/s|M003-260806 [1b942d375ea7]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 15.204.108.134
+  sub_tag: M003-260806
+  type: ss
+  udp: true
 - cipher: rc4-md5
   name: 🇺🇸US_74|3.8MB/s|M003-260806 [c5a271f33ae8]
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 107.155.57.11
   sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1684|2.5MB/s|A004-260618 [19128158ecb6]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.252.128.9
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
-  password: ''
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 🇺🇸US_353
-  type: ss
-  server: 172.252.128.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_930|3.5MB/s|A004-260618 [e532073a5a93]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.86.49.18
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 🇺🇸US_16|3.4MB/s|M003-260806 [112d3ee5d9f2]
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 107.155.57.51
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_521|2.4MB/s|A004-260618 [1e7add4acaf0]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.61.58
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_575|3.0MB/s|B007-260618 [e1289b0a45e0]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.86.49.9
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_817|2.7MB/s|M003-260806 [154aaedcd797]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 169.197.142.84
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_1621|1.7MB/s|A004-260618 [3408ad130493]
-  network: raw
-  packet-encoding: xudp
-  port: 1270
-  server: 173.232.201.26
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1004|1.3MB/s|M003-260806 [c536623bf86e]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.61.163
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_421|2.5MB/s|F003-260618 [08cb9a6a8fd9]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.61.6
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2095|3.0MB/s|M003-260806 [5eecfd16b4f6]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.61.232
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: CF官方优选10
-  server: 172.67.154.61
-  port: 2083
-  type: vless
-  uuid: 5954d46d-4a5b-404f-8fb2-5deb43d24a6a
-  tls: true
-  skip-cert-verify: false
-  servername: myfire.midpoint-e55.workers.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: myfire.midpoint-e55.workers.dev
-- name: 🏁 ZZ_382
-  type: ss
-  server: 169.197.142.68
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1081|2.9MB/s|F003-260618 [20116780cc04]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 169.197.142.38
-  sub_tag: F003-260618
   type: ss
   udp: true
 - cipher: rc4-md5
@@ -435,36 +303,12 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_472|2.0MB/s|F003-260618 [97223ad3f19c]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.61.61
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2189|1.9MB/s|M003-260806 [a8ba2b11f0b4]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 169.197.142.136
+- cipher: rc4-md5
+  name: 🇺🇸US_16|3.4MB/s|M003-260806 [112d3ee5d9f2]
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 107.155.57.51
   sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1700|2.3MB/s|A004-260618 [45f81cbf04ea]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 169.197.142.21
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_841|2.8MB/s|A004-260618 [1e3fada6f30d]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.61.111
-  sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -475,12 +319,52 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-wayp
+- cipher: aes-256-gcm
+  name: 🇺🇸US_930|3.5MB/s|A004-260618 [e532073a5a93]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.86.49.18
+  sub_tag: A004-260618
   type: ss
-  server: 43.173.115.131
-  port: 36666
-  cipher: chacha20-ietf-poly1305
-  password: I1NdqCK5wP7UC4Md4aRp
+  udp: true
+- name: 🇺🇸US_307
+  type: ss
+  server: 172.252.128.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1081|2.9MB/s|F003-260618 [20116780cc04]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.142.38
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_472|2.0MB/s|F003-260618 [97223ad3f19c]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.61.61
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_817|2.7MB/s|M003-260806 [154aaedcd797]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.142.84
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1684|2.5MB/s|A004-260618 [19128158ecb6]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.252.128.9
+  sub_tag: A004-260618
+  type: ss
   udp: true
 - cipher: aes-256-gcm
   name: 🇺🇸US_414|2.7MB/s|F003-260618 [e0980f44bacf]
@@ -498,20 +382,14 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: CF官方优选14
-  server: 162.159.152.237
-  port: 2053
-  type: vless
-  uuid: 5954d46d-4a5b-404f-8fb2-5deb43d24a6a
-  tls: true
-  skip-cert-verify: false
-  servername: myfire.midpoint-e55.workers.dev
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: myfire.midpoint-e55.workers.dev
+- cipher: aes-256-gcm
+  name: 🇺🇸US_841|2.8MB/s|A004-260618 [1e3fada6f30d]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.61.111
+  sub_tag: A004-260618
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: 🇺🇸US_527|2.4MB/s|A004-260618 [45722f71c012]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -528,69 +406,87 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: CF官方优选7-kXW9
+  server: 172.66.1.125
+  port: 2053
+  type: vless
+  uuid: 5954d46d-4a5b-404f-8fb2-5deb43d24a6a
+  tls: true
+  skip-cert-verify: false
+  servername: myfire.midpoint-e55.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: myfire.midpoint-e55.workers.dev
 - cipher: aes-256-gcm
-  name: 🇺🇸US_612|2.9MB/s|A004-260618 [654a52d54955]
+  name: 🇺🇸US_2189|1.9MB/s|M003-260806 [a8ba2b11f0b4]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.102.31.194
+  server: 169.197.142.136
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1004|1.3MB/s|M003-260806 [c536623bf86e]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.61.163
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: 🇬🇧GB_71
+  type: ss
+  server: 185.122.130.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1722|5.5MB/s|A004-260618 [93666fe5cc65]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.43.206.27
   sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_611|2.9MB/s|A004-260618 [d95848acb804]
+  name: 🇺🇸US_2101|2.8MB/s|M003-260806 [af273c6627ee]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 185.242.5.122
-  sub_tag: A004-260618
+  server: 45.43.206.99
+  sub_tag: M003-260806
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_1723|5.2MB/s|A004-260618 [f06675b9ae4d]
+  name: 🇺🇸US_604|2.9MB/s|A004-260618 [b269d6e2a228]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.43.206.45
+  server: 185.242.5.114
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: 🇬🇧GB_68
+- cipher: rc4-md5
+  name: 🇺🇸US_23|1.7MB/s|M003-260806 [bc724f43fdee]
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 138.199.43.159
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: 🇬🇧GB_52
   type: ss
   server: 185.122.130.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🏁 ZZ_383
-  type: vmess
-  server: 169.197.142.22
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  network: raw
-  tls: false
-  sni: ''
-  ws-opts: {}
 - cipher: aes-256-gcm
-  name: 🇺🇸US_610|2.8MB/s|A004-260618 [0a8e8d20e3ab]
+  name: 🇺🇸US_601|2.3MB/s|A004-260618 [6379aa53536e]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 37.120.147.10
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2025|2.8MB/s|A004-260618 [5cfd273a929f]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.126.192.9
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1318|4.2MB/s|A004-260618 [633d5911d620]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.43.206.18
+  server: 79.110.53.18
   sub_tag: A004-260618
   type: ss
   udp: true
@@ -603,34 +499,302 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_2021|4.1MB/s|A004-260618 [8297101ee390]
+  name: 🇺🇸US_2035|3.4MB/s|A004-260618 [8657dc9e1d42]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.43.192.54
+  server: 45.43.192.36
   sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_48|1.9MB/s|A001-260618 [91e47e1378aa]
+  name: 🇺🇸US_2002|4.7MB/s|A004-260618 [a179c1048475]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 188.208.51.18
+  server: 45.43.206.117
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_420|3.2MB/s|F003-260618 [19a492a748ab]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 31.59.70.18
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_609|3.1MB/s|A004-260618 [303127eec260]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.126.194.36
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1318|4.2MB/s|A004-260618 [633d5911d620]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.43.206.18
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1692|4.8MB/s|A004-260618 [a350faa2dbce]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.43.206.108
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_2077|2.8MB/s|A004-260618 [b65d61e09043]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.43.206.135
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_356|3.1MB/s|A004-260618 [b686311d8f1e]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.126.194.27
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_2024|2.4MB/s|A004-260618 [da770ab8c165]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.43.192.63
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_804|2.8MB/s|F003-260618 [088e25d156c1]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.110.53.234
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇺🇸US_388|6.2MB/s|B006-260618 [6a16232b51da]
+  password: G5p6ww4o67HB
+  port: 443
+  server: 108.181.9.202
+  sub_tag: B006-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_672|4.8MB/s|A004-260618 [6c139708a662]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.102.225.244
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_406|3.0MB/s|F003-260618 [85656532a4b4]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.126.192.18
+  sub_tag: F003-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1139|2.6MB/s|A004-260618 [9090e344bfa6]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.102.31.114
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_2047|5.4MB/s|A004-260618 [9f19003f4f97]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.43.206.90
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_699|3.4MB/s|A004-260618 [a985f5cbe1ad]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 31.59.70.9
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_2033|3.7MB/s|A004-260618 [b1a178be8142]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.43.192.72
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_524|3.6MB/s|A004-260618 [d980ae5b6ffe]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.43.206.162
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_2087|6.7MB/s|A004-260618 [15ed63b828d2]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.219.212.186
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_2034|4.6MB/s|A004-260618 [1aaa9fa0f7c4]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.43.206.9
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_46|2.9MB/s|A001-260618 [1bd109b05405]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.116.34.18
   sub_tag: A001-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_605|2.7MB/s|A004-260618 [f0a20c00fee5]
+  name: 🇺🇸US_1682|3.1MB/s|A004-260618 [76bb6e1f0019]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.89.173.234
+  server: 45.43.206.126
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇺🇸US_168|14.1MB/s|A004-260618 [836b9e2c1c7b]
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 107.151.182.253
   sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_2048|4.5MB/s|A004-260618 [f51ed3a1f530]
+  name: 🇺🇸US_1549|2.6MB/s|A004-260618 [98ca9ea787d9]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.43.206.63
+  server: 23.157.40.78
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_2049|2.5MB/s|A004-260618 [a99b581863e1]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.201.9
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇺🇸US_4|3.3MB/s|A004-260618 [d92318afee09]
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 79.110.54.250
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_611|2.9MB/s|A004-260618 [d95848acb804]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.242.5.122
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: 🇩🇰DK_13
+  type: ss
+  server: 158.173.4.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_521|2.4MB/s|A004-260618 [1e7add4acaf0]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.61.58
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1746|5.5MB/s|A004-260618 [306c22546b52]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.43.206.171
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_677|2.9MB/s|A004-260618 [3ef17cbed3cc]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.89.173.226
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇺🇸US_189|14.5MB/s|M003-260806 [550d383f9401]
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 107.151.182.197
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_612|2.9MB/s|A004-260618 [654a52d54955]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.102.31.194
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_572|3.1MB/s|B007-260618 [9aaf0f7de251]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.126.194.45
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: CF官方优选5-Kdrk
+  server: 104.20.30.15
+  port: 2096
+  type: vless
+  uuid: 5954d46d-4a5b-404f-8fb2-5deb43d24a6a
+  tls: true
+  skip-cert-verify: false
+  servername: myfire.midpoint-e55.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: myfire.midpoint-e55.workers.dev
+- name: 🇬🇧GB_51
+  type: ss
+  server: 185.122.130.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_698|2.8MB/s|A004-260618 [2ea76f75c613]
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.110.54.178
   sub_tag: A004-260618
   type: ss
   udp: true
@@ -651,99 +815,54 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_601|2.3MB/s|A004-260618 [6379aa53536e]
+  name: 🇺🇸US_682|2.6MB/s|A004-260618 [a28966d0dd60]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.110.53.18
+  server: 82.102.31.122
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: 🔥Join+Telegram:@Farah_VPN🟣-4KYp
+  type: ss
+  server: 185.116.173.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: CF官方优选3-ln78
+  server: 172.64.153.107
+  port: 8443
+  type: vless
+  uuid: 5954d46d-4a5b-404f-8fb2-5deb43d24a6a
+  tls: true
+  skip-cert-verify: false
+  servername: myfire.midpoint-e55.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: myfire.midpoint-e55.workers.dev
+- name: CF官方优选12-3mhZ
+  server: 104.18.35.179
+  port: 2053
+  type: vless
+  uuid: 5954d46d-4a5b-404f-8fb2-5deb43d24a6a
+  tls: true
+  skip-cert-verify: false
+  servername: myfire.midpoint-e55.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: myfire.midpoint-e55.workers.dev
 - cipher: aes-256-gcm
-  name: 🇺🇸US_1139|2.6MB/s|A004-260618 [9090e344bfa6]
+  name: 🇺🇸US_673|2.7MB/s|A004-260618 [4bc5d390121b]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.102.31.114
+  server: 185.242.5.50
   sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1549|2.6MB/s|A004-260618 [98ca9ea787d9]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.157.40.78
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_572|3.1MB/s|B007-260618 [9aaf0f7de251]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.126.194.45
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1692|4.8MB/s|A004-260618 [a350faa2dbce]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.43.206.108
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 🇺🇸US_23|1.7MB/s|M003-260806 [bc724f43fdee]
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 138.199.43.159
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_522|3.0MB/s|A004-260618 [bf3fb6211068]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.102.30.34
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1319|2.0MB/s|A004-260618 [f76f12c6673f]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.61.44
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_609|3.1MB/s|A004-260618 [303127eec260]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.126.194.36
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1746|5.5MB/s|A004-260618 [306c22546b52]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.43.206.171
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_671|3.3MB/s|A004-260618 [3b530b5b6ec8]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.110.53.42
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2188|2.1MB/s|M003-260806 [513950967062]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.204.106.176
-  sub_tag: M003-260806
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -755,154 +874,56 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_1682|3.1MB/s|A004-260618 [76bb6e1f0019]
+  name: 🇺🇸US_2021|4.1MB/s|A004-260618 [8297101ee390]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.43.206.126
+  server: 45.43.192.54
   sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_2077|2.8MB/s|A004-260618 [b65d61e09043]
+  name: 🇺🇸US_1319|2.0MB/s|A004-260618 [f76f12c6673f]
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.43.206.135
+  server: 167.88.61.44
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080
-  type: ssr
-  server: 107.151.182.253
-  port: 8080
-  password: 14fFPrbezE3HDZzsMOr6
-  cipher: rc4-md5
-  protocol: origin
-  obfs: plain
-- name: 🇬🇧GB_83
-  type: ss
-  server: 185.122.130.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_698|2.8MB/s|A004-260618 [2ea76f75c613]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.110.54.178
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 🇺🇸US_168|14.1MB/s|A004-260618 [836b9e2c1c7b]
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 107.151.182.253
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2002|4.7MB/s|A004-260618 [a179c1048475]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.43.206.117
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2024|2.4MB/s|A004-260618 [da770ab8c165]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.43.192.63
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🔥Join+Telegram:@Farah_VPN🟣-NcUC
+- name: CF官方优选14-Bj44
+  server: 8.35.211.135
+  port: 2096
+  type: vless
+  uuid: 5954d46d-4a5b-404f-8fb2-5deb43d24a6a
+  tls: true
+  skip-cert-verify: false
+  servername: myfire.midpoint-e55.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: myfire.midpoint-e55.workers.dev
+- name: 🔥Join+Telegram:@Farah_VPN🟣-Nk4H
   type: ss
   server: 49.51.39.148
   port: 443
   cipher: chacha20-ietf-poly1305
   password: LCvps-199-168-136-193-bak8443
   udp: true
-- name: 🇩🇰DK_13
-  type: ss
-  server: 158.173.4.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2087|6.7MB/s|A004-260618 [15ed63b828d2]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.219.212.186
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_677|2.9MB/s|A004-260618 [3ef17cbed3cc]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.89.173.226
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_682|2.6MB/s|A004-260618 [a28966d0dd60]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.102.31.122
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_405|3.6MB/s|F003-260618 [d574953aed19]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.116.34.9
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_524|3.6MB/s|A004-260618 [d980ae5b6ffe]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.43.206.162
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2035|3.4MB/s|A004-260618 [8657dc9e1d42]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.43.192.36
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_1722|5.5MB/s|A004-260618 [93666fe5cc65]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.43.206.27
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2047|5.4MB/s|A004-260618 [9f19003f4f97]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.43.206.90
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_2101|2.8MB/s|M003-260806 [af273c6627ee]
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.43.206.99
-  sub_tag: M003-260806
-  type: ss
-  udp: true
+- name: CF官方优选2-5uJH
+  server: 172.66.129.198
+  port: 2083
+  type: vless
+  uuid: 5954d46d-4a5b-404f-8fb2-5deb43d24a6a
+  tls: true
+  skip-cert-verify: false
+  servername: myfire.midpoint-e55.workers.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: myfire.midpoint-e55.workers.dev
 proxy-groups:
 - name: 节点选择
   type: select
@@ -915,106 +936,106 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇺🇸US_1683|2.0MB/s|A004-260618 [6a453ecf8ba7]
-  - 🇺🇸US_2049|2.5MB/s|A004-260618 [a99b581863e1]
-  - 🇺🇸US_403|2.3MB/s|F003-260618 [c5861f9ce24a]
-  - 🇺🇸US_1707|2.4MB/s|A004-260618 [510b45320272]
+  - 🇺🇸US_1691|2.4MB/s|A004-260618 [5b69fddc9d70]
   - 🇺🇸US_1685|2.4MB/s|A004-260618 [83f05386e30b]
+  - 🇺🇸US_403|2.3MB/s|F003-260618 [c5861f9ce24a]
   - 🇺🇸US_402|2.4MB/s|F003-260618 [1872e5210ed6]
-  - 🇺🇸US_982|2.0MB/s|A004-260618 [452c222db4ef]
+  - 🇺🇸US_1683|2.0MB/s|A004-260618 [6a453ecf8ba7]
   - 🇺🇸US_2136|2.0MB/s|A004-260618 [3a80cba773df]
+  - 🇺🇸US_2093|1.6MB/s|M003-260806 [ed2c0fcfa6f8]
   - 🇺🇸US_1216|2.1MB/s|A004-260618 [0b2d8ca3a7a8]
-  - 🇺🇸US_2094|2.3MB/s|M003-260806 [1b942d375ea7]
   - 🇺🇸US_1695|2.0MB/s|A004-260618 [1e04e80579ca]
   - 🇺🇸US_2091|2.3MB/s|M003-260806 [941a1ad652f3]
-  - 🇺🇸US_797|2.9MB/s|F003-260618 [e0dba468839e]
-  - 🇺🇸US_2093|1.6MB/s|M003-260806 [ed2c0fcfa6f8]
-  - 🇺🇸US_1469|2.0MB/s|A004-260618 [00c42e0272cf]
-  - 🇺🇸US_255|2.4MB/s|A001-260618 [39b018df1707]
-  - 🇺🇸US_422|2.7MB/s|F003-260618 [c130680084da]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_c22e83dc
-  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  - 🇺🇸US_1689|1.6MB/s|A004-260618 [8efe463ca7c3]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
-  - 🇺🇸US_1691|2.4MB/s|A004-260618 [5b69fddc9d70]
-  - 🇺🇸US_2092|2.9MB/s|M003-260806 [ad5603279a74]
-  - 🇺🇸US_1590|2.1MB/s|A004-260618 [23da3a72de8f]
-  - 🇺🇸US_74|3.8MB/s|M003-260806 [c5a271f33ae8]
-  - 🇺🇸US_1684|2.5MB/s|A004-260618 [19128158ecb6]
-  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
-  - 🇺🇸US_353
-  - 🇺🇸US_930|3.5MB/s|A004-260618 [e532073a5a93]
-  - 🇺🇸US_16|3.4MB/s|M003-260806 [112d3ee5d9f2]
-  - 🇺🇸US_521|2.4MB/s|A004-260618 [1e7add4acaf0]
-  - 🇺🇸US_575|3.0MB/s|B007-260618 [e1289b0a45e0]
-  - 🇺🇸US_817|2.7MB/s|M003-260806 [154aaedcd797]
+  - 🇺🇸US_1034|2.0MB/s|A004-260618 [27929a179c12]
   - 🇺🇸US_1621|1.7MB/s|A004-260618 [3408ad130493]
-  - 🇺🇸US_1004|1.3MB/s|M003-260806 [c536623bf86e]
-  - 🇺🇸US_421|2.5MB/s|F003-260618 [08cb9a6a8fd9]
-  - 🇺🇸US_2095|3.0MB/s|M003-260806 [5eecfd16b4f6]
-  - CF官方优选10
-  - 🏁 ZZ_382
-  - 🇺🇸US_1081|2.9MB/s|F003-260618 [20116780cc04]
+  - 🇺🇸US_982|2.0MB/s|A004-260618 [452c222db4ef]
+  - 🇺🇸US_1707|2.4MB/s|A004-260618 [510b45320272]
+  - 🇺🇸US_1689|1.6MB/s|A004-260618 [8efe463ca7c3]
+  - 🇺🇸US_797|2.9MB/s|F003-260618 [e0dba468839e]
+  - 🇺🇸US_255|2.4MB/s|A001-260618 [39b018df1707]
+  - 🇺🇸US_1469|2.0MB/s|A004-260618 [00c42e0272cf]
+  - 🇺🇸US_422|2.7MB/s|F003-260618 [c130680084da]
+  - 🇺🇸US_1590|2.1MB/s|A004-260618 [23da3a72de8f]
+  - 🇺🇸US_2092|2.9MB/s|M003-260806 [ad5603279a74]
+  - 🇺🇸US_2188|2.1MB/s|M003-260806 [513950967062]
+  - 🇺🇸US_2094|2.3MB/s|M003-260806 [1b942d375ea7]
+  - 🇺🇸US_74|3.8MB/s|M003-260806 [c5a271f33ae8]
   - 🇺🇸US_30|2.0MB/s|M003-260806 [6364b2c615d5]
   - 🇺🇸US_2174|3.2MB/s|A004-260618 [82b0279f23e4]
-  - 🇺🇸US_472|2.0MB/s|F003-260618 [97223ad3f19c]
-  - 🇺🇸US_2189|1.9MB/s|M003-260806 [a8ba2b11f0b4]
-  - 🇺🇸US_1700|2.3MB/s|A004-260618 [45f81cbf04ea]
-  - 🇺🇸US_841|2.8MB/s|A004-260618 [1e3fada6f30d]
+  - 🇺🇸US_16|3.4MB/s|M003-260806 [112d3ee5d9f2]
   - 🇺🇸US_2003|2.4MB/s|A004-260618 [b024c539ece8]
-  - 🔥Join+Telegram:@Farah_VPN🟣-wayp
+  - 🇺🇸US_930|3.5MB/s|A004-260618 [e532073a5a93]
+  - 🇺🇸US_307
+  - 🇺🇸US_1081|2.9MB/s|F003-260618 [20116780cc04]
+  - 🇺🇸US_472|2.0MB/s|F003-260618 [97223ad3f19c]
+  - 🇺🇸US_817|2.7MB/s|M003-260806 [154aaedcd797]
+  - 🇺🇸US_1684|2.5MB/s|A004-260618 [19128158ecb6]
   - 🇺🇸US_414|2.7MB/s|F003-260618 [e0980f44bacf]
   - 🇺🇸US_1438|2.8MB/s|A004-260618 [e4aabe1091d9]
-  - CF官方优选14
+  - 🇺🇸US_841|2.8MB/s|A004-260618 [1e3fada6f30d]
   - 🇺🇸US_527|2.4MB/s|A004-260618 [45722f71c012]
   - 🇺🇸US_2026|2.5MB/s|A004-260618 [f56e687c5de4]
-  - 🇺🇸US_612|2.9MB/s|A004-260618 [654a52d54955]
-  - 🇺🇸US_611|2.9MB/s|A004-260618 [d95848acb804]
-  - 🇺🇸US_1723|5.2MB/s|A004-260618 [f06675b9ae4d]
-  - 🇬🇧GB_68
-  - 🏁 ZZ_383
-  - 🇺🇸US_610|2.8MB/s|A004-260618 [0a8e8d20e3ab]
-  - 🇺🇸US_2025|2.8MB/s|A004-260618 [5cfd273a929f]
-  - 🇺🇸US_1318|4.2MB/s|A004-260618 [633d5911d620]
+  - CF官方优选7-kXW9
+  - 🇺🇸US_2189|1.9MB/s|M003-260806 [a8ba2b11f0b4]
+  - 🇺🇸US_1004|1.3MB/s|M003-260806 [c536623bf86e]
+  - 🇬🇧GB_71
+  - 🇺🇸US_1722|5.5MB/s|A004-260618 [93666fe5cc65]
+  - 🇺🇸US_2101|2.8MB/s|M003-260806 [af273c6627ee]
+  - 🇺🇸US_604|2.9MB/s|A004-260618 [b269d6e2a228]
+  - 🇺🇸US_23|1.7MB/s|M003-260806 [bc724f43fdee]
+  - 🇬🇧GB_52
+  - 🇺🇸US_601|2.3MB/s|A004-260618 [6379aa53536e]
   - 🇺🇸US_2001|3.1MB/s|A004-260618 [7b9e0f9fb2a5]
-  - 🇺🇸US_2021|4.1MB/s|A004-260618 [8297101ee390]
-  - 🇺🇸US_48|1.9MB/s|A001-260618 [91e47e1378aa]
-  - 🇺🇸US_605|2.7MB/s|A004-260618 [f0a20c00fee5]
-  - 🇺🇸US_2048|4.5MB/s|A004-260618 [f51ed3a1f530]
+  - 🇺🇸US_2035|3.4MB/s|A004-260618 [8657dc9e1d42]
+  - 🇺🇸US_2002|4.7MB/s|A004-260618 [a179c1048475]
+  - 🇺🇸US_420|3.2MB/s|F003-260618 [19a492a748ab]
+  - 🇺🇸US_609|3.1MB/s|A004-260618 [303127eec260]
+  - 🇺🇸US_1318|4.2MB/s|A004-260618 [633d5911d620]
+  - 🇺🇸US_1692|4.8MB/s|A004-260618 [a350faa2dbce]
+  - 🇺🇸US_2077|2.8MB/s|A004-260618 [b65d61e09043]
+  - 🇺🇸US_356|3.1MB/s|A004-260618 [b686311d8f1e]
+  - 🇺🇸US_2024|2.4MB/s|A004-260618 [da770ab8c165]
+  - 🇺🇸US_804|2.8MB/s|F003-260618 [088e25d156c1]
+  - 🇺🇸US_388|6.2MB/s|B006-260618 [6a16232b51da]
+  - 🇺🇸US_672|4.8MB/s|A004-260618 [6c139708a662]
+  - 🇺🇸US_406|3.0MB/s|F003-260618 [85656532a4b4]
+  - 🇺🇸US_1139|2.6MB/s|A004-260618 [9090e344bfa6]
+  - 🇺🇸US_2047|5.4MB/s|A004-260618 [9f19003f4f97]
+  - 🇺🇸US_699|3.4MB/s|A004-260618 [a985f5cbe1ad]
+  - 🇺🇸US_2033|3.7MB/s|A004-260618 [b1a178be8142]
+  - 🇺🇸US_524|3.6MB/s|A004-260618 [d980ae5b6ffe]
+  - 🇺🇸US_2087|6.7MB/s|A004-260618 [15ed63b828d2]
+  - 🇺🇸US_2034|4.6MB/s|A004-260618 [1aaa9fa0f7c4]
+  - 🇺🇸US_46|2.9MB/s|A001-260618 [1bd109b05405]
+  - 🇺🇸US_1682|3.1MB/s|A004-260618 [76bb6e1f0019]
+  - 🇺🇸US_168|14.1MB/s|A004-260618 [836b9e2c1c7b]
+  - 🇺🇸US_1549|2.6MB/s|A004-260618 [98ca9ea787d9]
+  - 🇺🇸US_2049|2.5MB/s|A004-260618 [a99b581863e1]
+  - 🇺🇸US_4|3.3MB/s|A004-260618 [d92318afee09]
+  - 🇺🇸US_611|2.9MB/s|A004-260618 [d95848acb804]
+  - 🇩🇰DK_13
+  - 🇺🇸US_521|2.4MB/s|A004-260618 [1e7add4acaf0]
+  - 🇺🇸US_1746|5.5MB/s|A004-260618 [306c22546b52]
+  - 🇺🇸US_677|2.9MB/s|A004-260618 [3ef17cbed3cc]
+  - 🇺🇸US_189|14.5MB/s|M003-260806 [550d383f9401]
+  - 🇺🇸US_612|2.9MB/s|A004-260618 [654a52d54955]
+  - 🇺🇸US_572|3.1MB/s|B007-260618 [9aaf0f7de251]
+  - CF官方优选5-Kdrk
+  - 🇬🇧GB_51
+  - 🇺🇸US_698|2.8MB/s|A004-260618 [2ea76f75c613]
   - 🇺🇸US_2020|5.7MB/s|A004-260618 [3017207d7c2a]
   - 🇺🇸US_1745|3.1MB/s|A004-260618 [488c15f2f905]
-  - 🇺🇸US_601|2.3MB/s|A004-260618 [6379aa53536e]
-  - 🇺🇸US_1139|2.6MB/s|A004-260618 [9090e344bfa6]
-  - 🇺🇸US_1549|2.6MB/s|A004-260618 [98ca9ea787d9]
-  - 🇺🇸US_572|3.1MB/s|B007-260618 [9aaf0f7de251]
-  - 🇺🇸US_1692|4.8MB/s|A004-260618 [a350faa2dbce]
-  - 🇺🇸US_23|1.7MB/s|M003-260806 [bc724f43fdee]
-  - 🇺🇸US_522|3.0MB/s|A004-260618 [bf3fb6211068]
-  - 🇺🇸US_1319|2.0MB/s|A004-260618 [f76f12c6673f]
-  - 🇺🇸US_609|3.1MB/s|A004-260618 [303127eec260]
-  - 🇺🇸US_1746|5.5MB/s|A004-260618 [306c22546b52]
-  - 🇺🇸US_671|3.3MB/s|A004-260618 [3b530b5b6ec8]
-  - 🇺🇸US_2188|2.1MB/s|M003-260806 [513950967062]
-  - 🇺🇸US_603|2.6MB/s|A004-260618 [5c76ab65c3a9]
-  - 🇺🇸US_1682|3.1MB/s|A004-260618 [76bb6e1f0019]
-  - 🇺🇸US_2077|2.8MB/s|A004-260618 [b65d61e09043]
-  - SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080
-  - 🇬🇧GB_83
-  - 🇺🇸US_698|2.8MB/s|A004-260618 [2ea76f75c613]
-  - 🇺🇸US_168|14.1MB/s|A004-260618 [836b9e2c1c7b]
-  - 🇺🇸US_2002|4.7MB/s|A004-260618 [a179c1048475]
-  - 🇺🇸US_2024|2.4MB/s|A004-260618 [da770ab8c165]
-  - 🔥Join+Telegram:@Farah_VPN🟣-NcUC
-  - 🇩🇰DK_13
-  - 🇺🇸US_2087|6.7MB/s|A004-260618 [15ed63b828d2]
-  - 🇺🇸US_677|2.9MB/s|A004-260618 [3ef17cbed3cc]
   - 🇺🇸US_682|2.6MB/s|A004-260618 [a28966d0dd60]
-  - 🇺🇸US_405|3.6MB/s|F003-260618 [d574953aed19]
-  - 🇺🇸US_524|3.6MB/s|A004-260618 [d980ae5b6ffe]
-  - 🇺🇸US_2035|3.4MB/s|A004-260618 [8657dc9e1d42]
-  - 🇺🇸US_1722|5.5MB/s|A004-260618 [93666fe5cc65]
-  - 🇺🇸US_2047|5.4MB/s|A004-260618 [9f19003f4f97]
-  - 🇺🇸US_2101|2.8MB/s|M003-260806 [af273c6627ee]
+  - 🔥Join+Telegram:@Farah_VPN🟣-4KYp
+  - CF官方优选3-ln78
+  - CF官方优选12-3mhZ
+  - 🇺🇸US_673|2.7MB/s|A004-260618 [4bc5d390121b]
+  - 🇺🇸US_603|2.6MB/s|A004-260618 [5c76ab65c3a9]
+  - 🇺🇸US_2021|4.1MB/s|A004-260618 [8297101ee390]
+  - 🇺🇸US_1319|2.0MB/s|A004-260618 [f76f12c6673f]
+  - CF官方优选14-Bj44
+  - 🔥Join+Telegram:@Farah_VPN🟣-Nk4H
+  - CF官方优选2-5uJH
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -1022,211 +1043,211 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
-  - 🇺🇸US_1683|2.0MB/s|A004-260618 [6a453ecf8ba7]
-  - 🇺🇸US_2049|2.5MB/s|A004-260618 [a99b581863e1]
-  - 🇺🇸US_403|2.3MB/s|F003-260618 [c5861f9ce24a]
-  - 🇺🇸US_1707|2.4MB/s|A004-260618 [510b45320272]
+  - 🇺🇸US_1691|2.4MB/s|A004-260618 [5b69fddc9d70]
   - 🇺🇸US_1685|2.4MB/s|A004-260618 [83f05386e30b]
+  - 🇺🇸US_403|2.3MB/s|F003-260618 [c5861f9ce24a]
   - 🇺🇸US_402|2.4MB/s|F003-260618 [1872e5210ed6]
-  - 🇺🇸US_982|2.0MB/s|A004-260618 [452c222db4ef]
+  - 🇺🇸US_1683|2.0MB/s|A004-260618 [6a453ecf8ba7]
   - 🇺🇸US_2136|2.0MB/s|A004-260618 [3a80cba773df]
+  - 🇺🇸US_2093|1.6MB/s|M003-260806 [ed2c0fcfa6f8]
   - 🇺🇸US_1216|2.1MB/s|A004-260618 [0b2d8ca3a7a8]
-  - 🇺🇸US_2094|2.3MB/s|M003-260806 [1b942d375ea7]
   - 🇺🇸US_1695|2.0MB/s|A004-260618 [1e04e80579ca]
   - 🇺🇸US_2091|2.3MB/s|M003-260806 [941a1ad652f3]
-  - 🇺🇸US_797|2.9MB/s|F003-260618 [e0dba468839e]
-  - 🇺🇸US_2093|1.6MB/s|M003-260806 [ed2c0fcfa6f8]
-  - 🇺🇸US_1469|2.0MB/s|A004-260618 [00c42e0272cf]
-  - 🇺🇸US_255|2.4MB/s|A001-260618 [39b018df1707]
-  - 🇺🇸US_422|2.7MB/s|F003-260618 [c130680084da]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_c22e83dc
-  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  - 🇺🇸US_1689|1.6MB/s|A004-260618 [8efe463ca7c3]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
-  - 🇺🇸US_1691|2.4MB/s|A004-260618 [5b69fddc9d70]
-  - 🇺🇸US_2092|2.9MB/s|M003-260806 [ad5603279a74]
-  - 🇺🇸US_1590|2.1MB/s|A004-260618 [23da3a72de8f]
-  - 🇺🇸US_74|3.8MB/s|M003-260806 [c5a271f33ae8]
-  - 🇺🇸US_1684|2.5MB/s|A004-260618 [19128158ecb6]
-  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
-  - 🇺🇸US_353
-  - 🇺🇸US_930|3.5MB/s|A004-260618 [e532073a5a93]
-  - 🇺🇸US_16|3.4MB/s|M003-260806 [112d3ee5d9f2]
-  - 🇺🇸US_521|2.4MB/s|A004-260618 [1e7add4acaf0]
-  - 🇺🇸US_575|3.0MB/s|B007-260618 [e1289b0a45e0]
-  - 🇺🇸US_817|2.7MB/s|M003-260806 [154aaedcd797]
+  - 🇺🇸US_1034|2.0MB/s|A004-260618 [27929a179c12]
   - 🇺🇸US_1621|1.7MB/s|A004-260618 [3408ad130493]
-  - 🇺🇸US_1004|1.3MB/s|M003-260806 [c536623bf86e]
-  - 🇺🇸US_421|2.5MB/s|F003-260618 [08cb9a6a8fd9]
-  - 🇺🇸US_2095|3.0MB/s|M003-260806 [5eecfd16b4f6]
-  - CF官方优选10
-  - 🏁 ZZ_382
-  - 🇺🇸US_1081|2.9MB/s|F003-260618 [20116780cc04]
+  - 🇺🇸US_982|2.0MB/s|A004-260618 [452c222db4ef]
+  - 🇺🇸US_1707|2.4MB/s|A004-260618 [510b45320272]
+  - 🇺🇸US_1689|1.6MB/s|A004-260618 [8efe463ca7c3]
+  - 🇺🇸US_797|2.9MB/s|F003-260618 [e0dba468839e]
+  - 🇺🇸US_255|2.4MB/s|A001-260618 [39b018df1707]
+  - 🇺🇸US_1469|2.0MB/s|A004-260618 [00c42e0272cf]
+  - 🇺🇸US_422|2.7MB/s|F003-260618 [c130680084da]
+  - 🇺🇸US_1590|2.1MB/s|A004-260618 [23da3a72de8f]
+  - 🇺🇸US_2092|2.9MB/s|M003-260806 [ad5603279a74]
+  - 🇺🇸US_2188|2.1MB/s|M003-260806 [513950967062]
+  - 🇺🇸US_2094|2.3MB/s|M003-260806 [1b942d375ea7]
+  - 🇺🇸US_74|3.8MB/s|M003-260806 [c5a271f33ae8]
   - 🇺🇸US_30|2.0MB/s|M003-260806 [6364b2c615d5]
   - 🇺🇸US_2174|3.2MB/s|A004-260618 [82b0279f23e4]
-  - 🇺🇸US_472|2.0MB/s|F003-260618 [97223ad3f19c]
-  - 🇺🇸US_2189|1.9MB/s|M003-260806 [a8ba2b11f0b4]
-  - 🇺🇸US_1700|2.3MB/s|A004-260618 [45f81cbf04ea]
-  - 🇺🇸US_841|2.8MB/s|A004-260618 [1e3fada6f30d]
+  - 🇺🇸US_16|3.4MB/s|M003-260806 [112d3ee5d9f2]
   - 🇺🇸US_2003|2.4MB/s|A004-260618 [b024c539ece8]
-  - 🔥Join+Telegram:@Farah_VPN🟣-wayp
+  - 🇺🇸US_930|3.5MB/s|A004-260618 [e532073a5a93]
+  - 🇺🇸US_307
+  - 🇺🇸US_1081|2.9MB/s|F003-260618 [20116780cc04]
+  - 🇺🇸US_472|2.0MB/s|F003-260618 [97223ad3f19c]
+  - 🇺🇸US_817|2.7MB/s|M003-260806 [154aaedcd797]
+  - 🇺🇸US_1684|2.5MB/s|A004-260618 [19128158ecb6]
   - 🇺🇸US_414|2.7MB/s|F003-260618 [e0980f44bacf]
   - 🇺🇸US_1438|2.8MB/s|A004-260618 [e4aabe1091d9]
-  - CF官方优选14
+  - 🇺🇸US_841|2.8MB/s|A004-260618 [1e3fada6f30d]
   - 🇺🇸US_527|2.4MB/s|A004-260618 [45722f71c012]
   - 🇺🇸US_2026|2.5MB/s|A004-260618 [f56e687c5de4]
-  - 🇺🇸US_612|2.9MB/s|A004-260618 [654a52d54955]
-  - 🇺🇸US_611|2.9MB/s|A004-260618 [d95848acb804]
-  - 🇺🇸US_1723|5.2MB/s|A004-260618 [f06675b9ae4d]
-  - 🇬🇧GB_68
-  - 🏁 ZZ_383
-  - 🇺🇸US_610|2.8MB/s|A004-260618 [0a8e8d20e3ab]
-  - 🇺🇸US_2025|2.8MB/s|A004-260618 [5cfd273a929f]
-  - 🇺🇸US_1318|4.2MB/s|A004-260618 [633d5911d620]
+  - CF官方优选7-kXW9
+  - 🇺🇸US_2189|1.9MB/s|M003-260806 [a8ba2b11f0b4]
+  - 🇺🇸US_1004|1.3MB/s|M003-260806 [c536623bf86e]
+  - 🇬🇧GB_71
+  - 🇺🇸US_1722|5.5MB/s|A004-260618 [93666fe5cc65]
+  - 🇺🇸US_2101|2.8MB/s|M003-260806 [af273c6627ee]
+  - 🇺🇸US_604|2.9MB/s|A004-260618 [b269d6e2a228]
+  - 🇺🇸US_23|1.7MB/s|M003-260806 [bc724f43fdee]
+  - 🇬🇧GB_52
+  - 🇺🇸US_601|2.3MB/s|A004-260618 [6379aa53536e]
   - 🇺🇸US_2001|3.1MB/s|A004-260618 [7b9e0f9fb2a5]
-  - 🇺🇸US_2021|4.1MB/s|A004-260618 [8297101ee390]
-  - 🇺🇸US_48|1.9MB/s|A001-260618 [91e47e1378aa]
-  - 🇺🇸US_605|2.7MB/s|A004-260618 [f0a20c00fee5]
-  - 🇺🇸US_2048|4.5MB/s|A004-260618 [f51ed3a1f530]
+  - 🇺🇸US_2035|3.4MB/s|A004-260618 [8657dc9e1d42]
+  - 🇺🇸US_2002|4.7MB/s|A004-260618 [a179c1048475]
+  - 🇺🇸US_420|3.2MB/s|F003-260618 [19a492a748ab]
+  - 🇺🇸US_609|3.1MB/s|A004-260618 [303127eec260]
+  - 🇺🇸US_1318|4.2MB/s|A004-260618 [633d5911d620]
+  - 🇺🇸US_1692|4.8MB/s|A004-260618 [a350faa2dbce]
+  - 🇺🇸US_2077|2.8MB/s|A004-260618 [b65d61e09043]
+  - 🇺🇸US_356|3.1MB/s|A004-260618 [b686311d8f1e]
+  - 🇺🇸US_2024|2.4MB/s|A004-260618 [da770ab8c165]
+  - 🇺🇸US_804|2.8MB/s|F003-260618 [088e25d156c1]
+  - 🇺🇸US_388|6.2MB/s|B006-260618 [6a16232b51da]
+  - 🇺🇸US_672|4.8MB/s|A004-260618 [6c139708a662]
+  - 🇺🇸US_406|3.0MB/s|F003-260618 [85656532a4b4]
+  - 🇺🇸US_1139|2.6MB/s|A004-260618 [9090e344bfa6]
+  - 🇺🇸US_2047|5.4MB/s|A004-260618 [9f19003f4f97]
+  - 🇺🇸US_699|3.4MB/s|A004-260618 [a985f5cbe1ad]
+  - 🇺🇸US_2033|3.7MB/s|A004-260618 [b1a178be8142]
+  - 🇺🇸US_524|3.6MB/s|A004-260618 [d980ae5b6ffe]
+  - 🇺🇸US_2087|6.7MB/s|A004-260618 [15ed63b828d2]
+  - 🇺🇸US_2034|4.6MB/s|A004-260618 [1aaa9fa0f7c4]
+  - 🇺🇸US_46|2.9MB/s|A001-260618 [1bd109b05405]
+  - 🇺🇸US_1682|3.1MB/s|A004-260618 [76bb6e1f0019]
+  - 🇺🇸US_168|14.1MB/s|A004-260618 [836b9e2c1c7b]
+  - 🇺🇸US_1549|2.6MB/s|A004-260618 [98ca9ea787d9]
+  - 🇺🇸US_2049|2.5MB/s|A004-260618 [a99b581863e1]
+  - 🇺🇸US_4|3.3MB/s|A004-260618 [d92318afee09]
+  - 🇺🇸US_611|2.9MB/s|A004-260618 [d95848acb804]
+  - 🇩🇰DK_13
+  - 🇺🇸US_521|2.4MB/s|A004-260618 [1e7add4acaf0]
+  - 🇺🇸US_1746|5.5MB/s|A004-260618 [306c22546b52]
+  - 🇺🇸US_677|2.9MB/s|A004-260618 [3ef17cbed3cc]
+  - 🇺🇸US_189|14.5MB/s|M003-260806 [550d383f9401]
+  - 🇺🇸US_612|2.9MB/s|A004-260618 [654a52d54955]
+  - 🇺🇸US_572|3.1MB/s|B007-260618 [9aaf0f7de251]
+  - CF官方优选5-Kdrk
+  - 🇬🇧GB_51
+  - 🇺🇸US_698|2.8MB/s|A004-260618 [2ea76f75c613]
   - 🇺🇸US_2020|5.7MB/s|A004-260618 [3017207d7c2a]
   - 🇺🇸US_1745|3.1MB/s|A004-260618 [488c15f2f905]
-  - 🇺🇸US_601|2.3MB/s|A004-260618 [6379aa53536e]
-  - 🇺🇸US_1139|2.6MB/s|A004-260618 [9090e344bfa6]
-  - 🇺🇸US_1549|2.6MB/s|A004-260618 [98ca9ea787d9]
-  - 🇺🇸US_572|3.1MB/s|B007-260618 [9aaf0f7de251]
-  - 🇺🇸US_1692|4.8MB/s|A004-260618 [a350faa2dbce]
-  - 🇺🇸US_23|1.7MB/s|M003-260806 [bc724f43fdee]
-  - 🇺🇸US_522|3.0MB/s|A004-260618 [bf3fb6211068]
-  - 🇺🇸US_1319|2.0MB/s|A004-260618 [f76f12c6673f]
-  - 🇺🇸US_609|3.1MB/s|A004-260618 [303127eec260]
-  - 🇺🇸US_1746|5.5MB/s|A004-260618 [306c22546b52]
-  - 🇺🇸US_671|3.3MB/s|A004-260618 [3b530b5b6ec8]
-  - 🇺🇸US_2188|2.1MB/s|M003-260806 [513950967062]
-  - 🇺🇸US_603|2.6MB/s|A004-260618 [5c76ab65c3a9]
-  - 🇺🇸US_1682|3.1MB/s|A004-260618 [76bb6e1f0019]
-  - 🇺🇸US_2077|2.8MB/s|A004-260618 [b65d61e09043]
-  - SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080
-  - 🇬🇧GB_83
-  - 🇺🇸US_698|2.8MB/s|A004-260618 [2ea76f75c613]
-  - 🇺🇸US_168|14.1MB/s|A004-260618 [836b9e2c1c7b]
-  - 🇺🇸US_2002|4.7MB/s|A004-260618 [a179c1048475]
-  - 🇺🇸US_2024|2.4MB/s|A004-260618 [da770ab8c165]
-  - 🔥Join+Telegram:@Farah_VPN🟣-NcUC
-  - 🇩🇰DK_13
-  - 🇺🇸US_2087|6.7MB/s|A004-260618 [15ed63b828d2]
-  - 🇺🇸US_677|2.9MB/s|A004-260618 [3ef17cbed3cc]
   - 🇺🇸US_682|2.6MB/s|A004-260618 [a28966d0dd60]
-  - 🇺🇸US_405|3.6MB/s|F003-260618 [d574953aed19]
-  - 🇺🇸US_524|3.6MB/s|A004-260618 [d980ae5b6ffe]
-  - 🇺🇸US_2035|3.4MB/s|A004-260618 [8657dc9e1d42]
-  - 🇺🇸US_1722|5.5MB/s|A004-260618 [93666fe5cc65]
-  - 🇺🇸US_2047|5.4MB/s|A004-260618 [9f19003f4f97]
-  - 🇺🇸US_2101|2.8MB/s|M003-260806 [af273c6627ee]
+  - 🔥Join+Telegram:@Farah_VPN🟣-4KYp
+  - CF官方优选3-ln78
+  - CF官方优选12-3mhZ
+  - 🇺🇸US_673|2.7MB/s|A004-260618 [4bc5d390121b]
+  - 🇺🇸US_603|2.6MB/s|A004-260618 [5c76ab65c3a9]
+  - 🇺🇸US_2021|4.1MB/s|A004-260618 [8297101ee390]
+  - 🇺🇸US_1319|2.0MB/s|A004-260618 [f76f12c6673f]
+  - CF官方优选14-Bj44
+  - 🔥Join+Telegram:@Farah_VPN🟣-Nk4H
+  - CF官方优选2-5uJH
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
-  - 🇺🇸US_1683|2.0MB/s|A004-260618 [6a453ecf8ba7]
-  - 🇺🇸US_2049|2.5MB/s|A004-260618 [a99b581863e1]
-  - 🇺🇸US_403|2.3MB/s|F003-260618 [c5861f9ce24a]
-  - 🇺🇸US_1707|2.4MB/s|A004-260618 [510b45320272]
+  - 🇺🇸US_1691|2.4MB/s|A004-260618 [5b69fddc9d70]
   - 🇺🇸US_1685|2.4MB/s|A004-260618 [83f05386e30b]
+  - 🇺🇸US_403|2.3MB/s|F003-260618 [c5861f9ce24a]
   - 🇺🇸US_402|2.4MB/s|F003-260618 [1872e5210ed6]
-  - 🇺🇸US_982|2.0MB/s|A004-260618 [452c222db4ef]
+  - 🇺🇸US_1683|2.0MB/s|A004-260618 [6a453ecf8ba7]
   - 🇺🇸US_2136|2.0MB/s|A004-260618 [3a80cba773df]
+  - 🇺🇸US_2093|1.6MB/s|M003-260806 [ed2c0fcfa6f8]
   - 🇺🇸US_1216|2.1MB/s|A004-260618 [0b2d8ca3a7a8]
-  - 🇺🇸US_2094|2.3MB/s|M003-260806 [1b942d375ea7]
   - 🇺🇸US_1695|2.0MB/s|A004-260618 [1e04e80579ca]
   - 🇺🇸US_2091|2.3MB/s|M003-260806 [941a1ad652f3]
-  - 🇺🇸US_797|2.9MB/s|F003-260618 [e0dba468839e]
-  - 🇺🇸US_2093|1.6MB/s|M003-260806 [ed2c0fcfa6f8]
-  - 🇺🇸US_1469|2.0MB/s|A004-260618 [00c42e0272cf]
-  - 🇺🇸US_255|2.4MB/s|A001-260618 [39b018df1707]
-  - 🇺🇸US_422|2.7MB/s|F003-260618 [c130680084da]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_c22e83dc
-  - 🇺🇸US_96|7.1MB/s|K001-260618 [002f760ee26f]
-  - 🇺🇸US_1689|1.6MB/s|A004-260618 [8efe463ca7c3]
-  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
-  - 🇺🇸US_1691|2.4MB/s|A004-260618 [5b69fddc9d70]
-  - 🇺🇸US_2092|2.9MB/s|M003-260806 [ad5603279a74]
-  - 🇺🇸US_1590|2.1MB/s|A004-260618 [23da3a72de8f]
-  - 🇺🇸US_74|3.8MB/s|M003-260806 [c5a271f33ae8]
-  - 🇺🇸US_1684|2.5MB/s|A004-260618 [19128158ecb6]
-  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
-  - 🇺🇸US_353
-  - 🇺🇸US_930|3.5MB/s|A004-260618 [e532073a5a93]
-  - 🇺🇸US_16|3.4MB/s|M003-260806 [112d3ee5d9f2]
-  - 🇺🇸US_521|2.4MB/s|A004-260618 [1e7add4acaf0]
-  - 🇺🇸US_575|3.0MB/s|B007-260618 [e1289b0a45e0]
-  - 🇺🇸US_817|2.7MB/s|M003-260806 [154aaedcd797]
+  - 🇺🇸US_1034|2.0MB/s|A004-260618 [27929a179c12]
   - 🇺🇸US_1621|1.7MB/s|A004-260618 [3408ad130493]
-  - 🇺🇸US_1004|1.3MB/s|M003-260806 [c536623bf86e]
-  - 🇺🇸US_421|2.5MB/s|F003-260618 [08cb9a6a8fd9]
-  - 🇺🇸US_2095|3.0MB/s|M003-260806 [5eecfd16b4f6]
-  - CF官方优选10
-  - 🏁 ZZ_382
-  - 🇺🇸US_1081|2.9MB/s|F003-260618 [20116780cc04]
+  - 🇺🇸US_982|2.0MB/s|A004-260618 [452c222db4ef]
+  - 🇺🇸US_1707|2.4MB/s|A004-260618 [510b45320272]
+  - 🇺🇸US_1689|1.6MB/s|A004-260618 [8efe463ca7c3]
+  - 🇺🇸US_797|2.9MB/s|F003-260618 [e0dba468839e]
+  - 🇺🇸US_255|2.4MB/s|A001-260618 [39b018df1707]
+  - 🇺🇸US_1469|2.0MB/s|A004-260618 [00c42e0272cf]
+  - 🇺🇸US_422|2.7MB/s|F003-260618 [c130680084da]
+  - 🇺🇸US_1590|2.1MB/s|A004-260618 [23da3a72de8f]
+  - 🇺🇸US_2092|2.9MB/s|M003-260806 [ad5603279a74]
+  - 🇺🇸US_2188|2.1MB/s|M003-260806 [513950967062]
+  - 🇺🇸US_2094|2.3MB/s|M003-260806 [1b942d375ea7]
+  - 🇺🇸US_74|3.8MB/s|M003-260806 [c5a271f33ae8]
   - 🇺🇸US_30|2.0MB/s|M003-260806 [6364b2c615d5]
   - 🇺🇸US_2174|3.2MB/s|A004-260618 [82b0279f23e4]
-  - 🇺🇸US_472|2.0MB/s|F003-260618 [97223ad3f19c]
-  - 🇺🇸US_2189|1.9MB/s|M003-260806 [a8ba2b11f0b4]
-  - 🇺🇸US_1700|2.3MB/s|A004-260618 [45f81cbf04ea]
-  - 🇺🇸US_841|2.8MB/s|A004-260618 [1e3fada6f30d]
+  - 🇺🇸US_16|3.4MB/s|M003-260806 [112d3ee5d9f2]
   - 🇺🇸US_2003|2.4MB/s|A004-260618 [b024c539ece8]
-  - 🔥Join+Telegram:@Farah_VPN🟣-wayp
+  - 🇺🇸US_930|3.5MB/s|A004-260618 [e532073a5a93]
+  - 🇺🇸US_307
+  - 🇺🇸US_1081|2.9MB/s|F003-260618 [20116780cc04]
+  - 🇺🇸US_472|2.0MB/s|F003-260618 [97223ad3f19c]
+  - 🇺🇸US_817|2.7MB/s|M003-260806 [154aaedcd797]
+  - 🇺🇸US_1684|2.5MB/s|A004-260618 [19128158ecb6]
   - 🇺🇸US_414|2.7MB/s|F003-260618 [e0980f44bacf]
   - 🇺🇸US_1438|2.8MB/s|A004-260618 [e4aabe1091d9]
-  - CF官方优选14
+  - 🇺🇸US_841|2.8MB/s|A004-260618 [1e3fada6f30d]
   - 🇺🇸US_527|2.4MB/s|A004-260618 [45722f71c012]
   - 🇺🇸US_2026|2.5MB/s|A004-260618 [f56e687c5de4]
-  - 🇺🇸US_612|2.9MB/s|A004-260618 [654a52d54955]
-  - 🇺🇸US_611|2.9MB/s|A004-260618 [d95848acb804]
-  - 🇺🇸US_1723|5.2MB/s|A004-260618 [f06675b9ae4d]
-  - 🇬🇧GB_68
-  - 🏁 ZZ_383
-  - 🇺🇸US_610|2.8MB/s|A004-260618 [0a8e8d20e3ab]
-  - 🇺🇸US_2025|2.8MB/s|A004-260618 [5cfd273a929f]
-  - 🇺🇸US_1318|4.2MB/s|A004-260618 [633d5911d620]
+  - CF官方优选7-kXW9
+  - 🇺🇸US_2189|1.9MB/s|M003-260806 [a8ba2b11f0b4]
+  - 🇺🇸US_1004|1.3MB/s|M003-260806 [c536623bf86e]
+  - 🇬🇧GB_71
+  - 🇺🇸US_1722|5.5MB/s|A004-260618 [93666fe5cc65]
+  - 🇺🇸US_2101|2.8MB/s|M003-260806 [af273c6627ee]
+  - 🇺🇸US_604|2.9MB/s|A004-260618 [b269d6e2a228]
+  - 🇺🇸US_23|1.7MB/s|M003-260806 [bc724f43fdee]
+  - 🇬🇧GB_52
+  - 🇺🇸US_601|2.3MB/s|A004-260618 [6379aa53536e]
   - 🇺🇸US_2001|3.1MB/s|A004-260618 [7b9e0f9fb2a5]
-  - 🇺🇸US_2021|4.1MB/s|A004-260618 [8297101ee390]
-  - 🇺🇸US_48|1.9MB/s|A001-260618 [91e47e1378aa]
-  - 🇺🇸US_605|2.7MB/s|A004-260618 [f0a20c00fee5]
-  - 🇺🇸US_2048|4.5MB/s|A004-260618 [f51ed3a1f530]
+  - 🇺🇸US_2035|3.4MB/s|A004-260618 [8657dc9e1d42]
+  - 🇺🇸US_2002|4.7MB/s|A004-260618 [a179c1048475]
+  - 🇺🇸US_420|3.2MB/s|F003-260618 [19a492a748ab]
+  - 🇺🇸US_609|3.1MB/s|A004-260618 [303127eec260]
+  - 🇺🇸US_1318|4.2MB/s|A004-260618 [633d5911d620]
+  - 🇺🇸US_1692|4.8MB/s|A004-260618 [a350faa2dbce]
+  - 🇺🇸US_2077|2.8MB/s|A004-260618 [b65d61e09043]
+  - 🇺🇸US_356|3.1MB/s|A004-260618 [b686311d8f1e]
+  - 🇺🇸US_2024|2.4MB/s|A004-260618 [da770ab8c165]
+  - 🇺🇸US_804|2.8MB/s|F003-260618 [088e25d156c1]
+  - 🇺🇸US_388|6.2MB/s|B006-260618 [6a16232b51da]
+  - 🇺🇸US_672|4.8MB/s|A004-260618 [6c139708a662]
+  - 🇺🇸US_406|3.0MB/s|F003-260618 [85656532a4b4]
+  - 🇺🇸US_1139|2.6MB/s|A004-260618 [9090e344bfa6]
+  - 🇺🇸US_2047|5.4MB/s|A004-260618 [9f19003f4f97]
+  - 🇺🇸US_699|3.4MB/s|A004-260618 [a985f5cbe1ad]
+  - 🇺🇸US_2033|3.7MB/s|A004-260618 [b1a178be8142]
+  - 🇺🇸US_524|3.6MB/s|A004-260618 [d980ae5b6ffe]
+  - 🇺🇸US_2087|6.7MB/s|A004-260618 [15ed63b828d2]
+  - 🇺🇸US_2034|4.6MB/s|A004-260618 [1aaa9fa0f7c4]
+  - 🇺🇸US_46|2.9MB/s|A001-260618 [1bd109b05405]
+  - 🇺🇸US_1682|3.1MB/s|A004-260618 [76bb6e1f0019]
+  - 🇺🇸US_168|14.1MB/s|A004-260618 [836b9e2c1c7b]
+  - 🇺🇸US_1549|2.6MB/s|A004-260618 [98ca9ea787d9]
+  - 🇺🇸US_2049|2.5MB/s|A004-260618 [a99b581863e1]
+  - 🇺🇸US_4|3.3MB/s|A004-260618 [d92318afee09]
+  - 🇺🇸US_611|2.9MB/s|A004-260618 [d95848acb804]
+  - 🇩🇰DK_13
+  - 🇺🇸US_521|2.4MB/s|A004-260618 [1e7add4acaf0]
+  - 🇺🇸US_1746|5.5MB/s|A004-260618 [306c22546b52]
+  - 🇺🇸US_677|2.9MB/s|A004-260618 [3ef17cbed3cc]
+  - 🇺🇸US_189|14.5MB/s|M003-260806 [550d383f9401]
+  - 🇺🇸US_612|2.9MB/s|A004-260618 [654a52d54955]
+  - 🇺🇸US_572|3.1MB/s|B007-260618 [9aaf0f7de251]
+  - CF官方优选5-Kdrk
+  - 🇬🇧GB_51
+  - 🇺🇸US_698|2.8MB/s|A004-260618 [2ea76f75c613]
   - 🇺🇸US_2020|5.7MB/s|A004-260618 [3017207d7c2a]
   - 🇺🇸US_1745|3.1MB/s|A004-260618 [488c15f2f905]
-  - 🇺🇸US_601|2.3MB/s|A004-260618 [6379aa53536e]
-  - 🇺🇸US_1139|2.6MB/s|A004-260618 [9090e344bfa6]
-  - 🇺🇸US_1549|2.6MB/s|A004-260618 [98ca9ea787d9]
-  - 🇺🇸US_572|3.1MB/s|B007-260618 [9aaf0f7de251]
-  - 🇺🇸US_1692|4.8MB/s|A004-260618 [a350faa2dbce]
-  - 🇺🇸US_23|1.7MB/s|M003-260806 [bc724f43fdee]
-  - 🇺🇸US_522|3.0MB/s|A004-260618 [bf3fb6211068]
-  - 🇺🇸US_1319|2.0MB/s|A004-260618 [f76f12c6673f]
-  - 🇺🇸US_609|3.1MB/s|A004-260618 [303127eec260]
-  - 🇺🇸US_1746|5.5MB/s|A004-260618 [306c22546b52]
-  - 🇺🇸US_671|3.3MB/s|A004-260618 [3b530b5b6ec8]
-  - 🇺🇸US_2188|2.1MB/s|M003-260806 [513950967062]
-  - 🇺🇸US_603|2.6MB/s|A004-260618 [5c76ab65c3a9]
-  - 🇺🇸US_1682|3.1MB/s|A004-260618 [76bb6e1f0019]
-  - 🇺🇸US_2077|2.8MB/s|A004-260618 [b65d61e09043]
-  - SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080
-  - 🇬🇧GB_83
-  - 🇺🇸US_698|2.8MB/s|A004-260618 [2ea76f75c613]
-  - 🇺🇸US_168|14.1MB/s|A004-260618 [836b9e2c1c7b]
-  - 🇺🇸US_2002|4.7MB/s|A004-260618 [a179c1048475]
-  - 🇺🇸US_2024|2.4MB/s|A004-260618 [da770ab8c165]
-  - 🔥Join+Telegram:@Farah_VPN🟣-NcUC
-  - 🇩🇰DK_13
-  - 🇺🇸US_2087|6.7MB/s|A004-260618 [15ed63b828d2]
-  - 🇺🇸US_677|2.9MB/s|A004-260618 [3ef17cbed3cc]
   - 🇺🇸US_682|2.6MB/s|A004-260618 [a28966d0dd60]
-  - 🇺🇸US_405|3.6MB/s|F003-260618 [d574953aed19]
-  - 🇺🇸US_524|3.6MB/s|A004-260618 [d980ae5b6ffe]
-  - 🇺🇸US_2035|3.4MB/s|A004-260618 [8657dc9e1d42]
-  - 🇺🇸US_1722|5.5MB/s|A004-260618 [93666fe5cc65]
-  - 🇺🇸US_2047|5.4MB/s|A004-260618 [9f19003f4f97]
-  - 🇺🇸US_2101|2.8MB/s|M003-260806 [af273c6627ee]
+  - 🔥Join+Telegram:@Farah_VPN🟣-4KYp
+  - CF官方优选3-ln78
+  - CF官方优选12-3mhZ
+  - 🇺🇸US_673|2.7MB/s|A004-260618 [4bc5d390121b]
+  - 🇺🇸US_603|2.6MB/s|A004-260618 [5c76ab65c3a9]
+  - 🇺🇸US_2021|4.1MB/s|A004-260618 [8297101ee390]
+  - 🇺🇸US_1319|2.0MB/s|A004-260618 [f76f12c6673f]
+  - CF官方优选14-Bj44
+  - 🔥Join+Telegram:@Farah_VPN🟣-Nk4H
+  - CF官方优选2-5uJH
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT

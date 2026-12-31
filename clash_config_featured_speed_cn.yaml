@@ -32,6 +32,27 @@ dns:
     - 240.0.0.0/4
     - 0.0.0.0/32
 proxies:
+- name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9f7c6cb0
+  password: ''
+  port: 443
+  server: 167.88.60.242
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
+  password: ''
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
   password: 'null'
   port: 443
@@ -43,72 +64,46 @@ proxies:
   udp: true
   username: 'null'
   x-toolall-mihomo: true
-- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_701a18bd
+- name: D🔴🇩🇪hos[🤖💬🧩🎞️]_dokng.com_8d208906
+  password: None
   port: 9002
-  server: 84.17.47.126
+  server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: U⚪🇻🇳ukn[🐙]_dokng.com_eda62e04
-  password: jHsK2gqs
-  port: 62000
-  server: 103.184.113.236
-  type: http
-  username: qT46DZLv
-- name: 🇪🇪 爱沙尼亚 | EST
-  server: 31.77.30.239
-  port: 8443
+- name: 荷兰 002
   type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: ee1.relayhub.icu
-  client-fingerprint: chrome
   network: xhttp
+  server: 84.21.189.167
+  port: 8443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  servername: de3.relaysurf.icu
+  tls: true
+  udp: true
+  client-fingerprint: chrome
   xhttp-opts:
-    path: /connect
     mode: packet-up
+    path: /connect
+- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_e6da0f6d
+  password: 'null'
+  port: 23856
+  server: 51.159.225.196
+  skip-cert-verify: true
+  tls: true
+  type: http
   udp: true
-- name: D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f2957b6a
+  username: 'null'
+  x-toolall-mihomo: true
+- name: D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_7e3e5c4a
   port: 9002
-  server: 84.17.47.149
+  server: 158.173.154.2
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: C🟠🇭🇰hos_dokng.com_ea9b4f4c
-  password: admin
-  port: 8899
-  server: 47.242.19.215
-  type: socks5
-  username: admin
-- name: 🔥Join+Telegram:@Farah_VPN🟣-7KFz
-  type: vmess
-  server: 120.48.133.162
-  port: 10086
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
-  alterId: 0
-  cipher: auto
-  network: ws
-  tls: false
-  sni: ''
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
 proxy-groups:
 - name: 节点选择
   type: select
@@ -121,14 +116,13 @@ proxy-groups:
   type: url-test
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9f7c6cb0
+  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
   - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_701a18bd
-  - U⚪🇻🇳ukn[🐙]_dokng.com_eda62e04
-  - 🇪🇪 爱沙尼亚 | EST
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f2957b6a
-  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74
-  - C🟠🇭🇰hos_dokng.com_ea9b4f4c
-  - 🔥Join+Telegram:@Farah_VPN🟣-7KFz
+  - D🔴🇩🇪hos[🤖💬🧩🎞️]_dokng.com_8d208906
+  - 荷兰 002
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_e6da0f6d
+  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_7e3e5c4a
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -136,27 +130,25 @@ proxy-groups:
   type: fallback
   exclude-filter: (?i)中国|China|CN|电信|移动|联通
   proxies:
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9f7c6cb0
+  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
   - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_701a18bd
-  - U⚪🇻🇳ukn[🐙]_dokng.com_eda62e04
-  - 🇪🇪 爱沙尼亚 | EST
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f2957b6a
-  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74
-  - C🟠🇭🇰hos_dokng.com_ea9b4f4c
-  - 🔥Join+Telegram:@Farah_VPN🟣-7KFz
+  - D🔴🇩🇪hos[🤖💬🧩🎞️]_dokng.com_8d208906
+  - 荷兰 002
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_e6da0f6d
+  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_7e3e5c4a
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 手动选择
   type: select
   proxies:
+  - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_9f7c6cb0
+  - 🇺🇸US_141|8.1MB/s|K001-260618 [b2de528b4ce5]
   - D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_488acb25
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_701a18bd
-  - U⚪🇻🇳ukn[🐙]_dokng.com_eda62e04
-  - 🇪🇪 爱沙尼亚 | EST
-  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_f2957b6a
-  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_0ed63a74
-  - C🟠🇭🇰hos_dokng.com_ea9b4f4c
-  - 🔥Join+Telegram:@Farah_VPN🟣-7KFz
+  - D🔴🇩🇪hos[🤖💬🧩🎞️]_dokng.com_8d208906
+  - 荷兰 002
+  - D🔴🇳🇱hos[🤖💬🔮🧩]_dokng.com_e6da0f6d
+  - D🔴🇩🇪hos[🤖💬🧩🎵]_dokng.com_7e3e5c4a
 rules:
 - DOMAIN,app.adjust.com,DIRECT
 - DOMAIN,bdtj.tagtic.cn,DIRECT
